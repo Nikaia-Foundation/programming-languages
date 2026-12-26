@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programming languages – Nikaia Foundation</title>
+<meta name="description" content="A searchable directory of programming languages, AI languages, query, markup, shader, hardware and many other computer languages.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48">
+<link rel="apple-touch-icon" href="assets/logo.png">
+<link rel="preload" href="data/languages.json" as="fetch" crossorigin>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#results">Skip to results</a>
+
+<header class="top">
+  <nav class="wrap bar" aria-label="Site">
+    <a class="brand" href="https://nikaia-lang.org/"><img src="assets/logo.png" alt="" width="28" height="28"> Nikaia</a>
+    <a href="https://github.com/Nikaia-Foundation/programming-languages">GitHub</a>
+  </nav>
+  <div class="wrap">
+    <h1>Programming languages</h1>
+    <p class="lead">General-purpose, AI, query, markup, shader, hardware and other computer languages in one directory.</p>
+    <form id="form" role="search">
+      <label class="sr" for="q">Search languages</label>
+      <input id="q" name="q" type="search" autocomplete="off" autocapitalize="off" spellcheck="false" placeholder="Name, person, .extension or topic">
+      <kbd aria-hidden="true">/</kbd>
+    </form>
+    <div id="timeline" aria-hidden="true"></div>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="kinds" role="group" aria-label="Category"></div>
+  <div class="tools">
+    <p id="count" role="status"></p>
+    <label>Paradigm <select id="paradigm"><option value="">Any</option></select></label>
+    <label>Typing
+      <select id="typing">
+        <option value="">Any</option>
+        <option value="static">Static</option>
+        <option value="dynamic">Dynamic</option>
+        <option value="gradual">Gradual</option>
+        <option value="none">None</option>
+      </select>
+    </label>
+    <label>Sort
+      <select id="sort">
+        <option value="">Relevance</option>
+        <option value="name">Name</option>
+        <option value="new">Newest first</option>
+        <option value="old">Oldest first</option>
+      </select>
+    </label>
+  </div>
+  <div id="results" tabindex="-1"></div>
+  <noscript><p class="empty">Search needs JavaScript. The complete list is also available as <a href="data/languages.json">JSON</a>.</p></noscript>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>Years are first public appearance and in some cases approximate.</p>
+    <p><a href="https://github.com/Nikaia-Foundation/programming-languages#add-a-language">Add or correct a language</a>
+    <a href="data/languages.json">Data as JSON</a>
+    <a href="https://nikaia-lang.org/impressum.html">Impressum</a>
+    <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+  </div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
