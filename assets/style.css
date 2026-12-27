@@ -32,6 +32,7 @@ a { color: var(--link); text-underline-offset: 3px; }
 .brand img { border-radius: 6px; }
 h1 { margin: 28px 0 8px; font-size: clamp(32px, 5.5vw, 52px); line-height: 1.05; letter-spacing: -.025em; color: #fff; }
 .lead { margin: 0 0 24px; max-width: 60ch; color: var(--night-fg); }
+.notice { margin: 12px 0 0; font-size: 14px; color: var(--night-muted); }
 #form { position: relative; margin: 0; }
 #q {
   width: 100%; height: 60px; padding: 0 56px 0 20px; font: inherit; font-size: 19px;
