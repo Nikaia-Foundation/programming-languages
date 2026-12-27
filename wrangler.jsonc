@@ -1,0 +1,11 @@
+// The Worker that serves this repository as static files at languages.nikaia-lang.org.
+// Cloudflare Workers Builds runs `npx wrangler deploy` on every push to `main`.
+// `.assetsignore` lists what is not published.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "programming-languages",
+  "compatibility_date": "2026-09-01",
+  "assets": { "directory": "." },
+  "workers_dev": false,
+  "routes": [{ "pattern": "languages.nikaia-lang.org", "custom_domain": true }]
+}
