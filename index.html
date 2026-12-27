@@ -34,18 +34,37 @@
 
 <main class="wrap">
   <div id="kinds" role="group" aria-label="Category"></div>
+  <div id="filters">
+    <div class="line">
+      <div id="main-features" role="group" aria-label="Guarantees"></div>
+      <label>Runtime overhead <select id="overhead"><option value="">Any</option></select></label>
+      <button type="button" id="more" aria-expanded="false" aria-controls="advanced"><span>Advanced filters</span> <small></small></button>
+    </div>
+    <div id="advanced" hidden>
+      <div class="selects">
+        <label>Memory management <select id="memory"><option value="">Any</option></select></label>
+        <label>Paradigm <select id="paradigm"><option value="">Any</option></select></label>
+        <label>Typing
+          <select id="typing">
+            <option value="">Any</option>
+            <option value="static">Static</option>
+            <option value="dynamic">Dynamic</option>
+            <option value="gradual">Gradual</option>
+            <option value="none">Untyped or not stated</option>
+          </select>
+        </label>
+      </div>
+      <div id="more-features"></div>
+      <label class="check"><input type="checkbox" id="partial"> <span><b>Include partial support</b> Opt-in, or only part of the guarantee</span></label>
+      <details class="help"><summary>How runtime overhead is classed</summary>
+        <p>By what the main implementation adds at run time by design, not by benchmark results.</p>
+        <dl id="classes"></dl>
+      </details>
+    </div>
+  </div>
   <div class="tools">
     <p id="count" role="status"></p>
-    <label>Paradigm <select id="paradigm"><option value="">Any</option></select></label>
-    <label>Typing
-      <select id="typing">
-        <option value="">Any</option>
-        <option value="static">Static</option>
-        <option value="dynamic">Dynamic</option>
-        <option value="gradual">Gradual</option>
-        <option value="none">None</option>
-      </select>
-    </label>
+    <button type="button" id="clear" hidden>Clear filters</button>
     <label>Sort
       <select id="sort">
         <option value="">Relevance</option>
@@ -55,15 +74,17 @@
       </select>
     </label>
   </div>
+  <p id="hint" hidden>Only languages with a quoted source for this property are listed. A missing language may still have it.</p>
   <div id="results" tabindex="-1"></div>
   <noscript><p class="empty">Search needs JavaScript. The complete list is also available as <a href="data/languages.json">JSON</a>.</p></noscript>
 </main>
 
 <footer>
   <div class="wrap">
-    <p>Years are first public appearance and in some cases approximate.</p>
+    <p>Every fact is backed by a quoted source: open “sources” below an entry. The categories are our own sorting.</p>
     <p><a href="https://github.com/Nikaia-Foundation/programming-languages#add-a-language">Add or correct a language</a>
-    <a href="data/languages.json">Data as JSON</a>
+    <a href="data/languages.json">Data</a>
+    <a href="data/evidence.json">Sources</a>
     <a href="impressum.html">Impressum</a>
     <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
   </div>

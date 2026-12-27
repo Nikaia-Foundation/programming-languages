@@ -21,10 +21,57 @@ const CATEGORIES = {
   esoteric: "Esoteric",
 };
 
+// Guarantees: id -> [label, explanation]. The first MAIN ones are always visible.
+const FEATURES = {
+  memorySafe: ["Memory safe", "No access out of bounds or after free"],
+  dataRaceFree: ["No data races", "Tasks cannot change the same value at the same time"],
+  nullSafe: ["Null safe", "A missing value is a case the compiler makes you handle"],
+  checkedErrors: ["Errors must be handled", "An ignored failure is a compile error"],
+  noGcPauses: ["No GC pauses", "No tracing garbage collector stops the program"],
+  overflowChecked: ["Integer overflow caught", "Checked, or impossible with big integers"],
+  exhaustive: ["Exhaustive matching", "Every case of a type has to be covered"],
+  immutableDefault: ["Immutable by default", "A value changes only where marked"],
+  contracts: ["Contracts", "Preconditions, postconditions or invariants in the language"],
+  provenContracts: ["Compile-time proofs", "Contracts or refined types are proved before the program runs"],
+  termination: ["Termination checked", "The compiler shows that functions end"],
+  effects: ["Effects in types", "A signature shows side effects"],
+  taskIsolation: ["Crash isolation", "A failing task does not stop the others"],
+  structuredConcurrency: ["Structured concurrency", "A task cannot outlive the scope that started it"],
+  deadlockFree: ["No deadlocks", "Ruled out by the design of the language"],
+  taint: ["Outside data tracked", "Input has to be checked before sensitive use"],
+  sandbox: ["Sandboxed", "No access to files or network unless granted"],
+};
+const MAIN = 5;
+
+// Runtime overhead 1 to 7: [label, example, mechanism].
+const OVERHEAD = [
+  ["Zero", "C", "Machine code without garbage collection, automatic reference counting or required run-time checks"],
+  ["Very small", "Rust", "Machine code without garbage collection or automatic reference counting; the language keeps some run-time checks"],
+  ["Small", "Koka", "Machine code with reference counting that the compiler reduces and reuses"],
+  ["Medium", "Go", "Machine code with a garbage collector or ordinary reference counting"],
+  ["Bytecode VM", "Java", "Bytecode compiled ahead and run by a virtual machine with a JIT compiler"],
+  ["High", "JavaScript", "Run from source by an engine with a JIT compiler"],
+  ["Very high", "Python", "Interpreted, without a JIT compiler by default"],
+];
+
+const MEMORY = {
+  manual: "Manual",
+  ownership: "Decided by the compiler",
+  "reference counting": "Reference counting",
+  "reference counting with cycle collection": "Reference counting with cycle collection",
+  "garbage collection": "Garbage collection",
+  none: "No heap",
+};
+
 const $ = (id) => document.getElementById(id);
-const FILTERS = ["q", "paradigm", "typing", "sort"];
+const SELECTS = ["overhead", "memory", "paradigm", "typing", "sort"];
+const FILTERS = ["q", ...SELECTS];
+const ADVANCED = ["memory", "paradigm", "typing"];
+const boxes = () => [...document.querySelectorAll("#filters [data-feature]")];
+const wanted = () => boxes().filter((b) => b.checked).map((b) => b.dataset.feature);
 let languages = [];
 let category = "";
+let evidence; // promise of data/evidence.json, loaded when a source list is first opened
 
 const fold = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 const escapeHtml = (s) =>
@@ -35,6 +82,8 @@ function prepare(l) {
   l.key = fold(l.name);
   l.names = [l.key, ...l.key.split(/[\s-]+/), ...l.aliases.map(fold)];
   l.exts = l.extensions.map(fold);
+  l.features ??= {};
+  if (l.memory && !/collection$/.test(l.memory)) l.features.noGcPauses = "yes";
   l.text = fold([
     l.name, ...l.aliases, ...l.extensions, l.year, l.by, l.about, l.typing,
     ...l.paradigms, ...l.categories.map((c) => CATEGORIES[c]),
@@ -80,19 +129,55 @@ function mark(text, terms) {
 function row(l, terms) {
   const typing = l.typing === "none" ? [] : [`${l.typing} typing`];
   const facts = [...l.categories.map((c) => CATEGORIES[c]), ...l.paradigms, ...typing];
+  const having = (value) => Object.keys(FEATURES).filter((f) => l.features[f] === value).map((f) => FEATURES[f][0]).join(", ").replace(/[A-Z](?=[a-z])/g, (c) => c.toLowerCase());
+  const runtime = [
+    l.overhead && `${OVERHEAD[l.overhead - 1][0]} runtime overhead`,
+    l.memory && `memory: ${MEMORY[l.memory].toLowerCase()}`,
+  ].filter(Boolean).join(", ");
   const influences = l.influences.map((name) => {
     const other = languages.find((o) => o.name === name);
     return other ? `<a href="#${other.id}">${escapeHtml(name)}</a>` : escapeHtml(name);
   });
   const ext = l.extensions.map((e) => `<code>${mark(e, terms)}</code>`).join(" ");
   return `<article id="${escapeHtml(l.id)}">
-    <time datetime="${l.year}">${l.year}</time>
+    <time datetime="${l.year}">${l.year}<small>${escapeHtml(l.yearOf)}</small></time>
     <div><h2><a href="${escapeHtml(l.url)}">${mark(l.name, terms)}</a></h2>
-      <p class="by">${mark(l.by, terms)}</p>${ext && `<p class="by">${ext}</p>`}</div>
+      <p class="by">${mark(l.by, terms)}</p>${ext && `<p class="by">${ext}</p>`}${l.official ? "" : `<p class="by">No official site, link to a reference</p>`}</div>
     <div><p>${mark(l.about, terms)}</p>
+      ${l.distinct ? `<p class="meta">${escapeHtml(l.distinct)}</p>` : ""}
       <p class="meta">${escapeHtml(facts.join(", "))}</p>
-      ${influences.length ? `<p class="meta">Influenced by ${influences.join(", ")}</p>` : ""}</div>
+      ${runtime ? `<p class="meta">${escapeHtml(runtime)}${l.implementation ? `. Applies to: ${escapeHtml(l.implementation)}` : ""}</p>` : ""}
+      ${having("yes") ? `<p class="meta has">Guaranteed: ${escapeHtml(having("yes"))}</p>` : ""}
+      ${having("partial") ? `<p class="meta">Partly: ${escapeHtml(having("partial"))}</p>` : ""}
+      ${influences.length ? `<p class="meta">Influenced by ${influences.join(", ")}</p>` : ""}
+      <details><summary>${l.sources} ${l.sources === 1 ? "source" : "sources"}</summary><div></div></details></div>
   </article>`;
+}
+
+// "paradigm:functional" -> "Functional paradigm"
+function claim(field) {
+  const [kind, ...rest] = field.split(":");
+  const value = rest.join(":");
+  if (FEATURES[kind]) return FEATURES[kind][0];
+  return {
+    year: "Year", by: "Creator", typing: "Typing", official: "Website", about: "Description", distinct: "Not to be confused", overhead: "Runtime overhead", memory: "Memory management",
+    paradigm: `Paradigm ${value}`, influence: `Influenced by ${value}`, extension: `File extension ${value}`, alias: `Also ${value}`,
+  }[kind];
+}
+
+async function showSources(details) {
+  const box = details.lastElementChild;
+  if (box.childElementCount) return;
+  try {
+    evidence ??= fetch("data/evidence.json").then((r) => (r.ok ? r.json() : Promise.reject(r.status)));
+    const sources = (await evidence)[details.closest("article").id];
+    box.innerHTML = `<ol>${sources.map((s) => `<li><a href="${escapeHtml(s.url)}">${escapeHtml(s.title)}</a>, read ${s.read}
+      <dl>${s.quotes.map((q) => `<dt>${escapeHtml(q.for.map(claim).join(", "))}</dt>
+        <dd><q>${escapeHtml(q.quote)}</q>${q.note ? ` ${escapeHtml(q.note)}` : ""}</dd>`).join("")}</dl></li>`).join("")}</ol>`;
+  } catch {
+    evidence = undefined;
+    box.textContent = "The sources could not be loaded. Close and open this list to try again.";
+  }
 }
 
 function render() {
@@ -100,11 +185,18 @@ function render() {
   const phrase = terms.join(" ");
   const paradigm = $("paradigm").value;
   const typing = $("typing").value;
+  const memory = $("memory").value;
+  const overhead = Number($("overhead").value);
+  const features = wanted();
+  const partial = $("partial").checked;
   const sort = $("sort").value;
 
-  const found = languages
+  const matches = (partial) => languages
     .map((l) => ({ l, s: score(l, terms, phrase) }))
-    .filter(({ l, s }) => s && (!paradigm || l.paradigms.includes(paradigm)) && (!typing || l.typing === typing));
+    .filter(({ l, s }) => s && (!paradigm || l.paradigms.includes(paradigm)) && (!typing || l.typing === typing)
+      && (!memory || l.memory === memory) && (!overhead || l.overhead <= overhead)
+      && features.every((f) => l.features[f] === "yes" || (partial && l.features[f])));
+  const found = matches(partial);
 
   // The numbers on the buttons follow the search and the other filters.
   for (const b of $("kinds").children) {
@@ -120,12 +212,20 @@ function render() {
     new: (a, b) => b.l.year - a.l.year || byName(a, b),
     old: (a, b) => a.l.year - b.l.year || byName(a, b),
   }[sort];
-  const shown = found.filter(({ l }) => !category || l.categories.includes(category)).sort(order);
+  const inCategory = ({ l }) => !category || l.categories.includes(category);
+  const shown = found.filter(inCategory).sort(order);
+  const partly = shown.length || partial || !features.length ? 0 : matches(true).filter(inCategory).length;
 
+  const advanced = ADVANCED.filter((id) => $(id).value).length + partial
+    + features.filter((f) => Object.keys(FEATURES).indexOf(f) >= MAIN).length;
+  $("more").lastElementChild.textContent = advanced || "";
+  $("clear").hidden = !(advanced || features.length || overhead || category || terms.length);
+  $("hint").hidden = !(features.length || overhead || memory);
   $("count").textContent = `${shown.length} ${shown.length === 1 ? "language" : "languages"}`;
   $("results").innerHTML = shown.length
     ? shown.map(({ l }) => row(l, terms)).join("")
-    : `<p class="empty">No language matches this search and these filters.<br><button type="button" id="reset">Clear search and filters</button></p>`;
+    : `<p class="empty">No language matches this search and these filters.<br>${
+      partly ? `<button type="button" id="widen">Include partial support (${partly})</button><br>` : ""}<button type="button" id="reset">Clear search and filters</button></p>`;
 
   const hits = new Set(shown.map(({ l }) => l.id));
   for (const dot of $("timeline").querySelectorAll("a")) {
@@ -157,6 +257,7 @@ function drawTimeline() {
 
 function clearFilters() {
   for (const id of FILTERS) $(id).value = "";
+  for (const b of [...boxes(), $("partial")]) b.checked = false;
   category = "";
 }
 
@@ -166,6 +267,9 @@ function readUrl() {
     $(id).value = p.get(id) || "";
     if ($(id).selectedIndex === -1) $(id).value = "";
   }
+  const has = (p.get("has") || "").split(",");
+  for (const b of boxes()) b.checked = has.includes(b.dataset.feature);
+  $("partial").checked = p.has("partial");
   category = Object.hasOwn(CATEGORIES, p.get("category") || "") ? p.get("category") : "";
 }
 
@@ -173,14 +277,21 @@ function readUrl() {
 function writeUrl() {
   const p = new URLSearchParams();
   for (const id of FILTERS) if ($(id).value.trim()) p.set(id, $(id).value.trim());
+  if (wanted().length) p.set("has", wanted().join(","));
+  if ($("partial").checked) p.set("partial", "1");
   if (category) p.set("category", category);
-  const query = p.toString();
+  const query = p.toString().replaceAll("%2C", ",");
   history.replaceState(null, "", location.pathname + (query ? `?${query}` : ""));
 }
 
 function update() {
   writeUrl();
   render();
+}
+
+function showAdvanced(open) {
+  $("advanced").hidden = !open;
+  $("more").setAttribute("aria-expanded", open);
 }
 
 // A link to a language that the current filters hide clears them first.
@@ -218,13 +329,29 @@ async function start() {
     $("paradigm").add(new Option(p[0].toUpperCase() + p.slice(1), p));
   }
 
+  OVERHEAD.forEach(([label, example], i) => {
+    $("overhead").add(new Option(`${i ? "Up to " : ""}${i ? label.toLowerCase().replace("vm", "VM") : label} (${example})`, i + 1));
+  });
+  $("classes").innerHTML = OVERHEAD.map(([label, example, text]) => `<dt>${label}, such as ${example}</dt><dd>${text}</dd>`).join("");
+  for (const [value, label] of Object.entries(MEMORY)) $("memory").add(new Option(label, value));
+  const feature = ([id, [label, text]], main) => main
+    ? `<label title="${text}"><input type="checkbox" data-feature="${id}"> ${label}</label>`
+    : `<label class="check"><input type="checkbox" data-feature="${id}"> <span><b>${label}</b> ${text}</span></label>`;
+  const all = Object.entries(FEATURES);
+  $("main-features").innerHTML = all.slice(0, MAIN).map((f) => feature(f, true)).join("");
+  $("more-features").innerHTML = all.slice(MAIN).map((f) => feature(f)).join("");
+
   readUrl();
+  showAdvanced(!!($("partial").checked || ADVANCED.some((id) => $(id).value) || $("more-features").querySelector(":checked")));
   drawTimeline();
   render();
   showTarget();
 
   $("q").addEventListener("input", update);
-  for (const id of ["paradigm", "typing", "sort"]) $(id).addEventListener("change", update);
+  $("sort").addEventListener("change", update);
+  $("filters").addEventListener("change", update);
+  $("more").addEventListener("click", () => showAdvanced($("advanced").hidden));
+  $("clear").addEventListener("click", () => { clearFilters(); update(); $("q").focus(); });
   $("form").addEventListener("submit", (e) => {
     e.preventDefault();
     $("results").focus();
@@ -236,11 +363,20 @@ async function start() {
     update();
   });
   $("results").addEventListener("click", (e) => {
+    if (e.target.id === "widen") {
+      $("partial").checked = true;
+      showAdvanced(true);
+      update();
+      $("results").focus();
+      return;
+    }
     if (e.target.id !== "reset") return;
     clearFilters();
     update();
     $("q").focus();
   });
+  // "toggle" does not bubble, so listen in the capture phase.
+  $("results").addEventListener("toggle", (e) => { if (e.target.open) showSources(e.target); }, true);
   document.addEventListener("keydown", (e) => {
     if (e.key !== "/" || e.ctrlKey || e.metaKey || e.altKey || e.target.matches("input, select, textarea")) return;
     e.preventDefault();
