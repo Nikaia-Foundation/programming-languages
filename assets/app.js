@@ -344,7 +344,7 @@ function drawTimeline() {
   html += "</svg>";
   // The last year and the decades are labelled first, then every other year that has room.
   const placed = [];
-  const room = span > 1 ? 50 : 42;
+  const room = span > 1 ? 58 : 42;
   const rank = ({ year }) => (year === last ? 0 : year % 10 === 0 ? 1 : 2);
   for (const { year, x, width } of [...years].sort((a, b) => rank(a) - rank(b) || b.year - a.year)) {
     const middle = Math.min(Math.max((x + width / 2) * unit, room / 2), box.clientWidth - room / 2);
