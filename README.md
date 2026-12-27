@@ -92,11 +92,15 @@ request.
   version 1.0 or not ready for production by its own account. 1 experiment: a prototype, thesis,
   hobby project or design, and every language that is no longer maintained.
 - `ai`: optional, whether the language itself was made with AI, the colour in the timeline.
-  `made`: AI wrote most of it. `assisted`: a smaller part, or people built it first and extended
-  it with AI later. It needs a statement by the authors, or our own count: at least 5 commits and
-  5 % of the last 12 months in the main repository name an AI tool as author or co-author. For languages from before 2022 the site shows the
-  field as "Older language, now developed with AI" and does not colour them in the timeline, because
-  they were not created with AI. Without the field no use of AI is known, which does not rule it out.
+  `made`: AI wrote most of it, by the authors' statement or by at least half of all commits.
+  `assisted`: a part of it. `little`: under a tenth of all commits, mostly older languages that
+  people built and now develop further with AI. The field
+  needs a statement by the authors, or our own count: at least 5 commits and 5 % of the last
+  12 months in the main repository name an AI tool as author or co-author. Without a count,
+  `assisted` is used, or `little` before 2022. Not every use of AI is named in a commit, so the
+  real share can be higher, and without the field no use of AI is known, which does not rule it out.
+- `aiShare`: optional, the counted share of all commits in percent. Left out where `made` rests on the
+  authors' statement and the count is lower.
 - `status`: optional list. `research`: made in or for research. `in development`: the project
   itself says that it is experimental, before version 1.0 or not ready for production, and it
   had a commit within the last six months when checked. `inactive`: archived, discontinued,

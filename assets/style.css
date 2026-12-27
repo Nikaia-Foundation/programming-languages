@@ -43,11 +43,12 @@ kbd { position: absolute; right: 18px; top: 17px; width: 26px; line-height: 24px
 #q:focus + kbd, #q:not(:placeholder-shown) + kbd { display: none; }
 
 /* One mark per language, stacked by year: size = maturity, colour = use of AI, grey = not in the results. */
-.top { --human: #c4922e; --assisted: #d9599b; --made: #5b8def; }
+.top { --human: #c98f22; --little: #eed7a4; --assisted: #8fb4f7; --made: #3568de; }
 #timeline { position: relative; height: 270px; margin-top: 20px; }
 #timeline svg { display: block; }
 #timeline a { fill: #35435a; transition: fill .15s; }
 #timeline a.hit { fill: var(--human); }
+#timeline a.hit.little { fill: var(--little); }
 #timeline a.hit.assisted { fill: var(--assisted); }
 #timeline a.hit.made { fill: var(--made); }
 #timeline a:hover { fill: #fff; }
@@ -57,6 +58,7 @@ kbd { position: absolute; right: 18px; top: 17px; width: 26px; line-height: 24px
 .legend li { display: flex; align-items: center; gap: 8px; }
 .legend i { width: var(--size, 12px); height: var(--size, 12px); background: var(--human); }
 .legend #sizes i { background: var(--night-muted); }
+.legend i.little { background: var(--little); }
 .legend i.assisted { background: var(--assisted); }
 .legend i.made { background: var(--made); }
 #timeline span { position: absolute; bottom: 8px; transform: translateX(-50%); font-size: 13px; line-height: 18px; white-space: nowrap; text-align: center; font-variant-numeric: tabular-nums; color: var(--night-muted); }

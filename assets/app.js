@@ -79,10 +79,8 @@ const atLeast = (l, level) => !level || (level === 1 ? l.maturity === 1 : l.matu
 const PAGE = 100; // rows added to the list at a time
 
 // How much of the language itself was made with AI. "" = no sign of it is known.
-// "later" is not in the data: a language from before AI_SINCE cannot have been created with AI,
-// so the field then only says that AI works on it today, and the timeline does not colour it.
-const AI = { made: "Mostly made with AI", assisted: "Partly made with AI", later: "Older language, now developed with AI", "": "No AI use known" };
-const AI_SINCE = 2022;
+const AI = { made: "Mostly made with AI", assisted: "Partly made with AI", little: "Small part made with AI", "": "No AI use known" };
+const AI_ORDER = ["", "little", "assisted", "made"];
 
 const $ = (id) => document.getElementById(id);
 const SELECTS = ["maturity", "ai", "status", "overhead", "memory", "paradigm", "typing", "sort"];
@@ -106,7 +104,7 @@ function prepare(l) {
   l.exts = l.extensions.map(fold);
   l.features ??= {};
   l.status ??= [];
-  l.ai = l.ai ? (l.year < AI_SINCE ? "later" : l.ai) : "";
+  l.ai ??= "";
   if (l.memory && !/collection$/.test(l.memory)) l.features.noGcPauses = "yes";
   l.text = fold([
     l.name, ...l.aliases, ...l.extensions, l.year, l.by, l.about, l.typing,
@@ -159,7 +157,7 @@ function row(l, terms) {
     l.overhead && `${OVERHEAD[l.overhead - 1][0]} runtime overhead`,
     l.memory && `memory: ${MEMORY[l.memory].toLowerCase()}`,
   ].filter(Boolean).join(", ");
-  const status = [MATURITY[l.maturity - 1], ...l.status.filter((s) => s === "research").map((s) => STATUS[s]), l.ai && AI[l.ai]].filter(Boolean);
+  const status = [MATURITY[l.maturity - 1], ...l.status.filter((s) => s === "research").map((s) => STATUS[s]), l.ai && AI[l.ai] + (l.aiShare === undefined ? "" : ` (${l.aiShare || "under 1"} % of commits)`)].filter(Boolean);
   const influences = l.influences.map((name) => {
     const other = languages.find((o) => o.name === name);
     return other ? `<a href="#${other.id}">${escapeHtml(name)}</a>` : escapeHtml(name);
@@ -287,7 +285,7 @@ function drawTimeline() {
   const stacks = {};
   for (const l of languages) (stacks[start(l)] ??= []).push(l);
   for (const stack of Object.values(stacks)) {
-    stack.sort((a, b) => b.maturity - a.maturity || a.ai.replace("later", "").localeCompare(b.ai.replace("later", "")) || a.key.localeCompare(b.key, "en"));
+    stack.sort((a, b) => b.maturity - a.maturity || AI_ORDER.indexOf(a.ai) - AI_ORDER.indexOf(b.ai) || a.key.localeCompare(b.key, "en"));
   }
   // Fills rows of `width` units, the biggest marks at the bottom and smaller ones in the gaps.
   const pack = (stack, width) => {
@@ -439,7 +437,7 @@ async function start() {
   for (const [value, label] of [[2, "Without experiments"], [3, "Production-ready or established"], [4, "Established"], [1, "Only experiments"]]) $("maturity").add(new Option(label, value));
   for (const [value, label] of Object.entries(AI)) $("ai").add(new Option(label, value || "none"));
   $("sizes").innerHTML = MATURITY.map((label, i) => `<li><i style="--size:${SIZE[i] * 2}px"></i>${label}</li>`).join("");
-  $("colours").innerHTML = ["", "assisted", "made"].map((id) => `<li><i class="${id}"></i>${id ? AI[id] : "Created without known AI use"}</li>`).join("");
+  $("colours").innerHTML = AI_ORDER.map((id) => `<li><i class="${id}"></i>${AI[id]}</li>`).join("");
   for (const [value, label] of Object.entries(STATUS)) $("status").add(new Option(label, value));
   OVERHEAD.forEach(([label, example], i) => {
     $("overhead").add(new Option(`${i ? "Up to " : ""}${i ? label.toLowerCase().replace("vm", "VM") : label} (${example})`, i + 1));
