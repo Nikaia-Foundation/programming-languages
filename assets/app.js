@@ -274,7 +274,8 @@ function render() {
   }
 }
 
-function drawTimeline() {
+// `room` is the least distance between two labels.
+function drawTimeline(room = $("timeline").clientWidth < 600 ? 58 : 42) {
   const box = $("timeline");
   // Narrow screens group five years, otherwise the marks would be too small to see.
   const span = box.clientWidth < 600 ? 5 : 1;
@@ -344,7 +345,6 @@ function drawTimeline() {
   html += "</svg>";
   // The last year and the decades are labelled first, then every other year that has room.
   const placed = [];
-  const room = span > 1 ? 58 : 42;
   const rank = ({ year }) => (year === last ? 0 : year % 10 === 0 ? 1 : 2);
   for (const { year, x, width } of [...years].sort((a, b) => rank(a) - rank(b) || b.year - a.year)) {
     const middle = Math.min(Math.max((x + width / 2) * unit, room / 2), box.clientWidth - room / 2);
@@ -414,6 +414,20 @@ function showTarget() {
   // set it again: that scrolls to the row and applies :target.
   history.replaceState(null, "", location.pathname + location.search);
   location.hash = id;
+}
+
+// Shares the address with the search and the filters: the system's own dialog where there is one, otherwise a copied link.
+async function share() {
+  const url = location.href;
+  if (navigator.share) return navigator.share({ title: document.title, url }).catch(() => {}); // closed by the user
+  try {
+    await navigator.clipboard.writeText(url);
+    const label = $("share").querySelector("span");
+    label.textContent = "Link copied";
+    setTimeout(() => { label.textContent = "Share"; }, 2500);
+  } catch {
+    prompt("Copy this link:", url);
+  }
 }
 
 async function start() {
@@ -509,4 +523,5 @@ async function start() {
   });
 }
 
+$("share").addEventListener("click", share);
 start();

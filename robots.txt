@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://languages.nikaia-lang.org/sitemap.xml

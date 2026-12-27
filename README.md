@@ -4,13 +4,14 @@ A searchable directory of programming languages and other computer languages: es
 research languages, languages in development, languages for AI agents, and query, markup,
 configuration, shader, hardware, quantum, proof and esoteric ones.
 
-Live at <https://languages.nikaia-lang.org>. It is a static site without a build step or dependencies.
+Live at <https://languages.nikaia-lang.org>. It is a static site without dependencies.
 
 | File | Content |
 | --- | --- |
 | `index.html` | the page |
 | `assets/app.js` | search, filters, timeline |
 | `assets/style.css` | styling, light and dark |
+| `all.html`, `sitemap.xml`, `assets/share.png` | plain list for search engines and preview image for social networks, written by `tools/build.js` |
 | `data/languages.json` | every entry |
 | `data/evidence/` | the source and the quoted sentence behind every value, by entry id; one file per first character of the id |
 
@@ -22,6 +23,11 @@ python3 -m http.server 8000
 
 Then open <http://localhost:8000>. Opening `index.html` directly does not work, because
 browsers do not load the JSON file from `file://`.
+
+## After a change of the data
+
+`node tools/build.js` writes the plain list, the sitemap and the preview image again. It needs
+[Playwright](https://playwright.dev) with Chromium. The page itself works without this step.
 
 ## Publishing
 
