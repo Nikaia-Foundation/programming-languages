@@ -75,9 +75,14 @@ const STATUS = {
 // Maturity today: 1 to 4 -> label. The timeline draws a mark of 2, 3, 4 or 6 units.
 const MATURITY = ["Experiment or no longer maintained", "Early, not yet production-ready", "Production-ready", "Established"];
 const SIZE = [2, 3, 4, 6];
+const atLeast = (l, level) => !level || (level === 1 ? l.maturity === 1 : l.maturity >= level);
+const PAGE = 100; // rows added to the list at a time
 
 // How much of the language itself was made with AI. "" = no sign of it is known.
-const AI = { made: "Mostly made with AI", assisted: "Partly made with AI", "": "No AI use known" };
+// "later" is not in the data: a language from before AI_SINCE cannot have been created with AI,
+// so the field then only says that AI works on it today, and the timeline does not colour it.
+const AI = { made: "Mostly made with AI", assisted: "Partly made with AI", later: "Older language, now developed with AI", "": "No AI use known" };
+const AI_SINCE = 2022;
 
 const $ = (id) => document.getElementById(id);
 const SELECTS = ["maturity", "ai", "status", "overhead", "memory", "paradigm", "typing", "sort"];
@@ -87,7 +92,8 @@ const boxes = () => [...document.querySelectorAll("#filters [data-feature]")];
 const wanted = () => boxes().filter((b) => b.checked).map((b) => b.dataset.feature);
 let languages = [];
 let category = "";
-let evidence; // promise of data/evidence.json, loaded when a source list is first opened
+let limit = PAGE; // rows in the list now
+const evidence = {}; // first character of an id -> promise of data/evidence/<character>.json
 
 const fold = (s) => s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase();
 const escapeHtml = (s) =>
@@ -100,7 +106,7 @@ function prepare(l) {
   l.exts = l.extensions.map(fold);
   l.features ??= {};
   l.status ??= [];
-  l.ai ??= "";
+  l.ai = l.ai ? (l.year < AI_SINCE ? "later" : l.ai) : "";
   if (l.memory && !/collection$/.test(l.memory)) l.features.noGcPauses = "yes";
   l.text = fold([
     l.name, ...l.aliases, ...l.extensions, l.year, l.by, l.about, l.typing,
@@ -191,13 +197,14 @@ async function showSources(details) {
   const box = details.lastElementChild;
   if (box.childElementCount) return;
   try {
-    evidence ??= fetch("data/evidence.json").then((r) => (r.ok ? r.json() : Promise.reject(r.status)));
-    const sources = (await evidence)[details.closest("article").id];
+    const { id } = details.closest("article");
+    evidence[id[0]] ??= fetch(`data/evidence/${id[0]}.json`).then((r) => (r.ok ? r.json() : Promise.reject(r.status)));
+    const sources = (await evidence[id[0]])[id];
     box.innerHTML = `<ol>${sources.map((s) => `<li><a href="${escapeHtml(s.url)}">${escapeHtml(s.title)}</a>, read ${s.read}
       <dl>${s.quotes.map((q) => `<dt>${escapeHtml(q.for.map(claim).join(", "))}</dt>
         <dd>${q.quote ? `<q>${escapeHtml(q.quote)}</q>` : ""}${q.note ? ` ${escapeHtml(q.note)}` : ""}</dd>`).join("")}</dl></li>`).join("")}</ol>`;
   } catch {
-    evidence = undefined;
+    delete evidence[details.closest("article").id[0]];
     box.textContent = "The sources could not be loaded. Close and open this list to try again.";
   }
 }
@@ -219,7 +226,7 @@ function render() {
   const matches = (partial) => languages
     .map((l) => ({ l, s: score(l, terms, phrase) }))
     .filter(({ l, s }) => s && (!paradigm || l.paradigms.includes(paradigm)) && (!typing || l.typing === typing)
-      && (!maturity || l.maturity === maturity) && (!ai || l.ai === (ai === "none" ? "" : ai))
+      && atLeast(l, maturity) && (!ai || l.ai === (ai === "none" ? "" : ai))
       && (!status || l.status.includes(status)) && (!memory || l.memory === memory) && (!overhead || l.overhead <= overhead)
       && features.every((f) => l.features[f] === "yes" || (partial && l.features[f])));
   const found = matches(partial);
@@ -228,15 +235,16 @@ function render() {
   for (const b of $("kinds").children) {
     const id = b.dataset.id;
     b.setAttribute("aria-pressed", id === category);
-    b.lastElementChild.textContent = found.filter(({ l }) => !id || l.categories.includes(id)).length;
+    b.lastElementChild.textContent = found.filter(({ l }) => !id || l.categories.includes(id)).length.toLocaleString("en");
   }
 
   const byName = (a, b) => a.l.key.localeCompare(b.l.key, "en");
+  const byMaturity = (a, b) => b.l.maturity - a.l.maturity || byName(a, b);
   const order = {
-    "": (a, b) => b.s - a.s || byName(a, b),
+    "": (a, b) => b.s - a.s || byMaturity(a, b),
     name: byName,
-    new: (a, b) => b.l.year - a.l.year || byName(a, b),
-    old: (a, b) => a.l.year - b.l.year || byName(a, b),
+    new: (a, b) => b.l.year - a.l.year || byMaturity(a, b),
+    old: (a, b) => a.l.year - b.l.year || byMaturity(a, b),
   }[sort];
   const inCategory = ({ l }) => !category || l.categories.includes(category);
   const shown = found.filter(inCategory).sort(order);
@@ -247,15 +255,24 @@ function render() {
   $("more").lastElementChild.textContent = advanced || "";
   $("clear").hidden = !(advanced || features.length || overhead || maturity || category || terms.length);
   $("hint").hidden = !(features.length || overhead || memory || status);
-  $("count").textContent = `${shown.length} ${shown.length === 1 ? "language" : "languages"}`;
+  $("count").textContent = `${shown.length.toLocaleString("en")} ${shown.length === 1 ? "language" : "languages"}`;
   $("results").innerHTML = shown.length
-    ? shown.map(({ l }) => row(l, terms)).join("")
+    ? shown.slice(0, limit).map(({ l }) => row(l, terms)).join("")
     : `<p class="empty">No language matches this search and these filters.<br>${
       partly ? `<button type="button" id="widen">Include partial support (${partly})</button><br>` : ""}<button type="button" id="reset">Clear search and filters</button></p>`;
+
+  const left = shown.length - limit;
+  $("next").hidden = left <= 0;
+  $("next").textContent = `Show ${Math.min(left, PAGE)} more (${left.toLocaleString("en")} left)`;
 
   const hits = new Set(shown.map(({ l }) => l.id));
   for (const dot of $("timeline").querySelectorAll("a")) {
     dot.classList.toggle("hit", hits.has(dot.dataset.id));
+  }
+  // The number below a year follows the search and the filters as well.
+  for (const label of $("timeline").querySelectorAll("span")) {
+    const [from, to] = label.dataset.years.split("-").map(Number);
+    label.lastElementChild.textContent = shown.filter(({ l }) => l.year >= from && l.year <= to).length.toLocaleString("en");
   }
 }
 
@@ -266,31 +283,32 @@ function drawTimeline() {
   const start = (l) => l.year - l.year % span;
   const first = Math.min(...languages.map(start));
   const last = Math.max(...languages.map(start));
-  const height = box.clientHeight - 36;
+  const height = box.clientHeight - 50;
   const stacks = {};
   for (const l of languages) (stacks[start(l)] ??= []).push(l);
   for (const stack of Object.values(stacks)) {
-    stack.sort((a, b) => b.maturity - a.maturity || a.ai.localeCompare(b.ai) || a.key.localeCompare(b.key, "en"));
+    stack.sort((a, b) => b.maturity - a.maturity || a.ai.replace("later", "").localeCompare(b.ai.replace("later", "")) || a.key.localeCompare(b.key, "en"));
   }
-  // Fills rows of `width` units, the biggest marks at the bottom.
+  // Fills rows of `width` units, the biggest marks at the bottom and smaller ones in the gaps.
   const pack = (stack, width) => {
-    const rest = [...stack];
+    const queues = [...SIZE].reverse().map((size) => ({ size, next: 0, list: stack.filter((l) => SIZE[l.maturity - 1] === size) }));
+    const open = (q) => q.next < q.list.length;
     const marks = [];
     let bottom = 0;
-    while (rest.length) {
-      const rise = SIZE[rest[0].maturity - 1];
+    while (queues.some(open)) {
+      const rise = queues.find(open).size;
       let left = 0;
-      for (let i = 0; i < rest.length && left < width;) {
-        const size = SIZE[rest[i].maturity - 1];
-        if (left + size > width) { i++; continue; }
-        marks.push([rest.splice(i, 1)[0], left, bottom, size]);
-        left += size;
+      for (const q of queues) {
+        for (; open(q) && left + q.size <= width; left += q.size) marks.push([q.list[q.next++], left, bottom, q.size]);
       }
       bottom += rise;
     }
     return { marks, width, height: bottom };
   };
-  // A year is as wide as its languages need, so that one crowded year does not shrink all marks.
+  // A year grows in width and height alike, so its area shows how many languages appeared,
+  // and one crowded year does not shrink all marks. The most crowded year has the full height.
+  const area = (stack) => stack.reduce((sum, l) => sum + SIZE[l.maturity - 1] ** 2, 0);
+  const root = Math.sqrt(Math.max(...Object.values(stacks).map(area)));
   const layout = (unit) => {
     const years = [];
     let x = 0;
@@ -298,8 +316,8 @@ function drawTimeline() {
       const stack = stacks[year] ?? [];
       let column = { marks: [], width: 2 };
       if (stack.length) {
-        let width = Math.max(...stack.map((l) => SIZE[l.maturity - 1]));
-        while ((column = pack(stack, width)).height * unit > height && width < 400) width++;
+        let width = Math.max(SIZE[stack[0].maturity - 1], Math.round(Math.sqrt(area(stack)) * root * unit / height));
+        while ((column = pack(stack, width)).height * unit > height) width++;
       }
       years.push({ year, x, ...column });
       x += column.width + 1.5;
@@ -314,22 +332,29 @@ function drawTimeline() {
     else high = unit;
   }
   const unit = low;
-  let html = "";
-  let free = 0;
-  for (const { year, x, width, marks } of layout(unit).years) {
+  let html = `<svg width="${box.clientWidth}" height="${height}">`;
+  const { years } = layout(unit);
+  // Whole device pixels, so that small marks stay even and apart.
+  const pixel = (value) => Math.round(value * devicePixelRatio) / devicePixelRatio;
+  for (const { x, marks } of years) {
     for (const [l, left, bottom, size] of marks) {
-      const side = size * unit - Math.min(2, size * unit * .25);
-      html += `<a href="#${escapeHtml(l.id)}" data-id="${escapeHtml(l.id)}" class="${l.ai}" tabindex="-1" title="${escapeHtml(`${l.name}, ${l.year}. ${MATURITY[l.maturity - 1]}. ${AI[l.ai]}`)}" style="left:${(x + left) * unit}px;bottom:${34 + bottom * unit}px;width:${side}px;height:${side}px"></a>`;
-    }
-    const middle = Math.min(Math.max((x + width / 2) * unit, 16), box.clientWidth - 16);
-    if ((year % 10 === 0 || year === last) && middle >= free) {
-      html += `<span style="left:${middle}px">${year}</span>`;
-      free = middle + 44;
+      const [x1, y1, x2, y2] = [x + left, bottom, x + left + size, bottom + size].map((units) => pixel(units * unit));
+      const gap = Math.max(pixel(1 / devicePixelRatio), pixel(Math.min(2, size * unit * .25)));
+      html += `<a href="#${escapeHtml(l.id)}" data-id="${escapeHtml(l.id)}" class="${l.ai}" tabindex="-1"><title>${escapeHtml(`${l.name}, ${l.year}. ${MATURITY[l.maturity - 1]}. ${AI[l.ai]}`)}</title><rect x="${x1}" y="${height - y2 + gap}" width="${x2 - x1 - gap}" height="${y2 - y1 - gap}"/></a>`;
     }
   }
+  html += "</svg>";
+  // The last year and the decades are labelled first, then every other year that has room.
+  const placed = [];
+  const room = span > 1 ? 50 : 42;
+  const rank = ({ year }) => (year === last ? 0 : year % 10 === 0 ? 1 : 2);
+  for (const { year, x, width } of [...years].sort((a, b) => rank(a) - rank(b) || b.year - a.year)) {
+    const middle = Math.min(Math.max((x + width / 2) * unit, room / 2), box.clientWidth - room / 2);
+    if (placed.some((other) => Math.abs(other - middle) < room)) continue;
+    placed.push(middle);
+    html += `<span data-years="${year}-${year + span - 1}" style="left:${middle}px">${year}${span > 1 ? `–${String(Math.min(year + span - 1, new Date().getFullYear())).slice(2)}` : ""}<b></b></span>`;
+  }
   box.innerHTML = html;
-  // The legend shows the marks in the size they have in the graphic.
-  for (const [i, mark] of [...document.querySelectorAll("#sizes i")].entries()) mark.style.setProperty("--size", `${SIZE[i] * unit - Math.min(2, SIZE[i] * unit * .25)}px`);
 }
 
 function clearFilters() {
@@ -362,6 +387,7 @@ function writeUrl() {
 }
 
 function update() {
+  limit = PAGE;
   writeUrl();
   render();
 }
@@ -377,6 +403,10 @@ function showTarget() {
   if (!languages.some((l) => l.id === id)) return;
   const row = () => $("results").querySelector(`#${CSS.escape(id)}`);
   if (row()?.matches(":target")) return;
+  if (!row()) {
+    limit = Infinity;
+    render();
+  }
   if (!row()) {
     clearFilters();
     history.replaceState(null, "", location.pathname);
@@ -406,10 +436,10 @@ async function start() {
     $("paradigm").add(new Option(p[0].toUpperCase() + p.slice(1), p));
   }
 
-  for (const i of [4, 3, 2, 1]) $("maturity").add(new Option(MATURITY[i - 1], i));
+  for (const [value, label] of [[2, "Without experiments"], [3, "Production-ready or established"], [4, "Established"], [1, "Only experiments"]]) $("maturity").add(new Option(label, value));
   for (const [value, label] of Object.entries(AI)) $("ai").add(new Option(label, value || "none"));
   $("sizes").innerHTML = MATURITY.map((label, i) => `<li><i style="--size:${SIZE[i] * 2}px"></i>${label}</li>`).join("");
-  $("colours").innerHTML = ["", "assisted", "made"].map((id) => `<li><i class="${id}"></i>${AI[id]}</li>`).join("");
+  $("colours").innerHTML = ["", "assisted", "made"].map((id) => `<li><i class="${id}"></i>${id ? AI[id] : "Created without known AI use"}</li>`).join("");
   for (const [value, label] of Object.entries(STATUS)) $("status").add(new Option(label, value));
   OVERHEAD.forEach(([label, example], i) => {
     $("overhead").add(new Option(`${i ? "Up to " : ""}${i ? label.toLowerCase().replace("vm", "VM") : label} (${example})`, i + 1));
@@ -444,6 +474,12 @@ async function start() {
     category = b.dataset.id === category ? "" : b.dataset.id;
     update();
   });
+  $("next").addEventListener("click", () => {
+    const first = $("results").childElementCount;
+    limit += PAGE;
+    render();
+    $("results").children[first]?.querySelector("h2 a").focus();
+  });
   $("results").addEventListener("click", (e) => {
     if (e.target.id === "widen") {
       $("partial").checked = true;
@@ -465,7 +501,7 @@ async function start() {
     $("q").focus();
   });
   addEventListener("hashchange", showTarget);
-  addEventListener("popstate", () => { readUrl(); render(); });
+  addEventListener("popstate", () => { limit = PAGE; readUrl(); render(); });
   let width = innerWidth;
   addEventListener("resize", () => {
     if (innerWidth === width) return;

@@ -12,7 +12,7 @@ Live at <https://languages.nikaia-lang.org>. It is a static site without a build
 | `assets/app.js` | search, filters, timeline |
 | `assets/style.css` | styling, light and dark |
 | `data/languages.json` | every entry |
-| `data/evidence.json` | the source and the quoted sentence behind every value, by entry id |
+| `data/evidence/` | the source and the quoted sentence behind every value, by entry id; one file per first character of the id |
 
 ## Run it locally
 
@@ -37,17 +37,20 @@ please [report mistakes](https://github.com/Nikaia-Foundation/programming-langua
 
 ## Every value has a source
 
-Nothing is listed from memory. For each value, `data/evidence.json` names the page it was read
+Nothing is listed from memory. For each value, `data/evidence/` names the page it was read
 on, the day it was read and the sentence that supports it. Wikipedia is linked by a fixed
 version. A value without a source is left out, so a missing value means "no source found",
 not "no".
+
+Small languages have short entries: what the language is, its year, author, site and state. Numbers
+from a commit history are our own count and are marked as such.
 
 Many of the languages for AI agents were found through the catalogue
 [agentlanguages.dev](https://agentlanguages.dev) by Alasdair Allan (CC BY 4.0).
 
 ## Add a language
 
-Add an object to `data/languages.json`, its sources to `data/evidence.json`, and open a pull
+Add an object to `data/languages.json`, its sources to `data/evidence/<first character of the id>.json`, and open a pull
 request.
 
 ```json
@@ -75,9 +78,11 @@ request.
 ```
 
 - `id`: unique, lower case letters, digits and hyphens. `…/#rust` links to the entry.
+- `name`: unique as well. Languages that share a name get a short addition in brackets.
 - `aliases`: other words people search for, such as `golang` or `js`.
 - `year` and `yearOf`: the year, and what happened in it: `first release`, `first publication`,
-  `announcement`, `first implementation`, `design` or `standard`.
+  `announcement`, `first implementation`, `first commit` (of the repository; the language may be
+  older), `design` or `standard`.
 - `categories`: one or more of `general`, `agents` (made for AI models to write, or to direct
   them), `ai`, `data`, `science`, `web`, `markup`, `shell`, `config`, `build`, `gpu`,
   `lowlevel`, `hardware`, `quantum`, `proof`, `blockchain`, `edu`, `creative`, `esoteric`. The labels are in `assets/app.js`.
@@ -89,7 +94,9 @@ request.
 - `ai`: optional, whether the language itself was made with AI, the colour in the timeline.
   `made`: AI wrote most of it. `assisted`: a smaller part, or people built it first and extended
   it with AI later. It needs a statement by the authors, or our own count: at least 5 commits and
-  5 % of the last 12 months in the main repository name an AI tool as author or co-author. Without the field no use of AI is known, which does not rule it out.
+  5 % of the last 12 months in the main repository name an AI tool as author or co-author. For languages from before 2022 the site shows the
+  field as "Older language, now developed with AI" and does not colour them in the timeline, because
+  they were not created with AI. Without the field no use of AI is known, which does not rule it out.
 - `status`: optional list. `research`: made in or for research. `in development`: the project
   itself says that it is experimental, before version 1.0 or not ready for production, and it
   had a commit within the last six months when checked. `inactive`: archived, discontinued,
@@ -109,7 +116,7 @@ request.
 - `features`: a guarantee is `"yes"` if the language or its default tool enforces it, and
   `"partial"` if it covers only part of the language or has to be switched on. The ids are in
   `assets/app.js`.
-- `sources`: the number of sources in `data/evidence.json`.
+- `sources`: the number of sources in `data/evidence/`.
 
 ```json
 "rust": [

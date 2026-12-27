@@ -44,12 +44,13 @@ kbd { position: absolute; right: 18px; top: 17px; width: 26px; line-height: 24px
 
 /* One mark per language, stacked by year: size = maturity, colour = use of AI, grey = not in the results. */
 .top { --human: #c4922e; --assisted: #d9599b; --made: #5b8def; }
-#timeline { position: relative; height: 210px; margin-top: 20px; }
-#timeline a { position: absolute; background: #35435a; transition: background-color .15s; }
-#timeline a.hit { background: var(--human); }
-#timeline a.hit.assisted { background: var(--assisted); }
-#timeline a.hit.made { background: var(--made); }
-#timeline a:hover { background: #fff; }
+#timeline { position: relative; height: 270px; margin-top: 20px; }
+#timeline svg { display: block; }
+#timeline a { fill: #35435a; transition: fill .15s; }
+#timeline a.hit { fill: var(--human); }
+#timeline a.hit.assisted { fill: var(--assisted); }
+#timeline a.hit.made { fill: var(--made); }
+#timeline a:hover { fill: #fff; }
 .legend { padding-block: 4px 20px; font-size: 14px; color: var(--night-muted); }
 .legend p { margin: 0 0 4px; }
 .legend ul { display: flex; flex-wrap: wrap; gap: 2px 20px; margin: 0; padding: 0; list-style: none; color: var(--night-fg); }
@@ -58,7 +59,8 @@ kbd { position: absolute; right: 18px; top: 17px; width: 26px; line-height: 24px
 .legend #sizes i { background: var(--night-muted); }
 .legend i.assisted { background: var(--assisted); }
 .legend i.made { background: var(--made); }
-#timeline span { position: absolute; bottom: 8px; transform: translateX(-50%); font-size: 13px; color: var(--night-muted); }
+#timeline span { position: absolute; bottom: 8px; transform: translateX(-50%); font-size: 13px; line-height: 18px; white-space: nowrap; text-align: center; font-variant-numeric: tabular-nums; color: var(--night-muted); }
+#timeline b { display: block; font-weight: 600; color: var(--night-fg); }
 
 #kinds { display: flex; flex-wrap: wrap; gap: 8px; padding-block: 24px 12px; }
 #kinds button {
@@ -120,6 +122,9 @@ details dl { margin: 4px 0 0; }
 details dt { font-weight: 600; }
 details dd { margin: 0 0 6px; }
 mark { background: var(--mark); color: inherit; border-radius: 2px; }
+#next { display: block; min-height: 44px; margin: 24px auto; padding: 0 20px; font: inherit; color: var(--fg); background: var(--surface); border: 1px solid var(--line); border-radius: 6px; cursor: pointer; }
+#next[hidden] { display: none; }
+#next:hover { border-color: var(--muted); }
 .empty { padding-block: 40px; }
 .empty button { font: inherit; color: var(--link); background: none; border: 0; padding: 8px 0; text-decoration: underline; cursor: pointer; }
 
@@ -129,7 +134,8 @@ footer p { margin: 4px 0; }
 footer a { margin-right: 16px; display: inline-block; padding-block: 4px; }
 
 @media (max-width: 640px) {
-  #timeline { height: 170px; }
+  #timeline { height: 230px; }
+  #timeline span { font-size: 11px; }
   #kinds { flex-wrap: nowrap; overflow-x: auto; margin-inline: -20px; padding-inline: 20px; }
   #kinds button { flex: none; }
   #main-features { flex-wrap: nowrap; overflow-x: auto; width: calc(100% + 40px); flex: none; margin-inline: -20px; padding: 2px 20px; }
