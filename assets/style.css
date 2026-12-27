@@ -44,7 +44,7 @@ kbd { position: absolute; right: 18px; top: 17px; width: 26px; line-height: 24px
 
 /* One mark per language, stacked by year: size = maturity, colour = use of AI, grey = not in the results. */
 .top { --human: #c4922e; --assisted: #d9599b; --made: #5b8def; }
-#timeline { position: relative; height: 190px; margin-top: 20px; }
+#timeline { position: relative; height: 210px; margin-top: 20px; }
 #timeline a { position: absolute; background: #35435a; transition: background-color .15s; }
 #timeline a.hit { background: var(--human); }
 #timeline a.hit.assisted { background: var(--assisted); }
@@ -98,6 +98,7 @@ select { height: 40px; padding: 0 8px; font: inherit; color: var(--fg); backgrou
 
 #results { min-height: 60vh; outline: 0; }
 article {
+  content-visibility: auto; contain-intrinsic-size: auto 160px;
   display: grid; grid-template-columns: 92px minmax(0, 5fr) minmax(0, 9fr); gap: 4px 20px;
   padding-block: 18px; border-bottom: 1px solid var(--line); scroll-margin-top: 12px;
 }
@@ -128,7 +129,7 @@ footer p { margin: 4px 0; }
 footer a { margin-right: 16px; display: inline-block; padding-block: 4px; }
 
 @media (max-width: 640px) {
-  #timeline { height: 96px; }
+  #timeline { height: 170px; }
   #kinds { flex-wrap: nowrap; overflow-x: auto; margin-inline: -20px; padding-inline: 20px; }
   #kinds button { flex: none; }
   #main-features { flex-wrap: nowrap; overflow-x: auto; width: calc(100% + 40px); flex: none; margin-inline: -20px; padding: 2px 20px; }

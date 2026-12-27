@@ -72,7 +72,7 @@ const STATUS = {
   inactive: "Inactive",
 };
 
-// Maturity today: 1 to 4 -> label. The timeline draws a mark of 2, 3, 4 or 6 sixths of a year's width.
+// Maturity today: 1 to 4 -> label. The timeline draws a mark of 2, 3, 4 or 6 units.
 const MATURITY = ["Experiment or no longer maintained", "Early, not yet production-ready", "Production-ready", "Established"];
 const SIZE = [2, 3, 4, 6];
 
@@ -261,41 +261,75 @@ function render() {
 
 function drawTimeline() {
   const box = $("timeline");
-  const first = 1945;
-  const last = Math.max(...languages.map((l) => l.year));
-  const step = box.clientWidth / (last - first + 1);
+  // Narrow screens group five years, otherwise the marks would be too small to see.
+  const span = box.clientWidth < 600 ? 5 : 1;
+  const start = (l) => l.year - l.year % span;
+  const first = Math.min(...languages.map(start));
+  const last = Math.max(...languages.map(start));
+  const height = box.clientHeight - 36;
   const stacks = {};
-  for (const l of languages) (stacks[l.year] ??= []).push(l);
-  // Small marks stand side by side, so that the area of a year grows with number and maturity.
-  const draw = (unit) => {
-    let html = "";
-    let top = 0;
-    for (const [year, stack] of Object.entries(stacks)) {
-      const rest = stack.toSorted((a, b) => b.maturity - a.maturity || a.ai.localeCompare(b.ai) || a.key.localeCompare(b.key, "en"));
-      let bottom = 0;
-      while (rest.length) {
-        const height = SIZE[rest[0].maturity - 1];
-        let left = 0;
-        for (let i = 0; i < rest.length && left < 6;) {
-          const size = SIZE[rest[i].maturity - 1];
-          if (left + size > 6) { i++; continue; }
-          const [l] = rest.splice(i, 1);
-          const side = size * unit - Math.min(2, size * unit * .25);
-          html += `<a href="#${escapeHtml(l.id)}" data-id="${escapeHtml(l.id)}" class="${l.ai}" tabindex="-1" title="${escapeHtml(`${l.name}, ${l.year}. ${MATURITY[l.maturity - 1]}. ${AI[l.ai]}`)}" style="left:${(year - first) * step + left * unit}px;bottom:${34 + bottom * unit}px;width:${side}px;height:${side}px"></a>`;
-          left += size;
-        }
-        bottom += height;
+  for (const l of languages) (stacks[start(l)] ??= []).push(l);
+  for (const stack of Object.values(stacks)) {
+    stack.sort((a, b) => b.maturity - a.maturity || a.ai.localeCompare(b.ai) || a.key.localeCompare(b.key, "en"));
+  }
+  // Fills rows of `width` units, the biggest marks at the bottom.
+  const pack = (stack, width) => {
+    const rest = [...stack];
+    const marks = [];
+    let bottom = 0;
+    while (rest.length) {
+      const rise = SIZE[rest[0].maturity - 1];
+      let left = 0;
+      for (let i = 0; i < rest.length && left < width;) {
+        const size = SIZE[rest[i].maturity - 1];
+        if (left + size > width) { i++; continue; }
+        marks.push([rest.splice(i, 1)[0], left, bottom, size]);
+        left += size;
       }
-      top = Math.max(top, bottom);
+      bottom += rise;
     }
-    return [html, top];
+    return { marks, width, height: bottom };
   };
-  const [, rows] = draw(1);
-  let [html] = draw(Math.min(step / 6, (box.clientHeight - 36) / rows));
-  for (let y = 1950; y <= last; y += step < 7 ? 20 : 10) {
-    html += `<span style="left:${(y - first) * step + step * 0.4}px">${y}</span>`;
+  // A year is as wide as its languages need, so that one crowded year does not shrink all marks.
+  const layout = (unit) => {
+    const years = [];
+    let x = 0;
+    for (let year = first; year <= last; year += span) {
+      const stack = stacks[year] ?? [];
+      let column = { marks: [], width: 2 };
+      if (stack.length) {
+        let width = Math.max(...stack.map((l) => SIZE[l.maturity - 1]));
+        while ((column = pack(stack, width)).height * unit > height && width < 400) width++;
+      }
+      years.push({ year, x, ...column });
+      x += column.width + 1.5;
+    }
+    return { years, width: x };
+  };
+  let low = .5;
+  let high = 4;
+  for (let i = 0; i < 9; i++) {
+    const unit = (low + high) / 2;
+    if (layout(unit).width * unit <= box.clientWidth) low = unit;
+    else high = unit;
+  }
+  const unit = low;
+  let html = "";
+  let free = 0;
+  for (const { year, x, width, marks } of layout(unit).years) {
+    for (const [l, left, bottom, size] of marks) {
+      const side = size * unit - Math.min(2, size * unit * .25);
+      html += `<a href="#${escapeHtml(l.id)}" data-id="${escapeHtml(l.id)}" class="${l.ai}" tabindex="-1" title="${escapeHtml(`${l.name}, ${l.year}. ${MATURITY[l.maturity - 1]}. ${AI[l.ai]}`)}" style="left:${(x + left) * unit}px;bottom:${34 + bottom * unit}px;width:${side}px;height:${side}px"></a>`;
+    }
+    const middle = Math.min(Math.max((x + width / 2) * unit, 16), box.clientWidth - 16);
+    if ((year % 10 === 0 || year === last) && middle >= free) {
+      html += `<span style="left:${middle}px">${year}</span>`;
+      free = middle + 44;
+    }
   }
   box.innerHTML = html;
+  // The legend shows the marks in the size they have in the graphic.
+  for (const [i, mark] of [...document.querySelectorAll("#sizes i")].entries()) mark.style.setProperty("--size", `${SIZE[i] * unit - Math.min(2, SIZE[i] * unit * .25)}px`);
 }
 
 function clearFilters() {
