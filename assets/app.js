@@ -72,10 +72,17 @@ const STATUS = {
   inactive: "Inactive",
 };
 
+// Maturity today: 1 to 4 -> label. The timeline draws a mark of 2, 3, 4 or 6 sixths of a year's width.
+const MATURITY = ["Experiment or no longer maintained", "Early, not yet production-ready", "Production-ready", "Established"];
+const SIZE = [2, 3, 4, 6];
+
+// How much of the language itself was made with AI. "" = no sign of it is known.
+const AI = { made: "Mostly made with AI", assisted: "Partly made with AI", "": "No AI use known" };
+
 const $ = (id) => document.getElementById(id);
-const SELECTS = ["status", "overhead", "memory", "paradigm", "typing", "sort"];
+const SELECTS = ["maturity", "ai", "status", "overhead", "memory", "paradigm", "typing", "sort"];
 const FILTERS = ["q", ...SELECTS];
-const ADVANCED = ["memory", "paradigm", "typing"];
+const ADVANCED = ["ai", "status", "memory", "paradigm", "typing"];
 const boxes = () => [...document.querySelectorAll("#filters [data-feature]")];
 const wanted = () => boxes().filter((b) => b.checked).map((b) => b.dataset.feature);
 let languages = [];
@@ -93,10 +100,12 @@ function prepare(l) {
   l.exts = l.extensions.map(fold);
   l.features ??= {};
   l.status ??= [];
+  l.ai ??= "";
   if (l.memory && !/collection$/.test(l.memory)) l.features.noGcPauses = "yes";
   l.text = fold([
     l.name, ...l.aliases, ...l.extensions, l.year, l.by, l.about, l.typing,
     ...l.paradigms, ...l.categories.map((c) => CATEGORIES[c]), ...l.status.map((s) => STATUS[s]),
+    MATURITY[l.maturity - 1], l.ai && AI[l.ai],
   ].join(" "));
   return l;
 }
@@ -144,6 +153,7 @@ function row(l, terms) {
     l.overhead && `${OVERHEAD[l.overhead - 1][0]} runtime overhead`,
     l.memory && `memory: ${MEMORY[l.memory].toLowerCase()}`,
   ].filter(Boolean).join(", ");
+  const status = [MATURITY[l.maturity - 1], ...l.status.filter((s) => s === "research").map((s) => STATUS[s]), l.ai && AI[l.ai]].filter(Boolean);
   const influences = l.influences.map((name) => {
     const other = languages.find((o) => o.name === name);
     return other ? `<a href="#${other.id}">${escapeHtml(name)}</a>` : escapeHtml(name);
@@ -152,7 +162,7 @@ function row(l, terms) {
   return `<article id="${escapeHtml(l.id)}">
     <time datetime="${l.year}">${l.year}<small>${escapeHtml(l.yearOf)}</small></time>
     <div><h2><a href="${escapeHtml(l.url)}">${mark(l.name, terms)}</a></h2>
-      ${l.status.length ? `<p class="status">${l.status.map((s) => STATUS[s]).join(", ")}</p>` : ""}
+      <p class="status">${status.join("<br>")}</p>
       <p class="by">${mark(l.by, terms)}</p>${ext && `<p class="by">${ext}</p>`}${l.official ? "" : `<p class="by">No official site, link to a reference</p>`}</div>
     <div><p>${mark(l.about, terms)}</p>
       ${l.distinct ? `<p class="meta">${escapeHtml(l.distinct)}</p>` : ""}
@@ -172,7 +182,7 @@ function claim(field) {
   if (kind === "status") return STATUS[value];
   if (FEATURES[kind]) return FEATURES[kind][0];
   return {
-    year: "Year", by: "Creator", typing: "Typing", official: "Website", about: "Description", distinct: "Not to be confused", overhead: "Runtime overhead", memory: "Memory management",
+    maturity: "Maturity today", ai: "Use of AI", year: "Year", by: "Creator", typing: "Typing", official: "Website", about: "Description", distinct: "Not to be confused", overhead: "Runtime overhead", memory: "Memory management",
     paradigm: `Paradigm ${value}`, influence: `Influenced by ${value}`, extension: `File extension ${value}`, alias: `Also ${value}`,
   }[kind];
 }
@@ -185,7 +195,7 @@ async function showSources(details) {
     const sources = (await evidence)[details.closest("article").id];
     box.innerHTML = `<ol>${sources.map((s) => `<li><a href="${escapeHtml(s.url)}">${escapeHtml(s.title)}</a>, read ${s.read}
       <dl>${s.quotes.map((q) => `<dt>${escapeHtml(q.for.map(claim).join(", "))}</dt>
-        <dd><q>${escapeHtml(q.quote)}</q>${q.note ? ` ${escapeHtml(q.note)}` : ""}</dd>`).join("")}</dl></li>`).join("")}</ol>`;
+        <dd>${q.quote ? `<q>${escapeHtml(q.quote)}</q>` : ""}${q.note ? ` ${escapeHtml(q.note)}` : ""}</dd>`).join("")}</dl></li>`).join("")}</ol>`;
   } catch {
     evidence = undefined;
     box.textContent = "The sources could not be loaded. Close and open this list to try again.";
@@ -199,6 +209,8 @@ function render() {
   const typing = $("typing").value;
   const memory = $("memory").value;
   const status = $("status").value;
+  const maturity = Number($("maturity").value);
+  const ai = $("ai").value;
   const overhead = Number($("overhead").value);
   const features = wanted();
   const partial = $("partial").checked;
@@ -207,6 +219,7 @@ function render() {
   const matches = (partial) => languages
     .map((l) => ({ l, s: score(l, terms, phrase) }))
     .filter(({ l, s }) => s && (!paradigm || l.paradigms.includes(paradigm)) && (!typing || l.typing === typing)
+      && (!maturity || l.maturity === maturity) && (!ai || l.ai === (ai === "none" ? "" : ai))
       && (!status || l.status.includes(status)) && (!memory || l.memory === memory) && (!overhead || l.overhead <= overhead)
       && features.every((f) => l.features[f] === "yes" || (partial && l.features[f])));
   const found = matches(partial);
@@ -232,7 +245,7 @@ function render() {
   const advanced = ADVANCED.filter((id) => $(id).value).length + partial
     + features.filter((f) => Object.keys(FEATURES).indexOf(f) >= MAIN).length;
   $("more").lastElementChild.textContent = advanced || "";
-  $("clear").hidden = !(advanced || features.length || overhead || status || category || terms.length);
+  $("clear").hidden = !(advanced || features.length || overhead || maturity || category || terms.length);
   $("hint").hidden = !(features.length || overhead || memory || status);
   $("count").textContent = `${shown.length} ${shown.length === 1 ? "language" : "languages"}`;
   $("results").innerHTML = shown.length
@@ -253,15 +266,32 @@ function drawTimeline() {
   const step = box.clientWidth / (last - first + 1);
   const stacks = {};
   for (const l of languages) (stacks[l.year] ??= []).push(l);
-  // One mark per language, the same height in every year, so that the bars stay comparable.
-  const most = Math.max(...Object.values(stacks).map((stack) => stack.length));
-  const pitch = Math.min(step, (box.clientHeight - 36) / most);
-  let html = "";
-  for (const [year, stack] of Object.entries(stacks)) {
-    stack.forEach((l, i) => {
-      html += `<a href="#${escapeHtml(l.id)}" data-id="${escapeHtml(l.id)}" tabindex="-1" title="${escapeHtml(l.name)}, ${l.year}" style="left:${(year - first) * step}px;bottom:${34 + i * pitch}px;width:${step * 0.8}px;height:${pitch < 4 ? pitch : pitch * 0.75}px"></a>`;
-    });
-  }
+  // Small marks stand side by side, so that the area of a year grows with number and maturity.
+  const draw = (unit) => {
+    let html = "";
+    let top = 0;
+    for (const [year, stack] of Object.entries(stacks)) {
+      const rest = stack.toSorted((a, b) => b.maturity - a.maturity || a.ai.localeCompare(b.ai) || a.key.localeCompare(b.key, "en"));
+      let bottom = 0;
+      while (rest.length) {
+        const height = SIZE[rest[0].maturity - 1];
+        let left = 0;
+        for (let i = 0; i < rest.length && left < 6;) {
+          const size = SIZE[rest[i].maturity - 1];
+          if (left + size > 6) { i++; continue; }
+          const [l] = rest.splice(i, 1);
+          const side = size * unit - Math.min(2, size * unit * .25);
+          html += `<a href="#${escapeHtml(l.id)}" data-id="${escapeHtml(l.id)}" class="${l.ai}" tabindex="-1" title="${escapeHtml(`${l.name}, ${l.year}. ${MATURITY[l.maturity - 1]}. ${AI[l.ai]}`)}" style="left:${(year - first) * step + left * unit}px;bottom:${34 + bottom * unit}px;width:${side}px;height:${side}px"></a>`;
+          left += size;
+        }
+        bottom += height;
+      }
+      top = Math.max(top, bottom);
+    }
+    return [html, top];
+  };
+  const [, rows] = draw(1);
+  let [html] = draw(Math.min(step / 6, (box.clientHeight - 36) / rows));
   for (let y = 1950; y <= last; y += step < 7 ? 20 : 10) {
     html += `<span style="left:${(y - first) * step + step * 0.4}px">${y}</span>`;
   }
@@ -342,6 +372,10 @@ async function start() {
     $("paradigm").add(new Option(p[0].toUpperCase() + p.slice(1), p));
   }
 
+  for (const i of [4, 3, 2, 1]) $("maturity").add(new Option(MATURITY[i - 1], i));
+  for (const [value, label] of Object.entries(AI)) $("ai").add(new Option(label, value || "none"));
+  $("sizes").innerHTML = MATURITY.map((label, i) => `<li><i style="--size:${SIZE[i] * 2}px"></i>${label}</li>`).join("");
+  $("colours").innerHTML = ["", "assisted", "made"].map((id) => `<li><i class="${id}"></i>${AI[id]}</li>`).join("");
   for (const [value, label] of Object.entries(STATUS)) $("status").add(new Option(label, value));
   OVERHEAD.forEach(([label, example], i) => {
     $("overhead").add(new Option(`${i ? "Up to " : ""}${i ? label.toLowerCase().replace("vm", "VM") : label} (${example})`, i + 1));

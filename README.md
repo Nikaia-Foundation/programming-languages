@@ -56,6 +56,7 @@ request.
   "name": "Rust",
   "year": 2012,
   "yearOf": "first release",
+  "maturity": 4,
   "categories": ["general"],
   "paradigms": ["imperative", "functional", "concurrent"],
   "typing": "static",
@@ -80,6 +81,15 @@ request.
 - `categories`: one or more of `general`, `agents` (made for AI models to write, or to direct
   them), `ai`, `data`, `science`, `web`, `markup`, `shell`, `config`, `build`, `gpu`,
   `lowlevel`, `hardware`, `quantum`, `proof`, `blockchain`, `edu`, `creative`, `esoteric`. The labels are in `assets/app.js`.
+- `maturity`: the state today, not the historic importance. The timeline draws it as the size.
+  4 established: maintained, stable, and a source shows wide use. 3 production-ready: maintained,
+  with a stable release or documented production use. 2 early: maintained and usable, but before
+  version 1.0 or not ready for production by its own account. 1 experiment: a prototype, thesis,
+  hobby project or design, and every language that is no longer maintained.
+- `ai`: optional, whether the language itself was made with AI, the colour in the timeline.
+  `made`: AI wrote most of it. `assisted`: a smaller part, or people built it first and extended
+  it with AI later. It needs a statement by the authors, or our own count: at least 5 commits and
+  5 % of the last 12 months in the main repository name an AI tool as author or co-author. Without the field no use of AI is known, which does not rule it out.
 - `status`: optional list. `research`: made in or for research. `in development`: the project
   itself says that it is experimental, before version 1.0 or not ready for production, and it
   had a commit within the last six months when checked. `inactive`: archived, discontinued,

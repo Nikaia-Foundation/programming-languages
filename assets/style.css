@@ -42,11 +42,22 @@ h1 { margin: 28px 0 8px; font-size: clamp(32px, 5.5vw, 52px); line-height: 1.05;
 kbd { position: absolute; right: 18px; top: 17px; width: 26px; line-height: 24px; text-align: center; border: 1px solid #d8dde5; border-radius: 4px; color: #5d6878; font: 14px/24px ui-monospace, Menlo, Consolas, monospace; }
 #q:focus + kbd, #q:not(:placeholder-shown) + kbd { display: none; }
 
-/* One dot per language, stacked by year; the current results are gold. */
+/* One mark per language, stacked by year: size = maturity, colour = use of AI, grey = not in the results. */
+.top { --human: #c4922e; --assisted: #d9599b; --made: #5b8def; }
 #timeline { position: relative; height: 190px; margin-top: 20px; }
 #timeline a { position: absolute; background: #35435a; transition: background-color .15s; }
-#timeline a.hit { background: var(--gold); }
+#timeline a.hit { background: var(--human); }
+#timeline a.hit.assisted { background: var(--assisted); }
+#timeline a.hit.made { background: var(--made); }
 #timeline a:hover { background: #fff; }
+.legend { padding-block: 4px 20px; font-size: 14px; color: var(--night-muted); }
+.legend p { margin: 0 0 4px; }
+.legend ul { display: flex; flex-wrap: wrap; gap: 2px 20px; margin: 0; padding: 0; list-style: none; color: var(--night-fg); }
+.legend li { display: flex; align-items: center; gap: 8px; }
+.legend i { width: var(--size, 12px); height: var(--size, 12px); background: var(--human); }
+.legend #sizes i { background: var(--night-muted); }
+.legend i.assisted { background: var(--assisted); }
+.legend i.made { background: var(--made); }
 #timeline span { position: absolute; bottom: 8px; transform: translateX(-50%); font-size: 13px; color: var(--night-muted); }
 
 #kinds { display: flex; flex-wrap: wrap; gap: 8px; padding-block: 24px 12px; }
