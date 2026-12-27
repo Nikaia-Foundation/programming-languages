@@ -95,3 +95,9 @@ footer a { margin-right: 16px; display: inline-block; padding-block: 4px; }
   article > :last-child { grid-column: 2; }
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* Plain text pages such as the Impressum. */
+.text > * { max-width: 68ch; }
+.text h1 { color: inherit; margin-block: 40px 16px; }
+.text h2 { margin-top: 32px; }
+.text address { font-style: normal; }

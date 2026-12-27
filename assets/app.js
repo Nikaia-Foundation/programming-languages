@@ -187,14 +187,17 @@ function update() {
 function showTarget() {
   const id = decodeURIComponent(location.hash.slice(1));
   if (!languages.some((l) => l.id === id)) return;
-  if (!$(id) || !$("results").contains($(id))) {
+  const row = () => $("results").querySelector(`#${CSS.escape(id)}`);
+  if (row()?.matches(":target")) return;
+  if (!row()) {
     clearFilters();
-    render();
-    // Setting the hash again lets :target apply to the newly created row.
     history.replaceState(null, "", location.pathname);
-    location.hash = id;
+    render();
   }
-  $(id).scrollIntoView();
+  // The browser ignores rows created after navigation, so remove the hash and
+  // set it again: that scrolls to the row and applies :target.
+  history.replaceState(null, "", location.pathname + location.search);
+  location.hash = id;
 }
 
 async function start() {
