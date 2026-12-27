@@ -69,7 +69,7 @@ const MEMORY = {
 const STATUS = {
   research: "Research language",
   "in development": "In development",
-  inactive: "No longer developed",
+  inactive: "Inactive",
 };
 
 const $ = (id) => document.getElementById(id);

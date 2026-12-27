@@ -81,8 +81,9 @@ request.
   them), `ai`, `data`, `science`, `web`, `markup`, `shell`, `config`, `build`, `gpu`,
   `lowlevel`, `hardware`, `quantum`, `proof`, `blockchain`, `edu`, `creative`, `esoteric`. The labels are in `assets/app.js`.
 - `status`: optional list. `research`: made in or for research. `in development`: the project
-  itself says that it is experimental, before version 1.0 or not ready for production.
-  `inactive`: no longer developed. Each one needs a source.
+  itself says that it is experimental, before version 1.0 or not ready for production, and it
+  had a commit within the last six months when checked. `inactive`: archived, discontinued,
+  superseded, or without commits for about six months. Each one needs a source.
 - `paradigms`: any of `imperative`, `functional`, `object-oriented`, `logic`, `concurrent`,
   `array`, `declarative`, `stack-based`, `probabilistic`, `dataflow`.
 - `typing`: `static`, `dynamic`, `gradual`, or `none` for untyped or not stated.
