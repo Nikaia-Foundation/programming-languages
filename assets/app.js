@@ -3,6 +3,7 @@
 // Category id -> label. The order here is the order of the buttons.
 const CATEGORIES = {
   general: "General purpose",
+  agents: "For AI agents",
   ai: "AI & machine learning",
   data: "Data & queries",
   science: "Science & arrays",
@@ -14,6 +15,7 @@ const CATEGORIES = {
   gpu: "GPU & shaders",
   lowlevel: "Assembly & IR",
   hardware: "Hardware & automation",
+  quantum: "Quantum",
   proof: "Proof & verification",
   blockchain: "Smart contracts",
   edu: "Teaching",
@@ -63,8 +65,15 @@ const MEMORY = {
   none: "No heap",
 };
 
+// Status in the data -> label. An entry without one has no sourced status.
+const STATUS = {
+  research: "Research language",
+  "in development": "In development",
+  inactive: "No longer developed",
+};
+
 const $ = (id) => document.getElementById(id);
-const SELECTS = ["overhead", "memory", "paradigm", "typing", "sort"];
+const SELECTS = ["status", "overhead", "memory", "paradigm", "typing", "sort"];
 const FILTERS = ["q", ...SELECTS];
 const ADVANCED = ["memory", "paradigm", "typing"];
 const boxes = () => [...document.querySelectorAll("#filters [data-feature]")];
@@ -83,10 +92,11 @@ function prepare(l) {
   l.names = [l.key, ...l.key.split(/[\s-]+/), ...l.aliases.map(fold)];
   l.exts = l.extensions.map(fold);
   l.features ??= {};
+  l.status ??= [];
   if (l.memory && !/collection$/.test(l.memory)) l.features.noGcPauses = "yes";
   l.text = fold([
     l.name, ...l.aliases, ...l.extensions, l.year, l.by, l.about, l.typing,
-    ...l.paradigms, ...l.categories.map((c) => CATEGORIES[c]),
+    ...l.paradigms, ...l.categories.map((c) => CATEGORIES[c]), ...l.status.map((s) => STATUS[s]),
   ].join(" "));
   return l;
 }
@@ -142,6 +152,7 @@ function row(l, terms) {
   return `<article id="${escapeHtml(l.id)}">
     <time datetime="${l.year}">${l.year}<small>${escapeHtml(l.yearOf)}</small></time>
     <div><h2><a href="${escapeHtml(l.url)}">${mark(l.name, terms)}</a></h2>
+      ${l.status.length ? `<p class="status">${l.status.map((s) => STATUS[s]).join(", ")}</p>` : ""}
       <p class="by">${mark(l.by, terms)}</p>${ext && `<p class="by">${ext}</p>`}${l.official ? "" : `<p class="by">No official site, link to a reference</p>`}</div>
     <div><p>${mark(l.about, terms)}</p>
       ${l.distinct ? `<p class="meta">${escapeHtml(l.distinct)}</p>` : ""}
@@ -158,6 +169,7 @@ function row(l, terms) {
 function claim(field) {
   const [kind, ...rest] = field.split(":");
   const value = rest.join(":");
+  if (kind === "status") return STATUS[value];
   if (FEATURES[kind]) return FEATURES[kind][0];
   return {
     year: "Year", by: "Creator", typing: "Typing", official: "Website", about: "Description", distinct: "Not to be confused", overhead: "Runtime overhead", memory: "Memory management",
@@ -186,6 +198,7 @@ function render() {
   const paradigm = $("paradigm").value;
   const typing = $("typing").value;
   const memory = $("memory").value;
+  const status = $("status").value;
   const overhead = Number($("overhead").value);
   const features = wanted();
   const partial = $("partial").checked;
@@ -194,7 +207,7 @@ function render() {
   const matches = (partial) => languages
     .map((l) => ({ l, s: score(l, terms, phrase) }))
     .filter(({ l, s }) => s && (!paradigm || l.paradigms.includes(paradigm)) && (!typing || l.typing === typing)
-      && (!memory || l.memory === memory) && (!overhead || l.overhead <= overhead)
+      && (!status || l.status.includes(status)) && (!memory || l.memory === memory) && (!overhead || l.overhead <= overhead)
       && features.every((f) => l.features[f] === "yes" || (partial && l.features[f])));
   const found = matches(partial);
 
@@ -219,8 +232,8 @@ function render() {
   const advanced = ADVANCED.filter((id) => $(id).value).length + partial
     + features.filter((f) => Object.keys(FEATURES).indexOf(f) >= MAIN).length;
   $("more").lastElementChild.textContent = advanced || "";
-  $("clear").hidden = !(advanced || features.length || overhead || category || terms.length);
-  $("hint").hidden = !(features.length || overhead || memory);
+  $("clear").hidden = !(advanced || features.length || overhead || status || category || terms.length);
+  $("hint").hidden = !(features.length || overhead || memory || status);
   $("count").textContent = `${shown.length} ${shown.length === 1 ? "language" : "languages"}`;
   $("results").innerHTML = shown.length
     ? shown.map(({ l }) => row(l, terms)).join("")
@@ -240,17 +253,17 @@ function drawTimeline() {
   const step = box.clientWidth / (last - first + 1);
   const stacks = {};
   for (const l of languages) (stacks[l.year] ??= []).push(l);
-  const highest = Math.max(...Object.values(stacks).map((s) => s.length));
-  const pitch = Math.min(step, (box.clientHeight - 36) / highest);
-  const size = pitch * 0.8;
+  // One mark per language, the same height in every year, so that the bars stay comparable.
+  const most = Math.max(...Object.values(stacks).map((stack) => stack.length));
+  const pitch = Math.min(step, (box.clientHeight - 36) / most);
   let html = "";
   for (const [year, stack] of Object.entries(stacks)) {
     stack.forEach((l, i) => {
-      html += `<a href="#${escapeHtml(l.id)}" data-id="${escapeHtml(l.id)}" tabindex="-1" title="${escapeHtml(l.name)}, ${l.year}" style="left:${(year - first) * step}px;bottom:${34 + i * pitch}px;width:${size}px;height:${size}px"></a>`;
+      html += `<a href="#${escapeHtml(l.id)}" data-id="${escapeHtml(l.id)}" tabindex="-1" title="${escapeHtml(l.name)}, ${l.year}" style="left:${(year - first) * step}px;bottom:${34 + i * pitch}px;width:${step * 0.8}px;height:${pitch < 4 ? pitch : pitch * 0.75}px"></a>`;
     });
   }
   for (let y = 1950; y <= last; y += step < 7 ? 20 : 10) {
-    html += `<span style="left:${(y - first) * step + size / 2}px">${y}</span>`;
+    html += `<span style="left:${(y - first) * step + step * 0.4}px">${y}</span>`;
   }
   box.innerHTML = html;
 }
@@ -329,6 +342,7 @@ async function start() {
     $("paradigm").add(new Option(p[0].toUpperCase() + p.slice(1), p));
   }
 
+  for (const [value, label] of Object.entries(STATUS)) $("status").add(new Option(label, value));
   OVERHEAD.forEach(([label, example], i) => {
     $("overhead").add(new Option(`${i ? "Up to " : ""}${i ? label.toLowerCase().replace("vm", "VM") : label} (${example})`, i + 1));
   });

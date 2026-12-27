@@ -1,7 +1,8 @@
 # Programming languages
 
-A searchable directory of programming languages, AI languages and other computer
-languages: query, markup, configuration, shader, hardware, proof and esoteric ones.
+A searchable directory of programming languages and other computer languages: established ones,
+research languages, languages in development, languages for AI agents, and query, markup,
+configuration, shader, hardware, quantum, proof and esoteric ones.
 
 Live at <https://languages.nikaia-lang.org>. It is a static site without a build step or dependencies.
 
@@ -41,6 +42,9 @@ on, the day it was read and the sentence that supports it. Wikipedia is linked b
 version. A value without a source is left out, so a missing value means "no source found",
 not "no".
 
+Many of the languages for AI agents were found through the catalogue
+[agentlanguages.dev](https://agentlanguages.dev) by Alasdair Allan (CC BY 4.0).
+
 ## Add a language
 
 Add an object to `data/languages.json`, its sources to `data/evidence.json`, and open a pull
@@ -73,9 +77,12 @@ request.
 - `aliases`: other words people search for, such as `golang` or `js`.
 - `year` and `yearOf`: the year, and what happened in it: `first release`, `first publication`,
   `announcement`, `first implementation`, `design` or `standard`.
-- `categories`: one or more of `general`, `ai`, `data`, `science`, `web`, `markup`, `shell`,
-  `config`, `build`, `gpu`, `lowlevel`, `hardware`, `proof`, `blockchain`, `edu`, `creative`,
-  `esoteric`. The labels are in `assets/app.js`.
+- `categories`: one or more of `general`, `agents` (made for AI models to write, or to direct
+  them), `ai`, `data`, `science`, `web`, `markup`, `shell`, `config`, `build`, `gpu`,
+  `lowlevel`, `hardware`, `quantum`, `proof`, `blockchain`, `edu`, `creative`, `esoteric`. The labels are in `assets/app.js`.
+- `status`: optional list. `research`: made in or for research. `in development`: the project
+  itself says that it is experimental, before version 1.0 or not ready for production.
+  `inactive`: no longer developed. Each one needs a source.
 - `paradigms`: any of `imperative`, `functional`, `object-oriented`, `logic`, `concurrent`,
   `array`, `declarative`, `stack-based`, `probabilistic`, `dataflow`.
 - `typing`: `static`, `dynamic`, `gradual`, or `none` for untyped or not stated.
