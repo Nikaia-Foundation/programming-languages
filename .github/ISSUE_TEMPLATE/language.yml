@@ -1,0 +1,47 @@
+name: Submit a language
+description: Suggest a programming language or other computer language that is missing from the directory.
+title: "New language: "
+body:
+  - type: markdown
+    attributes:
+      value: Small, new and AI-made languages are welcome. Only the name and a link are required. Every value is checked against a public source before it is listed.
+  - type: input
+    id: language
+    attributes:
+      label: Name of the language
+      description: Please check first that the directory does not list it already, also under an earlier name.
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Official website or repository
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: about
+    attributes:
+      label: What is it?
+      description: One or two sentences. Creator, year, file extension and earlier names help too.
+  - type: dropdown
+    id: ai
+    attributes:
+      label: How much of it was made with AI?
+      options:
+        - I don't know
+        - None
+        - A little
+        - A good part
+        - Most of it
+  - type: textarea
+    id: sources
+    attributes:
+      label: Sources
+      description: Links to pages that state these facts, such as the documentation, a release or a paper.
+  - type: checkboxes
+    id: author
+    attributes:
+      label: Your role
+      options:
+        - label: I am one of its authors

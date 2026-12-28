@@ -164,3 +164,8 @@ footer a { margin-right: 16px; display: inline-block; padding-block: 4px; }
 .text li { margin-bottom: 6px; overflow-wrap: anywhere; }
 .letters { display: flex; flex-wrap: wrap; gap: 4px; }
 .letters a { padding: 8px 10px; }
+
+@media (max-width: 480px) {
+  .bar .wide { display: none; }
+  .bar div { gap: 14px; }
+}

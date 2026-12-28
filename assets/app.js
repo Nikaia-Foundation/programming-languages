@@ -257,7 +257,7 @@ function render() {
   $("results").innerHTML = shown.length
     ? shown.slice(0, limit).map(({ l }) => row(l, terms)).join("")
     : `<p class="empty">No language matches this search and these filters.<br>${
-      partly ? `<button type="button" id="widen">Include partial support (${partly})</button><br>` : ""}<button type="button" id="reset">Clear search and filters</button></p>`;
+      partly ? `<button type="button" id="widen">Include partial support (${partly})</button><br>` : ""}<button type="button" id="reset">Clear search and filters</button><br><a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=language.yml&language=${encodeURIComponent($("q").value.trim())}">Submit a missing language</a></p>`;
 
   const left = shown.length - limit;
   $("next").hidden = left <= 0;

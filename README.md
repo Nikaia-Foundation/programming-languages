@@ -56,7 +56,10 @@ Many of the languages for AI agents were found through the catalogue
 
 ## Add a language
 
-Add an object to `data/languages.json`, its sources to `data/evidence/<first character of the id>.json`, and open a pull
+The easiest way is the [form](https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=language.yml); a name and a link are enough. To
+[correct an entry](https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml), name a page that shows the right value.
+
+To do it yourself, add an object to `data/languages.json`, its sources to `data/evidence/<first character of the id>.json`, and open a pull
 request.
 
 ```json
