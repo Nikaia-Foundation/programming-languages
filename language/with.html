@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>With programming language (2026) – Nikaia</title>
+        <meta name="description" content="Systems language compiled to native code, with ownership but without garbage collector or lifetime annotations. 2026, by Eric Hartford. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/with">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="With programming language (2026)">
+        <meta property="og:description" content="Systems language compiled to native code, with ownership but without garbage collector or lifetime annotations.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/with">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>With</h1>
+        <p>Systems language compiled to native code, with ownership but without garbage collector or lifetime annotations.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://withlang.org">https://withlang.org</a></dd><dt>Year</dt><dd>2026, first publication</dd><dt>Created by</dt><dd>Eric Hartford</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>Mostly made with AI</dd><dt>Used for</dt><dd>For AI agents, Assembly &amp; IR</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>with (LLVM)</dd><dt>File extensions</dt><dd>.with</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe (partly)</b>: No access out of bounds or after free</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught (partly)</b>: Checked, or impossible with big integers</li>
+        <li><b>Structured concurrency (partly)</b>: A task cannot outlive the scope that started it</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/withlang-dev/with/HEAD/LICENSE">With licence</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>Copyright (c) 2026 Eric Hartford</q> </dd></dl></li>
+        <li><a href="https://withlang.org">With website</a>, read 2026-12-27
+        <dl><dt>Creator, Website</dt><dd><q>Created by Eric Hartford</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/withlang-dev/with/HEAD/docs/spec/001_design-goals.md">With specification: design goals</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>common path stays fully statically typed, native-compiled</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/withlang-dev/with/HEAD/README.md">With README</a>, read 2026-12-27
+        <dl><dt>File extension .with</dt><dd><q>with run tiny.with</q> </dd><dt>Description</dt><dd><q>With is a systems language that compiles to native code. It has no garbage
+collector and no lifetime annotations</q> </dd><dt>Runtime overhead</dt><dd><q>With is a systems language that compiles to native code. It has no garbage
+collector</q> </dd><dt>Memory safe</dt><dd><q>The safety model above is the design; the compiler still has bugs against it</q> designed as memory safe; the compiler still has known gaps</dd><dt>Structured concurrency</dt><dd><q>`async scope` guarantees that every task it tracks has finished before the scope exits</q> only for tasks tracked by an async scope</dd><dt>In development, Maturity today</dt><dd><q>The specification leads the implementation.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/withlang-dev/with/HEAD/docs/spec/008_memory.md">With specification: memory</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>Memory is freed deterministically when owners go out of scope.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/withlang-dev/with/HEAD/docs/spec/004_types.md">With specification: types</a>, read 2026-12-27
+        <dl><dt>Runtime overhead, Integer overflow caught</dt><dd><q>Arithmetic is checked in safe code by default.</q> from the specification, which leads the implementation</dd></dl></li>
+        <li><a href="https://agentlanguages.dev/languages/with.md">agentlanguages.dev: with</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd><q>The compiler itself is developed largely by agents under a human maintainer who rules on language design</q> Few commits credit an AI because the project forbids AI author and co-author lines.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=with">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

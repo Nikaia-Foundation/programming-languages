@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Inko programming language (2018) – Nikaia</title>
+        <meta name="description" content="A language for concurrent software with automatic memory management by single ownership instead of a garbage collector. 2018, by Yorick Peterse. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/inko">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Inko programming language (2018)">
+        <meta property="og:description" content="A language for concurrent software with automatic memory management by single ownership instead of a garbage collector.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/inko">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Inko</h1>
+        <p>A language for concurrent software with automatic memory management by single ownership instead of a garbage collector.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://inko-lang.org/">https://inko-lang.org/</a></dd><dt>Year</dt><dd>2018, first publication</dd><dt>Created by</dt><dd>Yorick Peterse</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>concurrent</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>Inko compiler (LLVM)</dd><dt>File extensions</dt><dd>.inko</dd><dt>Influenced by</dt><dd><a href="smalltalk">Smalltalk</a>, <a href="erlang">Erlang</a>, <a href="rust">Rust</a>, <a href="ruby">Ruby</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No data races</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught (partly)</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://yorickpeterse.com/articles/inko-a-brief-introduction/">Inko: a brief introduction, Yorick Peterse</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>May 02, 2018 ... Inko is a programming language I started working on in early 2015.</q> </dd><dt>Influenced by Smalltalk, Influenced by Erlang, Influenced by Rust, Influenced by Ruby</dt><dd><q>Inko draws inspiration from various other languages, such as Smalltalk, Erlang, Rust, and Ruby.</q> </dd></dl></li>
+        <li><a href="https://yorickpeterse.com/">Yorick Peterse</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>I&#39;m the author of and work full-time on the Inko</q> </dd></dl></li>
+        <li><a href="https://docs.inko-lang.org/manual/latest/">Inko manual</a>, read 2026-12-27
+        <dl><dt>Description, Website, Paradigm concurrent</dt><dd><q>Inko is a programming language for building concurrent software with confidence</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/inko-lang/inko/HEAD/README.md">Inko README</a>, read 2026-12-27
+        <dl><dt>Typing, Runtime overhead</dt><dd><q>Inko features deterministic automatic memory management, move semantics, static typing, type-safe concurrency, efficient error handling, and more. Inko source code is compiled to machine code using [LLVM]</q> </dd></dl></li>
+        <li><a href="https://docs.inko-lang.org/manual/latest/getting-started/hello-world/">Hello, world!, Inko manual</a>, read 2026-12-27
+        <dl><dt>File extension .inko</dt><dd><q>src/hello.inko</q> </dd></dl></li>
+        <li><a href="https://docs.inko-lang.org/manual/latest/getting-started/memory-management/">Memory management, Inko manual</a>, read 2026-12-27
+        <dl><dt>Description, Memory management</dt><dd><q>Inko uses automatic memory management, using &quot;single ownership&quot; instead of a garbage collector.</q> </dd><dt>Runtime overhead</dt><dd><q>When dropping an owned value, the borrow counter is checked and a panic is produced if the count is not zero.</q> </dd></dl></li>
+        <li><a href="https://docs.inko-lang.org/manual/latest/getting-started/concurrency/">Concurrency, Inko manual</a>, read 2026-12-27
+        <dl><dt>No data races</dt><dd><q>This makes it safe to move the data between processes, as no data race conditions can occur.</q> </dd></dl></li>
+        <li><a href="https://docs.inko-lang.org/manual/latest/getting-started/pattern-matching/">Pattern matching, Inko manual</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>When performing pattern matching, the match must be exhaustive, meaning all possible cases must be covered</q> </dd></dl></li>
+        <li><a href="https://docs.inko-lang.org/std/latest/module/std/int/Int/">Int, Inko standard library</a>, read 2026-12-27
+        <dl><dt>Integer overflow caught</dt><dd><q>such methods trigger a panic upon overflow, while in release mode they wrap using two&#39;s complement.</q> Panics in debug builds, wraps in release builds</dd></dl></li>
+        <li><a href="https://docs.inko-lang.org/manual/latest/getting-started/variables/">Variables, Inko manual</a>, read 2026-12-27
+        <dl><dt>Immutable by default</dt><dd><q>To allow this, use let mut like so:</q> Reassigning a variable needs let mut</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/inko-lang/inko/HEAD/CHANGELOG.md">Inko changelog</a>, read 2026-12-27
+        <dl><dt>In development</dt><dd><q>## 0.22.0 (2026-12-08)</q> Newest release is still before version 1.0</dd></dl></li>
+        <li><a href="https://inko-lang.org/news/">Inko news</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Inko 0.22.0 released</q> Before 1.0</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=inko">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

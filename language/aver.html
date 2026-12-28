@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Aver programming language (2026) – Nikaia</title>
+        <meta name="description" content="Statically typed functional language for AI to write and humans to review, with export of proofs to Lean. 2026, by Szymon Tezewski. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/aver">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Aver programming language (2026)">
+        <meta property="og:description" content="Statically typed functional language for AI to write and humans to review, with export of proofs to Lean.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/aver">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Aver</h1>
+        <p>Statically typed functional language for AI to write and humans to review, with export of proofs to Lean.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://averlang.dev">https://averlang.dev</a></dd><dt>Year</dt><dd>2026, first publication</dd><dt>Created by</dt><dd>Szymon Tezewski</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>Mostly made with AI (70 % of commits)</dd><dt>Used for</dt><dd>For AI agents, General purpose, Proof &amp; verification</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Implementation described</dt><dd>aver (bytecode VM)</dd><dt>File extensions</dt><dd>.av</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Compile-time proofs (partly)</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://jasisz.github.io/aver-language/">jasisz: Aver, a programming language to harness AI</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>kod · 2026-02-28 · updated 2026-03-06</q> </dd><dt>Paradigm functional, Description</dt><dd><q>I’ve ended up with a functional language.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/jasisz/aver/HEAD/LICENSE">Aver licence</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Copyright (c) 2024 Szymon Tezewski</q> the licence says 2024; first public text found is from 2026</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/jasisz/aver/HEAD/README.md">Aver README</a>, read 2026-12-27
+        <dl><dt>Typing, Description</dt><dd><q>Aver is a statically typed language designed for AI to write and humans to review. ... and Lean proof export for pure logic and classified effectful laws.</q> </dd><dt>File extension .av</dt><dd><q>It covers the `.av` extension</q> </dd><dt>Runtime overhead</dt><dd><q>`aver run`, `verify`, `check` and `replay` use the bytecode VM by default.</q> </dd><dt>Null safe</dt><dd><q>no `null`: absence is `Option`</q> </dd><dt>Compile-time proofs</dt><dd><q>Lean proof export for pure logic and classified effectful laws.</q> laws are proved in Lean after a separate export</dd></dl></li>
+        <li><a href="https://averlang.dev">Aver website</a>, read 2026-12-27
+        <dl><dt>Website, In development</dt><dd><q>An independent, experimental project.</q> </dd><dt>Maturity today</dt><dd><q>An independent, experimental project.</q> Version 0.40</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/jasisz/aver/HEAD/docs/language.md">Aver language guide</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>Non-exhaustive match: missing pattern Option.Some(_)</q> </dd><dt>Integer overflow caught</dt><dd><q>`Int` is arbitrary-precision (ℤ), so it never overflows or wraps around.</q> big integers</dd><dt>Immutable by default</dt><dd><q>All bindings are immutable.</q> </dd><dt>Effects in types</dt><dd><q>`! [Effect]`: an optional effect declaration, enforced statically and at runtime</q> </dd></dl></li>
+        <li><a href="https://github.com/jasisz/aver">Commit history of jasisz/aver</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 2,670 of 3,790 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=aver">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

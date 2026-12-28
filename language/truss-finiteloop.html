@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Truss programming language (2026) – Nikaia</title>
+        <meta name="description" content="Systems language for agent-written software in which providers must provably satisfy the claims of a contract. 2026, by Bret Taylor. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/truss-finiteloop">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Truss programming language (2026)">
+        <meta property="og:description" content="Systems language for agent-written software in which providers must provably satisfy the claims of a contract.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/truss-finiteloop">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Truss</h1>
+        <p>Systems language for agent-written software in which providers must provably satisfy the claims of a contract.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/finiteloop/truss">https://github.com/finiteloop/truss</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Bret Taylor</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained, In development</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose, For AI agents, Assembly &amp; IR, Proof &amp; verification</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>Native compiler</dd><dt>File extensions</dt><dd>.truss</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Compile-time proofs</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Termination checked (partly)</b>: The compiler shows that functions end</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        <li><b>Structured concurrency</b>: A task cannot outlive the scope that started it</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://agentlanguages.dev/languages/truss.md">agentlanguages.dev: Truss</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>First seen:** November 2026</q> Year stated by a third-party catalogue.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/finiteloop/truss/HEAD/README.md">Truss README</a>, read 2026-12-27
+        <dl><dt>Creator, Website</dt><dd><q>Truss is a project from [Bret Taylor](https://backchannel.org/).</q> </dd><dt>Description, Compile-time proofs</dt><dd><q>Each provider must _provably_ satisfy all the claims in the contract</q> </dd><dt>Contracts</dt><dd><q>A **contract** specifies data structures and functions along with their formally verified behaviors</q> </dd><dt>File extension .truss</dt><dd><q>replace_element.truss</q> </dd><dt>Runtime overhead</dt><dd><q>emit a native executable for the selected target.</q> </dd><dt>In development, Maturity today</dt><dd><q>Truss is just a prototype</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/finiteloop/truss/HEAD/docs/language/README.md">Truss language guide</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>Truss is a systems programming language designed for agent-written software.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/finiteloop/truss/HEAD/docs/language/03-values-and-control-flow.md">Truss guide: values and control flow</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>The type can come from an annotation, a function signature, or another expression.</q> </dd><dt>Runtime overhead</dt><dd><q>A typical function can compile with bounds and overflow checks that run when it executes.</q> </dd><dt>Integer overflow caught</dt><dd><q>Ordinary arithmetic traps on overflow.</q> </dd><dt>Immutable by default</dt><dd><q>Use `let mutable` when the binding will be assigned again.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/finiteloop/truss/HEAD/docs/language/05-ownership-and-borrowing.md">Truss guide: ownership and borrowing</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>Every returning path must release the owner or transfer it to somewhere that can take responsibility for it.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/finiteloop/truss/HEAD/docs/language/04-records-and-enums.md">Truss guide: records and enums</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>to see the exhaustiveness check</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/finiteloop/truss/HEAD/docs/language/09-writing-contracts.md">Truss guide: writing contracts</a>, read 2026-12-27
+        <dl><dt>Termination checked</dt><dd><q>`terminates` asks the checker to establish that each call meeting the preconditions returns in finitely many steps</q> Only where a contract says terminates.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/finiteloop/truss/HEAD/docs/language/08-effects-and-host-interfaces.md">Truss guide: effects and host interfaces</a>, read 2026-12-27
+        <dl><dt>Effects in types</dt><dd><q>An effect declaration says which access a function may use.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/finiteloop/truss/HEAD/docs/language/16-concurrency.md">Truss guide: concurrency</a>, read 2026-12-27
+        <dl><dt>Structured concurrency</dt><dd><q>The task handle stays local to the function that starts it. ... must consume the handle.</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=truss-finiteloop">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

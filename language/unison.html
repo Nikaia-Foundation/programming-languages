@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Unison programming language (2019) – Nikaia</title>
+        <meta name="description" content="Statically typed functional language that identifies functions by a hash of their implementation instead of by name. 2019, by Paul Chiusano, Rúnar Bjarnason, Arya Irani. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/unison">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Unison programming language (2019)">
+        <meta property="og:description" content="Statically typed functional language that identifies functions by a hash of their implementation instead of by name.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/unison">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Unison</h1>
+        <p>Statically typed functional language that identifies functions by a hash of their implementation instead of by name.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://www.unison-lang.org">https://www.unison-lang.org</a></dd><dt>Year</dt><dd>2019, first release</dd><dt>Created by</dt><dd>Paul Chiusano, Rúnar Bjarnason, Arya Irani</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>Unison Codebase Manager (UCM) runtime</dd><dt>File extensions</dt><dd>.u</dd><dt>Not to be confused</dt><dd>Not the Unison file synchronizer.</dd><dt>Influenced by</dt><dd><a href="haskell">Haskell</a>, <a href="erlang">Erlang</a>, <a href="frank">Frank</a></dd><dt>Influence on</dt><dd><a href="jacquard">Jacquard</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Errors must be handled</b>: An ignored failure is a compile error</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://www.unison-lang.org/unison-1-0/">Unison 1.0 (unison-lang.org)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>Aug 2019 First alpha release of Unison</q> In development since 2013 according to LWN.net.</dd><dt>Maturity today</dt><dd><q>Unison 1.0 marks a point where the language, distributed runtime, and developer workflow have stabilized.</q> </dd></dl></li>
+        <li><a href="https://www.theregister.com/2019/09/26/unison_programming_language/">Thomas Claburn, The Register (2019)</a>, read 2026-12-27
+        <dl><dt>Creator, Influenced by Haskell, Influenced by Erlang, Influenced by Frank</dt><dd><q>Created by Chiusano, Arya Irani and Rúnar Bjarnason, Unison was inspired by Haskell, Erlang, and Frank</q> </dd></dl></li>
+        <li><a href="https://www.unison-lang.org/unison-computing/">About Unison Computing (unison-lang.org)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>cofounded by Paul Chiusano, Rúnar Bjarnason, and Arya Irani.</q> </dd></dl></li>
+        <li><a href="https://www.unison-lang.org/">The Unison language (unison-lang.org)</a>, read 2026-12-27
+        <dl><dt>Website</dt><dd><q>Unison is a friendly programming language from the future: statically-typed, functional</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/unisonweb/unison/trunk/README.md">Unison, README</a>, read 2026-12-27
+        <dl><dt>Typing, Paradigm functional, Description</dt><dd><q>is a statically-typed functional language with type inference</q> </dd><dt>Description</dt><dd><q>identified by a hash of their implementation rather than by name</q> </dd><dt>Runtime overhead</dt><dd><q>The runtime&#39;s JIT compiler is off by default</q> </dd></dl></li>
+        <li><a href="https://www.unison-lang.org/docs/tour/">Unison documentation, Tour</a>, read 2026-12-27
+        <dl><dt>File extension .u</dt><dd><q>The codebase manager listens for changes to any file ending in .u in the current directory.</q> </dd></dl></li>
+        <li><a href="https://www.cis.upenn.edu/~bcpierce/unison/">Benjamin C. Pierce, Unison File Synchronizer (University of Pennsylvania)</a>, read 2026-12-27
+        <dl><dt>Not to be confused</dt><dd><q>Unison is a file-synchronization tool for OSX, Unix, and Windows.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/unisonweb/unison/trunk/unison-runtime/src/Unison/Runtime/JIT/usage.md">Unison runtime: JIT usage</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>runs everything on the interpreter, exactly as it would with the JIT off</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/unisonweb/unison/trunk/unison-runtime/src/Unison/Runtime/JIT/design.md">Unison runtime: JIT design</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>Haskell has a moving garbage collector</q> The runtime is written in Haskell</dd></dl></li>
+        <li><a href="https://www.unison-lang.org/docs/language-reference/abilities-in-function-types/">Unison docs: Abilities in function types</a>, read 2026-12-27
+        <dl><dt>Effects in types</dt><dd><q>O is the output type, and A is the set of ability requirements of the function</q> </dd></dl></li>
+        <li><a href="https://www.unison-lang.org/docs/fundamentals/control-flow/pattern-matching/">Unison docs: Pattern matching</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>The error returned by the UCM reads: Pattern match doesn&#39;t cover all possible cases</q> </dd></dl></li>
+        <li><a href="https://www.unison-lang.org/docs/fundamentals/abilities/error-handling/">Unison docs: Error handling with abilities</a>, read 2026-12-27
+        <dl><dt>Errors must be handled</dt><dd><q>the caller of this function will either need to handle the ability or express the ability requirement in its own signature</q> </dd></dl></li>
+        <li><a href="https://www.unison-lang.org/docs/fundamentals/values-and-functions/terms/">Unison docs: Terms</a>, read 2026-12-27
+        <dl><dt>Immutable by default</dt><dd><q>The value assigned to a Unison term doesn&#39;t vary while a program is running</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=unison">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

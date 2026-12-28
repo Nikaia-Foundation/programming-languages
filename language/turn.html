@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Turn programming language (2026) – Nikaia</title>
+        <meta name="description" content="Actor-based language for AI agents: model calls return typed values, and the state of a run is saved so that it can resume after a crash. 2026, by Muyukani Kizito. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/turn">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Turn programming language (2026)">
+        <meta property="og:description" content="Actor-based language for AI agents: model calls return typed values, and the state of a run is saved so that it can resume after a crash.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/turn">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Turn</h1>
+        <p>Actor-based language for AI agents: model calls return typed values, and the state of a run is saved so that it can resume after a crash.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/ekizito96/Turn">https://github.com/ekizito96/Turn</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Muyukani Kizito</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>AI &amp; machine learning, For AI agents</dd><dt>Paradigms</dt><dd>concurrent</dd><dt>Typing</dt><dd>dynamic</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Implementation described</dt><dd>Bytecode virtual machine in Rust</dd><dt>File extensions</dt><dd>.tn</dd><dt>Influenced by</dt><dd><a href="erlang">Erlang</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No data races</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Crash isolation</b>: A failing task does not stop the others</li>
+        <li><b>Sandboxed (partly)</b>: No access to files or network unless granted</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/ekizito96/Turn/HEAD/CHANGELOG.md">Turn changelog</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>## [1.0.0] - 2026-03-02</q> </dd><dt>Runtime overhead</dt><dd><q>First stable release of the Turn programming language and its native Rust Bytecode VM.</q> no JIT compiler is mentioned</dd><dt>Maturity today</dt><dd><q>## [2.0.0] - 2026-09-17</q> Version 1.0 or later, but a project of a few months; no documented use by others found, so rated early.</dd></dl></li>
+        <li><a href="https://arxiv.org/abs/2603.08755">Turn paper (arXiv 2603.08755)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Authors:Muyukani Kizito</q> </dd><dt>Paradigm concurrent, Description, Typing</dt><dd><q>a compiled, actor-based programming language -- statically typed for schema inference, dynamically typed at the value level -- for agentic software</q> </dd></dl></li>
+        <li><a href="https://arxiv.org/pdf/2603.08755">Turn paper (full text)</a>, read 2026-12-27
+        <dl><dt>Influenced by Erlang</dt><dd><q>actor-based process model, derived from Erlang</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/ekizito96/Turn/HEAD/README.md">Turn README</a>, read 2026-12-27
+        <dl><dt>Website, Description</dt><dd><q>Actors, managed context, confidence-aware decisions, durable suspension, and crash-recoverable execution are language and VM concepts</q> </dd><dt>File extension .tn</dt><dd><q>run examples/jev_triage.tn</q> </dd><dt>Immutable by default</dt><dd><q>Turn bindings and structured values are immutable.</q> </dd><dt>No data races, Crash isolation</dt><dd><q>Every agent in Turn is an isolated process with its own frames, environment, managed context, memory, and mailbox. There is no shared mutable state.</q> </dd><dt>Crash isolation</dt><dd><q>when a child agent completes or fails, the parent receives an `ExitSignal` in its mailbox</q> </dd><dt>Sandboxed</dt><dd><q>Run with host I/O, imports, and identity grants denied</q> only with the --sandbox option</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=turn">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

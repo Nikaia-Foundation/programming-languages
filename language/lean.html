@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Lean programming language (2014) – Nikaia</title>
+        <meta name="description" content="Open-source programming language and proof assistant for writing formally verified code. 2014, by Leonardo de Moura. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/lean">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Lean programming language (2014)">
+        <meta property="og:description" content="Open-source programming language and proof assistant for writing formally verified code.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/lean">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Lean</h1>
+        <p>Open-source programming language and proof assistant for writing formally verified code.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://lean-lang.org">https://lean-lang.org</a></dd><dt>Year</dt><dd>2014, first release</dd><dt>Created by</dt><dd>Leonardo de Moura</dd><dt>Maturity today</dt><dd>Established, Research language</dd><dt>Use of AI</dt><dd>Small part made with AI (2 % of commits)</dd><dt>Used for</dt><dd>Proof &amp; verification, General purpose</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Small, like Koka</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>Lean 4 compiler</dd><dt>File extensions</dt><dd>.lean</dd><dt>Also called</dt><dd>lean4</dd><dt>Influenced by</dt><dd><a href="ml">ML</a>, <a href="rocq">Rocq</a>, <a href="haskell">Haskell</a></dd><dt>Influence on</dt><dd><a href="bend">Bend</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Compile-time proofs</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Termination checked</b>: The compiler shows that functions end</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://lean-lang.org/doc/reference/latest/Introduction/">The Lean Language Reference: Introduction</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>Leonardo de Moura launched the Lean project when he was at Microsoft Research in 2013, and Lean 0.1 was officially released on June 16, 2014.</q> The project started in 2013 (the year Wikipedia gives); the first release was in 2014.</dd></dl></li>
+        <li><a href="https://lean-lang.org">Lean website</a>, read 2026-12-27
+        <dl><dt>Website, Description</dt><dd><q>Lean is an open-source programming language and proof assistant that enables correct, maintainable, and formally verified code</q> </dd><dt>Memory safe</dt><dd><q>Index safety, termination and correctness are all checked by Lean, so off-by-one bugs never compile.</q> Index proofs at compile time plus automatic memory management.</dd><dt>Compile-time proofs</dt><dd><q>Its dependent type system lets you write a precise specification, then prove your software meets it.</q> </dd></dl></li>
+        <li><a href="https://lean-lang.org/functional_programming_in_lean/introduction.html">Functional Programming in Lean (D. T. Christiansen): Introduction</a>, read 2026-12-27
+        <dl><dt>Paradigm functional</dt><dd><q>Lean is a strict pure functional language with dependent types.</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Lean_(proof_assistant)?oldid=1393176606">Wikipedia: Lean (proof assistant)</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Typing discipline | static, strong, inferred</q> </dd><dt>Influenced by ML, Influenced by Rocq, Influenced by Haskell</dt><dd><q>Influenced by | ML, Rocq (formerly named Coq), Haskell</q> </dd><dt>Research language</dt><dd><q>Lean was developed starting in 2013 primarily by Brazilian computer scientist Leonardo de Moura while employed by Microsoft Research</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Lean">GitHub Linguist, languages.yml: Lean</a>, read 2026-12-27
+        <dl><dt>File extension .lean</dt><dd><q>Lean:...&quot;.lean&quot;</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Lean 4">GitHub Linguist, languages.yml: Lean 4</a>, read 2026-12-27
+        <dl><dt>File extension .lean, Also lean4</dt><dd><q>Lean 4:...- lean4...&quot;.lean&quot;</q> </dd></dl></li>
+        <li><a href="https://lean-lang.org/doc/reference/latest/Run-Time-Code/Reference-Counting/">Lean Language Reference: Reference Counting</a>, read 2026-12-27
+        <dl><dt>Memory management, Memory safe</dt><dd><q>Lean uses reference counting for memory management.</q> </dd><dt>Runtime overhead</dt><dd><q>If an object&#39;s reference count drops to zero just as another of the same size is to be allocated, then the original object&#39;s memory can be safely reused for the new object.</q> </dd></dl></li>
+        <li><a href="https://lean-lang.org/doc/reference/latest/Elaboration-and-Compilation/">Lean Language Reference: Elaboration and Compilation</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>A C file is produced for each Lean module; these are then compiled to native code using a bundled C compiler.</q> </dd></dl></li>
+        <li><a href="https://lean-lang.org/functional_programming_in_lean/Getting-to-Know-Lean/Datatypes-and-Patterns/">Functional Programming in Lean</a>, read 2026-12-27
+        <dl><dt>Termination checked</dt><dd><q>Unlike many languages, Lean ensures by default that every recursive function will eventually reach a base case.</q> Default; definitions marked partial or unsafe opt out.</dd></dl></li>
+        <li><a href="https://lean-lang.org/functional_programming_in_lean/Getting-to-Know-Lean/Polymorphism/">Functional Programming in Lean</a>, read 2026-12-27
+        <dl><dt>Null safe</dt><dd><q>the type system ensures that checks for null cannot be forgotten</q> </dd></dl></li>
+        <li><a href="https://lean-lang.org/theorem_proving_in_lean4/Induction-and-Recursion/">Theorem Proving in Lean 4: Induction and Recursion</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>raises an error if the patterns fail to exhaust the cases</q> </dd></dl></li>
+        <li><a href="https://lean-lang.org/functional_programming_in_lean/Getting-to-Know-Lean/Evaluating-Expressions/">Functional Programming in Lean</a>, read 2026-12-27
+        <dl><dt>Immutable by default</dt><dd><q>Once given a value, variables cannot be reassigned.</q> </dd></dl></li>
+        <li><a href="https://lean-lang.org/functional_programming_in_lean/Introduction/">Functional Programming in Lean</a>, read 2026-12-27
+        <dl><dt>Effects in types</dt><dd><q>Purity means that Lean programs cannot have side effects such as modifying locations in memory, sending emails, or deleting files without the program&#39;s type saying so.</q> </dd></dl></li>
+        <li><a href="https://lean-lang.org/doc/reference/latest/Basic-Types/Natural-Numbers/">Lean Language Reference: Natural Numbers</a>, read 2026-12-27
+        <dl><dt>Integer overflow caught</dt><dd><q>efficient arbitrary-precision integers</q> Nat and Int are big integers; fixed-width types wrap.</dd></dl></li>
+        <li><a href="https://www.sigplan.org/Awards/Software/">SIGPLAN Programming Languages Software Award</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Lean has become the de facto choice for AI-based systems of mathematical reasoning</q> Established in its field, theorem proving; not as a general-purpose language.</dd></dl></li>
+        <li><a href="https://lean-lang.org/doc/reference/latest/releases/">Lean releases</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Lean 4.37.1 (2026-12-17)</q> </dd></dl></li>
+        <li><a href="https://github.com/leanprover/lean4">Commit history of leanprover/lean4</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 1,131 of 42,577 commits (last 12 months: 1,091 of 3,596) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=lean">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

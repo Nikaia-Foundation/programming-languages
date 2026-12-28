@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>F* programming language (2011) – Nikaia</title>
+        <meta name="description" content="Proof-oriented language that combines functional programming with machine-checked proofs; used for the verified crypto library HACL*. 2011, by Microsoft Research and Inria. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/fstar">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="F* programming language (2011)">
+        <meta property="og:description" content="Proof-oriented language that combines functional programming with machine-checked proofs; used for the verified crypto library HACL*.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/fstar">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>F*</h1>
+        <p>Proof-oriented language that combines functional programming with machine-checked proofs; used for the verified crypto library HACL*.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://fstar-lang.org">https://fstar-lang.org</a></dd><dt>Year</dt><dd>2011, first publication</dd><dt>Created by</dt><dd>Microsoft Research and Inria</dd><dt>Maturity today</dt><dd>Production-ready, Research language</dd><dt>Use of AI</dt><dd>Small part made with AI (3 % of commits)</dd><dt>Used for</dt><dd>Proof &amp; verification, General purpose</dd><dt>Paradigms</dt><dd>functional, imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>F* compiler, extracted to OCaml</dd><dt>File extensions</dt><dd>.fst, .fsti</dd><dt>Also called</dt><dd>fstar</dd><dt>Influenced by</dt><dd><a href="fsharp">F#</a>, <a href="ocaml">OCaml</a>, <a href="standard-ml">Standard ML</a>, <a href="rocq">Rocq</a>, <a href="dafny">Dafny</a></dd><dt>Influence on</dt><dd><a href="vera">Vera</a>, <a href="verus">Verus</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Compile-time proofs</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Termination checked</b>: The compiler shows that functions end</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://www.microsoft.com/en-us/research/publication/secure-distributed-programming-with-value-dependent-types/">Secure Distributed Programming with Value-dependent Types, Swamy et al., Microsoft Research MSR-TR-2011-37, 2011</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>MSR-TR-2011-37 | March 2011</q> </dd><dt>Year</dt><dd><q>We present F*, a full-fledged design and implementation of a new dependently typed language for secure distributed programming.</q> Technical report of March 2011; the conference version is an ICFP 2011 paper.</dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/F*_(programming_language)?oldid=1386047909">F* (programming language), Wikipedia</a>, read 2026-12-27
+        <dl><dt>Creator, Research language</dt><dd><q>It is a joint project of Microsoft Research and the French Institute for Research in Computer Science and Automation (Inria).</q> </dd><dt>Paradigm functional, Paradigm imperative</dt><dd><q>Multi-paradigm: functional, imperative</q> </dd><dt>Typing</dt><dd><q>Typing discipline | dependent, inferred, static, strong</q> </dd><dt>Influenced by F#, Influenced by OCaml, Influenced by Standard ML, Influenced by Rocq, Influenced by Dafny</dt><dd><q>Influenced by | Dafny, F#, Lean, OCaml, Rocq, Standard ML</q> </dd></dl></li>
+        <li><a href="https://fstar-lang.org">F* website</a>, read 2026-12-27
+        <dl><dt>Description, Website</dt><dd><q>F* combines functional programming, precise specifications, and machine-checked proofs.</q> </dd><dt>Description</dt><dd><q>HACL* supplies verified cryptography for Firefox&#39;s NSS security engine.</q> Listed on the F* website under &quot;F* in Production&quot;.</dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#F*">languages.yml (F*), GitHub Linguist</a>, read 2026-12-27
+        <dl><dt>Also fstar</dt><dd><q>aliases:
+  - fstar</q> </dd><dt>File extension .fst</dt><dd><q>- &quot;.fst&quot;</q> </dd><dt>File extension .fsti</dt><dd><q>- &quot;.fsti&quot;</q> </dd></dl></li>
+        <li><a href="https://fstar-lang.org/tutorial/book/part1/part1_execution.html">Proof-Oriented Programming in F*: Executing programs</a>, read 2026-12-27
+        <dl><dt>Memory management, Runtime overhead</dt><dd><q>The main way to execute F* programs is by compiling, or extracting, them to OCaml and then using OCaml&#39;s build system and runtime to produce an executable and run it.</q> Low* and Pulse code can be extracted to C without GC</dd></dl></li>
+        <li><a href="https://ocaml.org/about">About OCaml</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>Generational garbage collection for automatic memory management.</q> </dd></dl></li>
+        <li><a href="https://ocaml.org/manual/5.3/native.html">OCaml manual: Native-code compilation</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>compiles OCaml source files to native code object files and links these object files to produce standalone executables.</q> </dd></dl></li>
+        <li><a href="https://fstar-lang.org/tutorial/book/part1/part1_inductives.html">Proof-Oriented Programming in F*: Inductive types</a>, read 2026-12-27
+        <dl><dt>Null safe</dt><dd><q>Like most other functional languages, F* does not have a null value.</q> </dd><dt>Exhaustive matching</dt><dd><q>Exhaustiveness checking in F* is a semantic check and can use the SMT solver to prove that all cases are handled appropriately.</q> </dd></dl></li>
+        <li><a href="https://fstar-lang.org/tutorial/book/part1/part1_getting_off_the_ground.html">Proof-Oriented Programming in F*: Getting off the ground</a>, read 2026-12-27
+        <dl><dt>Integer overflow caught</dt><dd><q>The type int represents unbounded, primitive mathematical integers.</q> int is unbounded; machine integers carry proof obligations</dd></dl></li>
+        <li><a href="https://fstar-lang.org/tutorial/book/part1/part1_lemmas.html">Proof-Oriented Programming in F*: Lemmas</a>, read 2026-12-27
+        <dl><dt>Contracts, Compile-time proofs</dt><dd><q>the argument must satisfy the precondition pre[v/x] the function always returns a unit and ensures that the postcondition post[v/x] is valid</q> </dd></dl></li>
+        <li><a href="https://fstar-lang.org/">F* home page</a>, read 2026-12-27
+        <dl><dt>Compile-time proofs</dt><dd><q>F* combines functional programming, precise specifications, and machine-checked proofs.</q> </dd><dt>Maturity today</dt><dd><q>HACL* supplies verified cryptography for Firefox&#39;s NSS security engine.</q> Code written in F* is in production use.</dd><dt>Maturity today</dt><dd><q>HACL* supplies Curve25519 code used by WireGuard in the Linux kernel.</q> </dd></dl></li>
+        <li><a href="https://fstar-lang.org/tutorial/book/part4/part4_div.html">Proof-Oriented Programming in F*: Divergence</a>, read 2026-12-27
+        <dl><dt>Termination checked</dt><dd><q>total (and ghost) functions can only express terminating computations.</q> Default effect Tot; the Dv effect permits divergence</dd></dl></li>
+        <li><a href="https://fstar-lang.org/tutorial/book/part4/part4_computation_types_and_tot.html">Proof-Oriented Programming in F*: The effect of total computations</a>, read 2026-12-27
+        <dl><dt>Effects in types, Termination checked</dt><dd><q>classified in the default effect called Tot, the effect of total computations that do not have any observable effect</q> </dd></dl></li>
+        <li><a href="https://github.com/FStarLang/FStar">Commit history of FStarLang/FStar</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 1,461 of 42,049 commits (last 12 months: 1,460 of 2,076) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=fstar">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

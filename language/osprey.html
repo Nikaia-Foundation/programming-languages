@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Osprey programming language (2025) – Nikaia</title>
+        <meta name="description" content="Compiled language with inferred types, checked effect handlers and typed errors. 2025, by Nimblesite. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/osprey">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Osprey programming language (2025)">
+        <meta property="og:description" content="Compiled language with inferred types, checked effect handlers and typed errors.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/osprey">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Osprey</h1>
+        <p>Compiled language with inferred types, checked effect handlers and typed errors.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://www.ospreylang.dev/">https://www.ospreylang.dev/</a></dd><dt>Year</dt><dd>2025, first implementation</dd><dt>Created by</dt><dd>Nimblesite</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>Partly made with AI (37 % of commits)</dd><dt>Used for</dt><dd>General purpose</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>LLVM</dd><dt>File extensions</dt><dd>.osp, .ospml</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>Errors must be handled</b>: An ignored failure is a compile error</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Compile-time proofs (partly)</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/Nimblesite/osprey/HEAD/README.md">Osprey README</a>, read 2026-12-27
+        <dl><dt>Description, Exhaustive matching, Typing</dt><dd><q>Types are inferred, the `match` must cover both `Success` and `Error`, and removing a handler is a compile error.</q> </dd><dt>File extension .osp</dt><dd><q>osprey program.osp --run</q> </dd><dt>File extension .ospml</dt><dd><q>ML (indentation, `.ospml`)</q> </dd></dl></li>
+        <li><a href="https://www.ospreylang.dev/">Osprey website</a>, read 2026-12-27
+        <dl><dt>Description, Website, Errors must be handled, Exhaustive matching, Integer overflow caught</dt><dd><q>Failures are typed Result values, matching is exhaustive, arithmetic faults never wrap silently</q> </dd><dt>Effects in types</dt><dd><q>a missing handler is a compile error</q> </dd><dt>Runtime overhead</dt><dd><q>Native binaries through LLVM with no VM or JIT warm-up.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Nimblesite/osprey/HEAD/LICENSE">Osprey license</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>Copyright (c) 2025-2026 NIMBLESITE PTY LTD, Australia</q> </dd></dl></li>
+        <li><a href="https://www.ospreylang.dev/docs/memory/">Osprey memory</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>Osprey is memory safe with no manual memory management.</q> </dd><dt>Memory management</dt><dd><q>Tracing GC is the default for native builds on macOS and Linux.</q> </dd></dl></li>
+        <li><a href="https://www.ospreylang.dev/docs/guarantees/">Osprey guarantees</a>, read 2026-12-27
+        <dl><dt>Compile-time proofs</dt><dd><q>Write a promise above a function or an effect, such as &#39;p is between 0 and 100&#39;, and the compiler refuses calls in any module</q> Optional promises about value ranges</dd></dl></li>
+        <li><a href="https://www.ospreylang.dev/status/">Osprey status</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Current version: v0.51.2.</q> </dd></dl></li>
+        <li><a href="https://github.com/Nimblesite/osprey">Commit history of Nimblesite/osprey</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 111 of 294 commits (last 12 months: 95 of 250) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=osprey">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

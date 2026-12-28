@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Jakt programming language (2022) – Nikaia</title>
+        <meta name="description" content="A memory-safe systems language made for the SerenityOS project; its compiler produces C++. 2022, by Andreas Kling and JT (SerenityOS). Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/jakt">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Jakt programming language (2022)">
+        <meta property="og:description" content="A memory-safe systems language made for the SerenityOS project; its compiler produces C++.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/jakt">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Jakt</h1>
+        <p>A memory-safe systems language made for the SerenityOS project; its compiler produces C++.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/SerenityOS/jakt">https://github.com/SerenityOS/jakt</a></dd><dt>Year</dt><dd>2022, announcement</dd><dt>Created by</dt><dd>Andreas Kling and JT (SerenityOS)</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>object-oriented</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>jakt compiler (translates to C++)</dd><dt>File extensions</dt><dd>.jakt</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Errors must be handled</b>: An ignored failure is a compile error</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://awesomekling.github.io/Memory-safety-for-SerenityOS/">Memory safety for SerenityOS, Andreas Kling</a>, read 2026-12-27
+        <dl><dt>Year, Creator, Description</dt><dd><q>Written on May 19, 2022 ... We decided to name it Jakt (Swedish for “hunt”). What followed was 2 weeks of intense compiler bootstrapping with JT.</q> </dd><dt>Paradigm object-oriented</dt><dd><q>Object-oriented</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/SerenityOS/jakt/HEAD/README.md">Jakt README (SerenityOS repository)</a>, read 2026-12-27
+        <dl><dt>Description, Website, Memory safe</dt><dd><q>**Jakt** is a memory-safe systems programming language.</q> </dd><dt>Description, Runtime overhead</dt><dd><q>It currently transpiles to C++.</q> </dd><dt>Typing</dt><dd><q>Numeric values are not automatically coerced to `int`. All casts must be explicit.</q> The README also lists strong typing; the compiler checks types before producing C++</dd><dt>File extension .jakt</dt><dd><q>jakt file.jakt</q> </dd><dt>Memory management, Runtime overhead</dt><dd><q>Automatic reference counting</q> </dd><dt>Null safe</dt><dd><q>Null pointers are not possible in safe mode, but pointers can be wrapped in `Optional`</q> </dd><dt>Integer overflow caught</dt><dd><q>Integer overflow (both signed and unsigned) is a runtime error.</q> </dd><dt>Immutable by default</dt><dd><q>Immutable by default.</q> </dd><dt>Errors must be handled</dt><dd><q>Functions that can fail with an error instead of returning normally are marked with the `throws` keyword:</q> </dd><dt>In development</dt><dd><q>**NOTE:** The language is under heavy development.</q> </dd><dt>Maturity today</dt><dd><q>The language is under heavy development.</q> Only 18 commits in the last 12 months</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=jakt">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

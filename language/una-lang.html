@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Una programming language (2026) – Nikaia</title>
+        <meta name="description" content="Language for software written by AI agents; the compiler proves function bodies against their headers with an SMT solver. 2026, by Una project. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/una-lang">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Una programming language (2026)">
+        <meta property="og:description" content="Language for software written by AI agents; the compiler proves function bodies against their headers with an SMT solver.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/una-lang">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Una</h1>
+        <p>Language for software written by AI agents; the compiler proves function bodies against their headers with an SMT solver.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://una-lang.org">https://una-lang.org</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Una project</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, Research language, In development</dd><dt>Use of AI</dt><dd>Mostly made with AI (99 % of commits)</dd><dt>Used for</dt><dd>General purpose, For AI agents, Proof &amp; verification</dd><dt>Typing</dt><dd>static</dd><dt>Implementation described</dt><dd>Native compiler</dd><dt>File extensions</dt><dd>.una</dd><dt>Not to be confused</dt><dd>Not the functional language Una published on npm as una-language.</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No data races</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Compile-time proofs</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        <li><b>Structured concurrency</b>: A task cannot outlive the scope that started it</li>
+        <li><b>Outside data tracked</b>: Input has to be checked before sensitive use</li>
+        <li><b>Sandboxed (partly)</b>: No access to files or network unless granted</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://agentlanguages.dev/languages/una.md">agentlanguages.dev: Una</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>First seen:** September 2026</q> Year stated by a third-party catalogue.</dd></dl></li>
+        <li><a href="https://una-lang.org">Una website</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>© 2026 Una project</q> </dd><dt>Website</dt><dd><q>Una is a programming language for code your AI agent writes.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/una-lang/una/HEAD/README.md">Una README</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>Una is a verification-first programming language for software that AI agents write.</q> </dd><dt>Description, Contracts, Compile-time proofs</dt><dd><q>The compiler proves the body against that header with an SMT solver</q> </dd><dt>Typing, Outside data tracked</dt><dd><q>Type safety, confinement of effects and capabilities, information-flow noninterference (termination-insensitive), refinements and contracts</q> </dd><dt>File extension .una</dt><dd><q>bands.una</q> </dd><dt>Effects in types</dt><dd><q>a public function&#39;s `uses` clause lists everything it and the functions it calls may do</q> </dd><dt>Sandboxed</dt><dd><q>with the capabilities it is granted</q> Stated for programs started with the run command.</dd><dt>Research language, In development</dt><dd><q>Una is a research language: it is not ready for production use.</q> </dd><dt>Maturity today</dt><dd><q>Una is a research language: it is not ready for production use.</q> Has releases and guides for users.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/una-lang/una/HEAD/docs/guide/syntax-reference.md">Una syntax reference</a>, read 2026-12-27
+        <dl><dt>Null safe, No data races</dt><dd><q>No exceptions, no null, no implicit conversions, no ambient authority, no shared mutable state.</q> </dd><dt>Exhaustive matching</dt><dd><q>must be exhaustive, or end with `else` (U2007).</q> </dd><dt>Integer overflow caught</dt><dd><q>is a proof obligation of kind `overflow` (§11), never a silent wrap.</q> </dd><dt>Immutable by default</dt><dd><q>A `const` binding is immutable. An editable binding is declared `var`</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/una-lang/una/HEAD/docs/guide/tasks-and-time.md">Una guide: tasks and time</a>, read 2026-12-27
+        <dl><dt>Structured concurrency</dt><dd><q>none of them lets a task outlive the code that started it</q> </dd></dl></li>
+        <li><a href="https://cdn.jsdelivr.net/npm/una-language@1.0.1/DOCS.md">una-language documentation</a>, read 2026-12-27
+        <dl><dt>Not to be confused</dt><dd><q>Una is a functional language.</q> </dd></dl></li>
+        <li><a href="https://github.com/una-lang/una">Commit history of una-lang/una</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 3,637 of 3,642 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=una-lang">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

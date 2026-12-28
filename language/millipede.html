@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Millipede programming language (2026) – Nikaia</title>
+        <meta name="description" content="Experimental low-level language embedded in Lean 4, without a heap and with bounded loops, for programs written by language models. 2026, by graydon (GitHub). Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/millipede">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Millipede programming language (2026)">
+        <meta property="og:description" content="Experimental low-level language embedded in Lean 4, without a heap and with bounded loops, for programs written by language models.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/millipede">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Millipede</h1>
+        <p>Experimental low-level language embedded in Lean 4, without a heap and with bounded loops, for programs written by language models.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/graydon/millipede">https://github.com/graydon/millipede</a></dd><dt>Year</dt><dd>2026, first implementation</dd><dt>Created by</dt><dd>graydon (GitHub)</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained, Research language, In development</dd><dt>Use of AI</dt><dd>Mostly made with AI (80 % of commits)</dd><dt>Used for</dt><dd>For AI agents, Assembly &amp; IR, Proof &amp; verification</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Zero, like C</dd><dt>Memory management</dt><dd>No heap</dd><dt>Implementation described</dt><dd>Millipede compiler</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Compile-time proofs</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Termination checked</b>: The compiler shows that functions end</li>
+        <li><b>Effects in types (partly)</b>: A signature shows side effects</li>
+        <li><b>Outside data tracked (partly)</b>: Input has to be checked before sensitive use</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/graydon/millipede/HEAD/NEWS.md">Millipede news</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>2026-11-29: week 2</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/graydon/millipede/HEAD/README.md">Millipede README</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>This is an experiment</q> No name in the text; the repository belongs to the GitHub user graydon.</dd><dt>Website, Description, Research language, In development</dt><dd><q>This is an experiment in trying to answer the question &quot;what should programming languages look like in the LLM era?&quot;</q> </dd><dt>Description, Typing, Paradigm imperative</dt><dd><q>Low level, imperative, linear typed with MVS-ish simplified borrows ... Finite time &amp; space bounds, no heap ... Implemented as a deep embedded DSL in Lean 4</q> </dd><dt>Maturity today</dt><dd><q>This is an experiment in trying to answer the question</q> </dd><dt>Use of AI</dt><dd><q>Most of this repo is written by an LLM.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/graydon/millipede/HEAD/doc/REFERENCE.md">Millipede reference</a>, read 2026-12-27
+        <dl><dt>Description, Termination checked</dt><dd><q>Every loop is bounded and no function calls itself</q> </dd><dt>Memory management, Runtime overhead</dt><dd><q>The language has no heap, recursion, stored references</q> </dd><dt>Contracts</dt><dd><q>The clauses `requires` and `ensures` are the function&#39;s contract</q> </dd><dt>Integer overflow caught</dt><dd><q>the obligation of a partial operation, such as an index in range or an addition that must not overflow</q> proved at compile time</dd><dt>Effects in types</dt><dd><q>`effects` declares the classes of externs the function may reach</q> optional clause, covers external functions</dd><dt>Outside data tracked</dt><dd><q>A label says who may learn a value.</q> secrecy labels on values, checked in constant-time mode</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/graydon/millipede/HEAD/doc/status.md">Millipede status</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>The compiler builds for five targets, x86-64, AArch64 and RISC-V 64 Linux, arm64 macOS and x86-64 Windows</q> Safety conditions are proof obligations, not run-time checks.</dd><dt>Compile-time proofs</dt><dd><q>refuses a program with an unproved theorem unless told otherwise</q> </dd></dl></li>
+        <li><a href="https://github.com/graydon/millipede">Commit history of graydon/millipede</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 1,342 of 1,673 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=millipede">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>WebAssembly programming language (2017) – Nikaia</title>
+        <meta name="description" content="Portable binary compilation target for programming languages that aims to execute at native speed. 2017, by W3C WebAssembly Community Group. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/webassembly">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="WebAssembly programming language (2017)">
+        <meta property="og:description" content="Portable binary compilation target for programming languages that aims to execute at native speed.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/webassembly">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>WebAssembly</h1>
+        <p>Portable binary compilation target for programming languages that aims to execute at native speed.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://webassembly.org">https://webassembly.org</a></dd><dt>Year</dt><dd>2017, first release</dd><dt>Created by</dt><dd>W3C WebAssembly Community Group</dd><dt>Maturity today</dt><dd>Established</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Assembly &amp; IR, Web</dd><dt>Paradigms</dt><dd>stack-based, imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Manual</dd><dt>Implementation described</dt><dd>Wasmtime (Cranelift)</dd><dt>File extensions</dt><dd>.wasm, .wat</dd><dt>Also called</dt><dd>wasm</dd><dt>Influenced by</dt><dd>asm.js</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe (partly)</b>: No access out of bounds or after free</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Sandboxed</b>: No access to files or network unless granted</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://webassembly.org/">WebAssembly – webassembly.org</a>, read 2026-12-27
+        <dl><dt>Also wasm</dt><dd><q>WebAssembly (abbreviated Wasm)</q> </dd><dt>Creator</dt><dd><q>The open standards for WebAssembly are developed in a W3C Community Group</q> </dd><dt>Website</dt><dd><q>The open standards for WebAssembly are developed in a W3C Community Group</q> The community group&#39;s own site.</dd><dt>Description</dt><dd><q>Wasm is designed as a portable compilation target for programming languages</q> </dd><dt>Description</dt><dd><q>aims to execute at native speed</q> </dd><dt>Memory safe</dt><dd><q>WebAssembly describes a memory-safe, sandboxed execution environment</q> </dd></dl></li>
+        <li><a href="https://webassembly.org/roadmap/">Feature Status – webassembly.org</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>In November 2017, WebAssembly CG members representing four browsers, Chrome, Edge, Firefox, and WebKit, reached consensus that the design of the initial (MVP) WebAssembly API and binary format is complete</q> Announced in 2015; W3C Recommendation since December 2019.</dd></dl></li>
+        <li><a href="https://www.w3.org/TR/wasm-core-1/">WebAssembly Core Specification, W3C Recommendation (2019)</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>The type system ensures that the stack height, and thus any referenced register, is always known statically.</q> </dd><dt>Paradigm stack-based</dt><dd><q>The computational model of WebAssembly is based on a stack machine.</q> </dd></dl></li>
+        <li><a href="https://webassembly.github.io/spec/core/intro/overview.html">WebAssembly Core Specification, Overview</a>, read 2026-12-27
+        <dl><dt>Paradigm imperative</dt><dd><q>Code consists of sequences of instructions that are executed in order.</q> </dd><dt>Memory management</dt><dd><q>A linear memory is a contiguous, mutable array of raw bytes. Such a memory is created with an initial size but can be grown dynamically.</q> Linear memory; Wasm 3.0 adds optional garbage-collected types</dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/WebAssembly?oldid=1393071395">WebAssembly – Wikipedia</a>, read 2026-12-27
+        <dl><dt>Influenced by asm.js</dt><dd><q>the initial implementation was based on the feature set of asm.js</q> </dd><dt>Maturity today</dt><dd><q>99% of tracked web browsers support WebAssembly</q> </dd></dl></li>
+        <li><a href="https://webassembly.github.io/spec/core/binary/conventions.html">WebAssembly Core Specification, Binary Format Conventions</a>, read 2026-12-27
+        <dl><dt>File extension .wasm</dt><dd><q>The recommended extension for files containing WebAssembly modules in binary format is</q> </dd></dl></li>
+        <li><a href="https://webassembly.github.io/spec/core/text/conventions.html">WebAssembly Core Specification, Text Format Conventions</a>, read 2026-12-27
+        <dl><dt>File extension .wat</dt><dd><q>The recommended extension for files containing WebAssembly modules in text format is “.wat”.</q> </dd></dl></li>
+        <li><a href="https://docs.wasmtime.dev/">Wasmtime documentation</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>Wasmtime is built on the optimizing Cranelift code generator.</q> </dd></dl></li>
+        <li><a href="https://docs.wasmtime.dev/security.html">Wasmtime documentation: Security</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>all accesses within linear memory are checked to ensure they stay in bounds.</q> </dd></dl></li>
+        <li><a href="https://webassembly.github.io/spec/core/intro/introduction.html">WebAssembly Core Specification: Introduction</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>it cannot guarantee that an unsafe language compiling to WebAssembly does not corrupt its own memory layout, e.g. inside WebAssembly&#39;s linear memory.</q> Protects the host; programs can corrupt their own linear memory</dd><dt>Sandboxed</dt><dd><q>WebAssembly provides no ambient access to the computing environment in which code is executed.</q> </dd></dl></li>
+        <li><a href="https://webassembly.org/news/">WebAssembly news</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Wasm 3.0 Completed</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=webassembly">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

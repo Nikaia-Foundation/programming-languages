@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Modula-9 programming language (2026) – Nikaia</title>
+        <meta name="description" content="Wirth-family language for scientific computing whose code machines write and people audit; its compiler emits C11. 2026, by Alex T. Vermeulen. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/modula-9">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Modula-9 programming language (2026)">
+        <meta property="og:description" content="Wirth-family language for scientific computing whose code machines write and people audit; its compiler emits C11.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/modula-9">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Modula-9</h1>
+        <p>Wirth-family language for scientific computing whose code machines write and people audit; its compiler emits C11.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/atverm/m9c">https://github.com/atverm/m9c</a></dd><dt>Year</dt><dd>2026, first implementation</dd><dt>Created by</dt><dd>Alex T. Vermeulen</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>Mostly made with AI</dd><dt>Used for</dt><dd>For AI agents, Science &amp; arrays, General purpose</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>m9c (C11 output)</dd><dt>File extensions</dt><dd>.m9</dd><dt>Also called</dt><dd>M9</dd><dt>Influenced by</dt><dd><a href="modula-2">Modula-2</a>, <a href="modula-3">Modula-3</a>, <a href="oberon">Oberon</a>, <a href="rust">Rust</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Errors must be handled</b>: An ignored failure is a compile error</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/atverm/m9c/HEAD/docs/M9-report.md">The Programming Language Modula-9 (report)</a>, read 2026-12-27
+        <dl><dt>Year, Creator, Also M9, Website</dt><dd><q># The Programming Language Modula-9 (M9) ... Copyright © 2026 Alex T. Vermeulen.</q> </dd><dt>Influenced by Modula-2, Influenced by Modula-3, Influenced by Oberon, Influenced by Rust</dt><dd><q>Lineage: Modula-2 (Wirth, 1978), Modula-3 (Cardelli, Nelson et al., 1988), Oberon (Wirth, 1988), with checkability lessons from Rust (2015).</q> </dd><dt>Typing, Integer overflow caught, Errors must be handled, Exhaustive matching</dt><dd><q>**Checked today** | exact widths and explicit conversion, every integer width trapping on overflow ... exhaustive `RAISES`, total `CASE`</q> </dd><dt>Runtime overhead</dt><dd><q>No mandatory garbage collector ... indexing is checked</q> </dd><dt>Null safe</dt><dd><q>There is no nil pointer. `OPT PTR T` expresses absence, and the compiler refuses dereference outside an `IF x IS SOME p THEN` guard.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/atverm/m9c/HEAD/README.md">m9c README</a>, read 2026-12-27
+        <dl><dt>Description, Runtime overhead</dt><dd><q>designed for the era in which machines write code and people audit it. ... M9 emits C11 and hands it to a C compiler</q> </dd><dt>Paradigm imperative</dt><dd><q>`FOR [INRANGE ok] j := lo TO hi DO`</q> Loops and assignment as in Modula-2.</dd><dt>File extension .m9</dt><dd><q>m9c -o hello hello.m9</q> </dd><dt>Maturity today</dt><dd><q>since 0.12.0, a macOS</q> Pre-1.0 releases.</dd><dt>Use of AI</dt><dd><q>Almost all of this code ... was written by an AI agent under direction and</q> </dd></dl></li>
+        <li><a href="https://tutorial.modula9.net">Modula-9 tutorial</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>M9 is a Wirth-family language for scientific computing</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/atverm/m9c/HEAD/man/m9c.1">m9c manual page</a>, read 2026-12-27
+        <dl><dt>Memory management, Runtime overhead</dt><dd><q>Memory is pools and owned pointers, with borrows checked at the parameter: no collector</q> </dd></dl></li>
+        <li><a href="https://github.com/atverm/m9c">Commit history of atverm/m9c</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 8 of 101 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=modula-9">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

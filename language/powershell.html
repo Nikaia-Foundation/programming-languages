@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>PowerShell programming language (2006) – Nikaia</title>
+        <meta name="description" content="Shell and scripting language that accepts and returns .NET objects instead of only text. 2006, by Jeffrey Snover, Microsoft. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/powershell">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="PowerShell programming language (2006)">
+        <meta property="og:description" content="Shell and scripting language that accepts and returns .NET objects instead of only text.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/powershell">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>PowerShell</h1>
+        <p>Shell and scripting language that accepts and returns .NET objects instead of only text.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://learn.microsoft.com/en-us/powershell/scripting/overview">https://learn.microsoft.com/en-us/powershell/scripting/overview</a></dd><dt>Year</dt><dd>2006, first release</dd><dt>Created by</dt><dd>Jeffrey Snover, Microsoft</dd><dt>Maturity today</dt><dd>Established</dd><dt>Use of AI</dt><dd>Small part made with AI (under 1 % of commits)</dd><dt>Used for</dt><dd>Shell &amp; scripting</dd><dt>Paradigms</dt><dd>imperative, object-oriented</dd><dt>Typing</dt><dd>dynamic</dd><dt>Runtime overhead</dt><dd>High, like JavaScript</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>PowerShell 7 (.NET)</dd><dt>File extensions</dt><dd>.ps1</dd><dt>Influenced by</dt><dd><a href="perl">Perl</a>, <a href="csharp">C#</a></dd><dt>Influence on</dt><dd><a href="nushell">Nushell</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>Integer overflow caught (partly)</b>: Checked, or impossible with big integers</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://devblogs.microsoft.com/powershell/its-a-wrap-windows-powershell-1-0-released/">It&#39;s a Wrap! Windows PowerShell 1.0 Released! (Microsoft PowerShell Team, 2006)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>November 14th, 2006 ... we announced the official release of Windows PowerShell 1.0!</q> </dd></dl></li>
+        <li><a href="https://learn.microsoft.com/en-us/powershell/scripting/overview">What is PowerShell? (Microsoft Learn)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Jeffrey Snover, the inventor of PowerShell, wrote the Monad Manifesto</q> </dd><dt>Website, Description</dt><dd><q>Unlike most shells that only accept and return text, PowerShell accepts and returns .NET objects.</q> </dd></dl></li>
+        <li><a href="https://learn.microsoft.com/en-us/powershell/scripting/lang-spec/chapter-01?view=powershell-7.4">Windows PowerShell Language Specification, Introduction (Microsoft)</a>, read 2026-12-27
+        <dl><dt>Paradigm imperative</dt><dd><q>constructs for looping, conditions, flow-control, and variable assignment</q> </dd><dt>Influenced by C#</dt><dd><q>This language has syntax features and keywords similar to those used in the C# programming language</q> </dd><dt>File extension .ps1</dt><dd><q>By convention, a script has a filename extension of .ps1.</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/PowerShell?oldid=1389360552">PowerShell (Wikipedia)</a>, read 2026-12-27
+        <dl><dt>Paradigm imperative, Paradigm object-oriented, Typing</dt><dd><q>Imperative, pipeline, object-oriented, functional and reflective ... Strong, safe, implicit and dynamic</q> </dd><dt>Influenced by Perl</dt><dd><q>PowerShell&#39;s language was also influenced by PHP, Perl, and many other existing languages.</q> </dd><dt>Influenced by C#</dt><dd><q>Influenced by | Python Shell script Perl C#</q> </dd><dt>Creator</dt><dd><q>PowerShell is a shell program developed by Microsoft</q> </dd></dl></li>
+        <li><a href="https://learn.microsoft.com/en-us/powershell/scripting/lang-spec/chapter-03">PowerShell Language Specification: Basic concepts</a>, read 2026-12-27
+        <dl><dt>Memory management, Memory safe</dt><dd><q>PowerShell provides automatic garbage collection.</q> </dd></dl></li>
+        <li><a href="https://learn.microsoft.com/en-us/powershell/scripting/dev-cross-plat/performance/script-authoring-considerations">PowerShell scripting performance considerations</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>PowerShell compiles the script code to bytecode that&#39;s interpreted. ... PowerShell can improve performance by Just-in-time (JIT) compiling the code into native code.</q> only loops that run repeatedly are JIT-compiled</dd></dl></li>
+        <li><a href="https://learn.microsoft.com/en-us/powershell/scripting/lang-spec/chapter-07">PowerShell Language Specification: Expressions</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>If a read access on a non-existing element is attempted, the result is $null. ... If a write access to a non-existing element is attempted, an IndexOutOfRange exception is raised.</q> </dd></dl></li>
+        <li><a href="https://learn.microsoft.com/en-us/powershell/module/microsoft.powershell.core/about/about_arithmetic_operators">about_Arithmetic_Operators</a>, read 2026-12-27
+        <dl><dt>Integer overflow caught</dt><dd><q>adding a sufficiently large [long] and [int] results in the operands being converted to [double]</q> results widen to double, losing exactness</dd></dl></li>
+        <li><a href="https://redmonk.com/sogrady/2026/04/14/language-rankings-1-26/">RedMonk Programming Language Rankings, January 2026</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>17 PowerShell</q> </dd></dl></li>
+        <li><a href="https://learn.microsoft.com/en-us/powershell/scripting/install/powershell-support-lifecycle">PowerShell Support Lifecycle (Microsoft)</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>The current LTS release is PowerShell 7.6.6</q> </dd></dl></li>
+        <li><a href="https://github.com/PowerShell/PowerShell">Commit history of PowerShell/PowerShell</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 75 of 10,134 commits (last 12 months: 44 of 317) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=powershell">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

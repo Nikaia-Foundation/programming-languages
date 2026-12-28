@@ -4,5 +4,7 @@
   Cache-Control: public, max-age=0, must-revalidate, no-transform
 /all
   Cache-Control: public, max-age=0, must-revalidate, no-transform
+/language/*
+  Cache-Control: public, max-age=0, must-revalidate, no-transform
 /impressum
   Cache-Control: public, max-age=0, must-revalidate, no-transform

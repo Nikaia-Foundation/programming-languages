@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>CUDA C++ programming language (2007) – Nikaia</title>
+        <meta name="description" content="C++ with language extensions for launching parallel kernels on GPUs. 2007, by NVIDIA. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/cuda-c">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="CUDA C++ programming language (2007)">
+        <meta property="og:description" content="C++ with language extensions for launching parallel kernels on GPUs.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/cuda-c">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>CUDA C++</h1>
+        <p>C++ with language extensions for launching parallel kernels on GPUs.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://docs.nvidia.com/cuda/cuda-programming-guide/index.html">https://docs.nvidia.com/cuda/cuda-programming-guide/index.html</a></dd><dt>Year</dt><dd>2007, first release</dd><dt>Created by</dt><dd>NVIDIA</dd><dt>Maturity today</dt><dd>Established</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>GPU &amp; shaders, AI &amp; machine learning</dd><dt>Paradigms</dt><dd>imperative, concurrent</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Zero, like C</dd><dt>Memory management</dt><dd>Manual</dd><dt>Implementation described</dt><dd>NVIDIA nvcc (CUDA C++)</dd><dt>File extensions</dt><dd>.cu</dd><dt>Also called</dt><dd>cuda</dd><dt>Influenced by</dt><dd><a href="cpp">C++</a></dd><dt>Influence on</dt><dd><a href="opencl-c">OpenCL C</a>, <a href="triton">Triton</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://en.wikipedia.org/wiki/CUDA?oldid=1389992426">CUDA (Wikipedia)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>The initial CUDA SDK was made public on 15 February 2007</q> NVIDIA introduced the CUDA platform in 2006; the first public SDK followed in 2007.</dd><dt>Also cuda</dt><dd><q>C/C++ programmers can use &#39;CUDA C/C++&#39;, compiled to PTX with nvcc</q> CUDA is the platform; the name is also used for its C++ dialect.</dd></dl></li>
+        <li><a href="https://docs.nvidia.com/cuda/cuda-programming-guide/01-introduction/introduction.html">CUDA Programming Guide (NVIDIA)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>NVIDIA introduced the Compute Unified Device Architecture (CUDA)</q> </dd></dl></li>
+        <li><a href="https://docs.nvidia.com/cuda/cuda-programming-guide/index.html">CUDA Programming Guide (NVIDIA)</a>, read 2026-12-27
+        <dl><dt>Website</dt><dd><q>Intro to CUDA C++</q> </dd></dl></li>
+        <li><a href="https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/intro-to-cuda-cpp.html">Intro to CUDA C++, CUDA Programming Guide (NVIDIA)</a>, read 2026-12-27
+        <dl><dt>Paradigm concurrent, Description</dt><dd><q>Kernels are written to be run by many parallel threads simultaneously.</q> </dd><dt>Influenced by C++, Description</dt><dd><q>Triple chevron notation is a CUDA C++ Language Extension which is used to launch kernels.</q> </dd><dt>Memory management</dt><dd><q>These buffers are released using cudaFree. ... The code below explicitly allocates memory on the GPU using cudaMalloc.</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/C%2B%2B?oldid=1392362205">C++ (Wikipedia)</a>, read 2026-12-27
+        <dl><dt>Paradigm imperative, Typing</dt><dd><q>procedural, imperative, functional, object-oriented ... Typing discipline | Static, strong, nominative, partially inferred</q> Stated for C++; CUDA C++ is C++ plus language extensions.</dd></dl></li>
+        <li><a href="https://docs.nvidia.com/cuda/cuda-programming-guide/02-basics/nvcc.html">NVCC, CUDA Programming Guide (NVIDIA)</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>device code that executes on the GPU</q> </dd><dt>File extension .cu</dt><dd><q>.cu for files that contain device code or a mix of host and device code</q> </dd><dt>Runtime overhead</dt><dd><q>The GPU compiler compiles the C/C++ device code to PTX assembly code. ... Individual PTX code is then passed to the ptxas tool, which generates Cubin for the target hardware ISAs.</q> </dd></dl></li>
+        <li><a href="https://docs.nvidia.com/cuda/cuda-programming-guide/05-appendices/cpp-language-support.html">CUDA Programming Guide: C++ Language Support</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>The following cases result in undefined behavior, most often a segmentation fault and application termination.</q> Invalid pointer access is not checked</dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Nvidia?oldid=1393275565">Nvidia (Wikipedia)</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Nvidia GPUs are used in deep learning, and accelerated analytics due to Nvidia&#39;s CUDA software platform and API</q> </dd></dl></li>
+        <li><a href="https://developer.nvidia.com/cuda-toolkit">CUDA Toolkit (NVIDIA)</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>CUDA 13.5</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=cuda-c">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

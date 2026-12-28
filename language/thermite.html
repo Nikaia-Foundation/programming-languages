@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Thermite programming language (2026) – Nikaia</title>
+        <meta name="description" content="Language in which functions state requirements, guarantees and effects, and a checker proves the contract. 2026, by dollspace.gay. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/thermite">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Thermite programming language (2026)">
+        <meta property="og:description" content="Language in which functions state requirements, guarantees and effects, and a checker proves the contract.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/thermite">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Thermite</h1>
+        <p>Language in which functions state requirements, guarantees and effects, and a checker proves the contract.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/Corvidae-Coding-Projects/Thermite">https://github.com/Corvidae-Coding-Projects/Thermite</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>dollspace.gay</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained, Research language, In development</dd><dt>Use of AI</dt><dd>Mostly made with AI (88 % of commits)</dd><dt>Used for</dt><dd>General purpose, For AI agents, Proof &amp; verification</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>Compiler to Rust</dd><dt>File extensions</dt><dd>.th</dd><dt>Influenced by</dt><dd><a href="rust">Rust</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Compile-time proofs</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Termination checked</b>: The compiler shows that functions end</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        <li><b>Sandboxed (partly)</b>: No access to files or network unless granted</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://agentlanguages.dev/languages/thermite.md">agentlanguages.dev: Thermite</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>First seen:** June 2026</q> Year stated by a third-party catalogue.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Corvidae-Coding-Projects/Thermite/HEAD/LICENSE">Thermite licence</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Copyright (c) 2026 dollspace.gay</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Corvidae-Coding-Projects/Thermite/HEAD/README.md">Thermite README</a>, read 2026-12-27
+        <dl><dt>Website</dt><dd><q>Thermite is a programming language for code that must explain why it is correct.</q> </dd><dt>Description, Contracts, Effects in types</dt><dd><q>what callers must establish; ... what the function guarantees; ... what the function may affect.</q> </dd><dt>Description, Compile-time proofs</dt><dd><q>`forge check` proves the contract or reports why it could not.</q> </dd><dt>File extension .th</dt><dd><q>conformance/sum.th</q> </dd><dt>Runtime overhead</dt><dd><q>`forge build` lowers the program to Rust with runtime contract checks</q> </dd><dt>Sandboxed</dt><dd><q>hosted executables are confined by an `fx`-derived seccomp filter unless the sandbox is explicitly disabled.</q> Hosted executables only; can be switched off.</dd><dt>Research language, In development, Maturity today</dt><dd><q>Thermite is experimental research software.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Corvidae-Coding-Projects/Thermite/HEAD/THERMITE.skill.md">Thermite language card</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>let mut? NAME : TYPE = EXPR ;</q> </dd><dt>Exhaustive matching</dt><dd><q>a sum type; match over it must be exhaustive</q> </dd><dt>Integer overflow caught</dt><dd><q>addition (overflow is a proof obligation)</q> </dd><dt>Termination checked</dt><dd><q>Termination is proved by default; `fx diverge` waives it.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Corvidae-Coding-Projects/Thermite/HEAD/thermite-design.md">Thermite design document</a>, read 2026-12-27
+        <dl><dt>Influenced by Rust</dt><dd><q>a boring, regular, slightly verbose Rust dialect</q> </dd><dt>Memory management</dt><dd><q>the three blessed ownership patterns (owned, `&amp;`, `&amp;mut`) cover the surface</q> </dd></dl></li>
+        <li><a href="https://github.com/Corvidae-Coding-Projects/Thermite">Commit history of Corvidae-Coding-Projects/Thermite</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 556 of 631 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=thermite">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

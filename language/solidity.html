@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Solidity programming language (2014) – Nikaia</title>
+        <meta name="description" content="Statically typed language for developing smart contracts that run on Ethereum. 2014, by Gavin Wood, Christian Reitwiessner and others. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/solidity">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Solidity programming language (2014)">
+        <meta property="og:description" content="Statically typed language for developing smart contracts that run on Ethereum.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/solidity">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Solidity</h1>
+        <p>Statically typed language for developing smart contracts that run on Ethereum.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://soliditylang.org">https://soliditylang.org</a></dd><dt>Year</dt><dd>2014, announcement</dd><dt>Created by</dt><dd>Gavin Wood, Christian Reitwiessner and others</dd><dt>Maturity today</dt><dd>Established</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Smart contracts</dd><dt>Paradigms</dt><dd>object-oriented, imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Implementation described</dt><dd>solc, run by the EVM</dd><dt>File extensions</dt><dd>.sol</dd><dt>Influenced by</dt><dd><a href="cpp">C++</a>, <a href="python">Python</a>, <a href="javascript">JavaScript</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe (partly)</b>: No access out of bounds or after free</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Compile-time proofs (partly)</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Effects in types (partly)</b>: A signature shows side effects</li>
+        <li><b>Sandboxed</b>: No access to files or network unless granted</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://soliditylang.org/about/">About Solidity (soliditylang.org)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>Solidity was publicly previewed for the first time in November 2014 at Devcon0.</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Solidity?oldid=1388326267">Wikipedia, &quot;Solidity&quot;</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>Solidity was proposed in August 2014 by Gavin Wood ... The language was later developed by the Ethereum project&#39;s Solidity team, led by Christian Reitwiessner.</q> </dd><dt>Paradigm imperative</dt><dd><q>Paradigm | imperative, object-oriented</q> </dd></dl></li>
+        <li><a href="https://gavwood.com/">Gavin Wood, home page</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>designed much of what would become the Ethereum technology stack including the Solidity contract language</q> </dd></dl></li>
+        <li><a href="https://soliditylang.org/">Solidity (soliditylang.org)</a>, read 2026-12-27
+        <dl><dt>Website, Description</dt><dd><q>A statically-typed curly-braces programming language designed for developing smart contracts that run on Ethereum.</q> </dd></dl></li>
+        <li><a href="https://docs.soliditylang.org/en/latest/">Solidity documentation</a>, read 2026-12-27
+        <dl><dt>Paradigm object-oriented</dt><dd><q>Solidity is an object-oriented, high-level language for implementing smart contracts.</q> </dd><dt>Influenced by C++, Influenced by Python, Influenced by JavaScript</dt><dd><q>It is influenced by C++, Python, and JavaScript.</q> </dd><dt>Typing</dt><dd><q>Solidity is statically typed</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Solidity">GitHub Linguist, languages.yml</a>, read 2026-12-27
+        <dl><dt>File extension .sol</dt><dd><q>- &quot;.sol&quot;</q> </dd></dl></li>
+        <li><a href="https://docs.soliditylang.org/en/latest/introduction-to-smart-contracts.html">Solidity docs: Introduction to Smart Contracts</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>Code is the bytes read, interpreted, and executed by the EVM during smart contract execution.</q> </dd><dt>Sandboxed</dt><dd><q>It is not only sandboxed but actually completely isolated, which means that code running inside the EVM has no access to network, filesystem or other processes.</q> </dd></dl></li>
+        <li><a href="https://docs.soliditylang.org/en/latest/control-structures.html">Solidity docs: Panic codes</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>0x32: If you access an array, bytesN or an array slice at an out-of-bounds or negative index</q> Bounds checked, but inline assembly and dangling storage references exist</dd><dt>Integer overflow caught</dt><dd><q>Since Solidity 0.8.0, all arithmetic operations revert on over- and underflow by default</q> Since 0.8.0; unchecked blocks opt out</dd></dl></li>
+        <li><a href="https://docs.soliditylang.org/en/latest/types.html">Solidity docs: Types</a>, read 2026-12-27
+        <dl><dt>Null safe</dt><dd><q>The concept of &quot;undefined&quot; or &quot;null&quot; values does not exist in Solidity, but newly declared variables always have a default value dependent on its type.</q> </dd></dl></li>
+        <li><a href="https://docs.soliditylang.org/en/latest/contracts.html">Solidity docs: Functions</a>, read 2026-12-27
+        <dl><dt>Effects in types</dt><dd><q>Functions can be declared view in which case they promise not to modify the state. ... Functions can be declared pure in which case they promise not to read from or modify the state.</q> Only state access, via view and pure</dd></dl></li>
+        <li><a href="https://docs.soliditylang.org/en/latest/smtchecker.html">Solidity docs: SMTChecker</a>, read 2026-12-27
+        <dl><dt>Compile-time proofs</dt><dd><q>The SMTChecker module automatically tries to prove that the code satisfies the specification given by require and assert statements. ... To enable the SMTChecker, select the CHC engine explicitly.</q> Opt-in SMTChecker in the compiler</dd></dl></li>
+        <li><a href="https://www.tiobe.com/tiobe-index/">TIOBE Index</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Solidity | 0.20%</q> </dd></dl></li>
+        <li><a href="https://ethereum.org/developers/docs/smart-contracts/languages/">ethereum.org: smart contract languages</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>the two main smart contract languages</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=solidity">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

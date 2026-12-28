@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Halide programming language (2012) – Nikaia</title>
+        <meta name="description" content="Language embedded in C++ for fast image and array processing; it separates the algorithm from its schedule. 2012, by Jonathan Ragan-Kelley, Andrew Adams and others (MIT CSAIL). Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/halide">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Halide programming language (2012)">
+        <meta property="og:description" content="Language embedded in C++ for fast image and array processing; it separates the algorithm from its schedule.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/halide">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Halide</h1>
+        <p>Language embedded in C++ for fast image and array processing; it separates the algorithm from its schedule.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://halide-lang.org">https://halide-lang.org</a></dd><dt>Year</dt><dd>2012, first publication</dd><dt>Created by</dt><dd>Jonathan Ragan-Kelley, Andrew Adams and others (MIT CSAIL)</dd><dt>Maturity today</dt><dd>Production-ready, Research language</dd><dt>Use of AI</dt><dd>Small part made with AI (1 % of commits)</dd><dt>Used for</dt><dd>GPU &amp; shaders</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Implementation described</dt><dd>Halide compiler (LLVM)</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>Termination checked</b>: The compiler shows that functions end</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://people.csail.mit.edu/jrk/halide12/">Halide, SIGGRAPH 2012 project page - MIT CSAIL</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>ACM Transactions on Graphics 31(4) (In Proceedings of SIGGRAPH 2012)</q> </dd><dt>Description</dt><dd><q>We propose a representation for feed-forward imaging pipelines that separates the algorithm from its schedule</q> </dd></dl></li>
+        <li><a href="https://news.mit.edu/2012/better-programming-language-for-image-processing-0802">A better programming language for image processing - MIT News, 2012</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Jonathan Ragan-Kelley, a graduate student in the Department of Electrical Engineering and Computer Science, and Andrew Adams, a CSAIL postdoc, led the development of Halide</q> </dd><dt>Research language</dt><dd><q>Researchers at MIT&#39;s Computer Science and Artificial Intelligence Laboratory (CSAIL) aim to change that, with a new programming language called Halide.</q> </dd></dl></li>
+        <li><a href="https://people.csail.mit.edu/jrk/halide12/halide12.pdf">Decoupling Algorithms from Schedules for Easy Optimization of Image Processing Pipelines - Ragan-Kelley et al., ACM TOG 31(4), 2012</a>, read 2026-12-27
+        <dl><dt>Paradigm functional</dt><dd><q>Our algorithm representation is functional.</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Halide_(programming_language)?oldid=1386174539">Halide (programming language) - Wikipedia</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Typing discipline | static</q> </dd></dl></li>
+        <li><a href="https://halide-lang.org">Halide - halide-lang.org</a>, read 2026-12-27
+        <dl><dt>Website, Description</dt><dd><q>Halide is a programming language designed to make it easier to write high-performance image and array processing code on modern machines.</q> </dd><dt>Description</dt><dd><q>Rather than being a standalone programming language, Halide is embedded in C++.</q> </dd></dl></li>
+        <li><a href="https://halide-lang.org/">Halide</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>You can then compile this representation to an object file, or JIT-compile it and run it in the same process.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/halide/Halide/main/src/AddImageChecks.h">Halide source: AddImageChecks.h</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>Insert checks to make sure a statement doesn&#39;t read out of bounds</q> checks on inputs and outputs; CPU targets</dd></dl></li>
+        <li><a href="https://arxiv.org/pdf/2210.15740">Reinking, Bernstein, Ragan-Kelley: Formal Semantics for the Halide Language</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>Halide ensures memory safety through a compile-time bounds inference engine that determines safe sizes for every buffer and loop in the generated code</q> </dd><dt>Termination checked</dt><dd><q>recursion is impossible. Thus, Halide algorithms always terminate.</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Halide_(programming_language)?oldid=1386174539?oldid=1386174539">Halide (Wikipedia)</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Google uses Halide in Pixel 2&#39;s Pixel Visual Core. Adobe Photoshop also uses Halide.</q> Maintained, stable releases (22.x).</dd></dl></li>
+        <li><a href="https://github.com/halide/Halide">Commit history of halide/Halide</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 314 of 17,914 commits (last 12 months: 312 of 555) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=halide">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

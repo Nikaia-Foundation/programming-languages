@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>iyi programming language (2026) – Nikaia</title>
+        <meta name="description" content="Compiled language based on Crystal in which modules build against the declarations of their imports. 2026, by Serdar Dogruyol. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/iyi">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="iyi programming language (2026)">
+        <meta property="og:description" content="Compiled language based on Crystal in which modules build against the declarations of their imports.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/iyi">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>iyi</h1>
+        <p>Compiled language based on Crystal in which modules build against the declarations of their imports.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://iyi.dev">https://iyi.dev</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Serdar Dogruyol</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>object-oriented, concurrent</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>Crystal-derived compiler through LLVM</dd><dt>File extensions</dt><dd>.iyi</dd><dt>Influenced by</dt><dd><a href="crystal">Crystal</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No data races (partly)</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Errors must be handled</b>: An ignored failure is a compile error</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/iyilang/iyi/HEAD/CHANGELOG.md">CHANGELOG.md, iyilang/iyi (GitHub)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>## 0.1.0 — 2026-08-18</q> </dd></dl></li>
+        <li><a href="https://iyi.dev/blog/why-i-built-iyi/">Why I built iyi</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>by Serdar Dogruyol</q> </dd></dl></li>
+        <li><a href="https://iyi.dev/">iyi</a>, read 2026-12-27
+        <dl><dt>Description, Website</dt><dd><q>iyi is a compiled programming language written for two readers: the person editing the code and the agent editing it beside them. ... A module builds against its dependencies&#39; declarations, never their bodies</q> </dd><dt>Null safe</dt><dd><q>Blocks, union types, nil-safety and macros are all here.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/iyilang/iyi/HEAD/README.md">README.md, iyilang/iyi (GitHub)</a>, read 2026-12-27
+        <dl><dt>Influenced by Crystal, Description</dt><dd><q>iyi&#39;s compiler is built on the Crystal compiler</q> </dd><dt>File extension .iyi</dt><dd><q>module app/greeter # app/greeter.iyi</q> </dd><dt>Runtime overhead</dt><dd><q>native code through LLVM</q> </dd><dt>Exhaustive matching, Errors must be handled</dt><dd><q>Errors are ordinary union members (`Int32 | IOError | ParseError`, propagated with `!`), so an incomplete `case` does not compile</q> </dd><dt>Maturity today</dt><dd><q>**The syntax is not stable.** 0.22.0 is a language still moving</q> The repository contains the history of Crystal, from which the compiler was derived.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/iyilang/iyi/HEAD/SPEC.md">SPEC.md, iyilang/iyi (GitHub)</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Two typed operands of different types, in width or in signedness, are a compile error</q> </dd><dt>Paradigm object-oriented</dt><dd><q>A field inherited from a superclass</q> </dd><dt>Integer overflow caught</dt><dd><q>type-checked and then panicked with &quot;arithmetic overflow&quot;</q> </dd><dt>No data races</dt><dd><q>It rules out data races, because anything two tasks can both reach is either immutable or synchronised.</q> Holds for tasks the compiler checks; modules that handle raw memory and Crystal code are outside the rule.</dd></dl></li>
+        <li><a href="https://iyi.dev/blog/iyi-0-21-0/">iyi 0.21.0: one spawn verb, parallel where it is safe</a>, read 2026-12-27
+        <dl><dt>Paradigm concurrent</dt><dd><q>gives spawn one verb, runs a plain spawn in parallel where the compiler proves it safe</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/iyilang/iyi/HEAD/GC_DESIGN.md">GC_DESIGN.md, iyilang/iyi (GitHub)</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>the collector is the default allocator on POSIX</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=iyi">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

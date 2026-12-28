@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>SPARK programming language (1988) – Nikaia</title>
+        <meta name="description" content="Dialect of Ada with formal specification and deductive verification for high-integrity software. 1988, by Bernard Carré and Trevor Jennings, University of Southampton; AdaCore. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/spark">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="SPARK programming language (1988)">
+        <meta property="og:description" content="Dialect of Ada with formal specification and deductive verification for high-integrity software.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/spark">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>SPARK</h1>
+        <p>Dialect of Ada with formal specification and deductive verification for high-integrity software.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://www.adacore.com/languages/spark">https://www.adacore.com/languages/spark</a></dd><dt>Year</dt><dd>1988, first publication</dd><dt>Created by</dt><dd>Bernard Carré and Trevor Jennings, University of Southampton; AdaCore</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Proof &amp; verification</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Manual</dd><dt>Implementation described</dt><dd>GNAT and GNATprove</dd><dt>File extensions</dt><dd>.adb, .ads</dd><dt>Not to be confused</dt><dd>Not Apache Spark, the engine for data processing.</dd><dt>Influenced by</dt><dd><a href="ada">Ada</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>No data races</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Null safe (partly)</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Errors must be handled (partly)</b>: An ignored failure is a compile error</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Compile-time proofs</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Termination checked (partly)</b>: The compiler shows that functions end</li>
+        <li><b>Effects in types (partly)</b>: A signature shows side effects</li>
+        <li><b>No deadlocks (partly)</b>: Ruled out by the design of the language</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://docs.adacore.com/sparkdocs-docs/SPARK_LRM.htm">SPARK 95: The SPADE Ada 95 Kernel, language reference (Altran Praxis, 2011)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>Crown Copyright, HMSO London 1988</q> Earliest copyright date of the language definition; Wikipedia dates the start of the work to 1987.</dd><dt>Creator</dt><dd><q>The first version of SPARK (based on Ada 83) was produced at the University of Southampton (with MoD sponsorship) by Bernard Carr</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/SPARK_(programming_language)?oldid=1382154571">SPARK (Wikipedia)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>by Bernard Carré and Trevor Jennings.</q> </dd><dt>Paradigm imperative, Typing</dt><dd><q>Multi-paradigm: structured, imperative, object-oriented ... static, strong, safe, nominative</q> </dd><dt>Maturity today</dt><dd><q>SPARK has been employed in a number of real-world industrial uses.</q> </dd></dl></li>
+        <li><a href="https://www.adacore.com/languages/spark">SPARK (AdaCore)</a>, read 2026-12-27
+        <dl><dt>Creator, Website, Influenced by Ada</dt><dd><q>SPARK is based on the Ada programming language.</q> Published by AdaCore, the current developer.</dd><dt>Description</dt><dd><q>SPARK is a dialect of Ada that removes Ada features leading to undefined behavior and extends Ada&#39;s support for formal specification.</q> </dd><dt>Description</dt><dd><q>SPARK provides deductive formal verification</q> </dd><dt>Description</dt><dd><q>high-integrity software</q> </dd><dt>Typing</dt><dd><q>They are named, associated with properties, and checked for consistency statically, via proof.</q> </dd><dt>Runtime overhead</dt><dd><q>robust runtime checks that are part of the language. ... So you can disable these checks at runtime safely, improving performance.</q> Checks stay on by default; proved ones may be switched off.</dd><dt>Runtime overhead</dt><dd><q>SPARK is compiled with GNAT Pro for Ada</q> </dd><dt>Memory safe</dt><dd><q>SPARK proves memory safety, statically.</q> </dd><dt>Integer overflow caught, Null safe</dt><dd><q>These cover categories like out-of-bounds array accesses, divisions by zero, arithmetic overflow, null dereferences, and more. SPARK proves that these runtime errors will never occur, statically.</q> Null exists as a value; null dereferences are proved absent.</dd><dt>Compile-time proofs</dt><dd><q>SPARK proves that user-provided contracts are met by the software implementation.</q> </dd><dt>Maturity today</dt><dd><q>Learn how NVIDIA Adopted SPARK for Security-Critical Software Development</q> </dd></dl></li>
+        <li><a href="https://docs.adacore.com/spark2014-docs/html/ug/en/tutorial.html">SPARK Tutorial, SPARK User&#39;s Guide (AdaCore)</a>, read 2026-12-27
+        <dl><dt>File extension .ads</dt><dd><q>in file linear_search.ads that follows, where we specify that the spec is in SPARK</q> </dd><dt>File extension .adb</dt><dd><q>file linear_search.adb, where we specify that the body is in SPARK</q> </dd></dl></li>
+        <li><a href="https://spark.apache.org">Apache Spark (Apache Software Foundation)</a>, read 2026-12-27
+        <dl><dt>Not to be confused</dt><dd><q>Apache Spark™ is a multi-language engine for executing data engineering</q> </dd></dl></li>
+        <li><a href="https://docs.adacore.com/spark2014-docs/html/ug/en/source/language_restrictions.html">SPARK User&#39;s Guide: Language Restrictions</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>GNATprove reports a possible memory leak unless the memory has been transferred to another owner or deallocated</q> Explicit deallocation, checked by an ownership policy.</dd><dt>Termination checked</dt><dd><q>Functions should always terminate when called on inputs satisfying the precondition</q> Functions by default; procedures only with Always_Terminates.</dd></dl></li>
+        <li><a href="https://docs.adacore.com/spark2014-docs/html/ug/en/source/subprogram_contracts.html">SPARK User&#39;s Guide: Subprogram Contracts</a>, read 2026-12-27
+        <dl><dt>Contracts</dt><dd><q>The precondition introduced by aspect Pre specifies constraints on callers of the subprogram.</q> </dd><dt>Errors must be handled</dt><dd><q>the Exceptional_Cases aspect, lists all the exceptions which might be propagated by a procedure</q> Exceptions are declared in contracts; checked by GNATprove, not the compiler.</dd><dt>Termination checked</dt><dd><q>The termination contract introduced by aspect Always_Terminates requires procedures and entries to terminate, possibly under a particular condition.</q> Functions by default; procedures only with Always_Terminates.</dd><dt>Effects in types</dt><dd><q>The data dependencies introduced by aspect Global specify the global data read and written by the subprogram.</q> Global variables only, through optional contracts.</dd></dl></li>
+        <li><a href="https://docs.adacore.com/spark2014-docs/html/ug/en/source/concurrency.html">SPARK User&#39;s Guide: Concurrency</a>, read 2026-12-27
+        <dl><dt>No data races</dt><dd><q>tasks can only share synchronized objects, that is, objects that are protected against concurrent accesses.</q> </dd><dt>No deadlocks</dt><dd><q>To ensure absence of deadlocks on a single core, Ravenscar requires the use of the Priority Ceiling Protocol.</q> Single core, Ravenscar profile.</dd></dl></li>
+        <li><a href="http://www.ada-auth.org/standards/22rm/html/RM-5-4.html">Ada 2022 Reference Manual: Case Statements</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>shall be covered by some discrete_choice</q> SPARK is a subset of Ada.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=spark">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

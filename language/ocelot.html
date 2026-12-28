@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Ocelot programming language (2026) – Nikaia</title>
+        <meta name="description" content="Compiled language with indentation-based syntax, garbage collection and structured concurrency. 2026, by Navid Momtahen. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/ocelot">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Ocelot programming language (2026)">
+        <meta property="og:description" content="Compiled language with indentation-based syntax, garbage collection and structured concurrency.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/ocelot">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Ocelot</h1>
+        <p>Compiled language with indentation-based syntax, garbage collection and structured concurrency.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://www.ocelot-lang.cc/">https://www.ocelot-lang.cc/</a></dd><dt>Year</dt><dd>2026, first publication</dd><dt>Created by</dt><dd>Navid Momtahen</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose, Assembly &amp; IR</dd><dt>Paradigms</dt><dd>concurrent</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>Compiles through generated C</dd><dt>File extensions</dt><dd>.oc</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe (partly)</b>: No access out of bounds or after free</li>
+        <li><b>No data races (partly)</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Structured concurrency</b>: A task cannot outlive the scope that started it</li>
+        <li><b>No deadlocks (partly)</b>: Ruled out by the design of the language</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://www.ocelot-lang.cc/">Ocelot website</a>, read 2026-12-27
+        <dl><dt>Description, Website, Typing, Paradigm concurrent</dt><dd><q>Ocelot is a statically typed programming language built around concurrency and developer ergonomics.</q> </dd><dt>No deadlocks</dt><dd><q>At compile time Ocelot model-checks the composition for deadlocks</q> Only for composed state machines</dd></dl></li>
+        <li><a href="https://www.ocelot-lang.cc/spec-site/index.html">Ocelot specification</a>, read 2026-12-27
+        <dl><dt>Description, Structured concurrency</dt><dd><q>Python-style indentation, trailing types, built-in structured concurrency</q> </dd><dt>File extension .oc</dt><dd><q>Ocelot source is UTF-8 text in files with the .oc extension.</q> </dd><dt>Memory safe</dt><dd><q>ref values are non-null and traced; vectors and slices are bounds-checked; raw pointers are explicit.</q> Raw pointers are available</dd><dt>Null safe</dt><dd><q>Nullable references are written Option(ref T).</q> </dd><dt>No data races</dt><dd><q>a data-race checker rejects unsafe par for bodies</q> Checked for parallel loops only</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/ocelotlang/ocelot/HEAD/README.md">Ocelot README</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>Author: Navid Momtahen (C) - 2026</q> </dd><dt>Memory management</dt><dd><q>Ocelot utilizes a highly optimized Immix collector for memory management</q> </dd><dt>Runtime overhead</dt><dd><q>the C files are all generated from the language&#39;s custom IR (OIR)</q> </dd><dt>Maturity today</dt><dd><q>Author: Navid Momtahen (C) - 2026</q> New one-person project; public history starts December 2026</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=ocelot">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

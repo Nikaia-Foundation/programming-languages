@@ -12,6 +12,7 @@ Live at <https://languages.nikaia-lang.org>. It is a static site without depende
 | `assets/app.js` | search, filters, timeline |
 | `assets/style.css` | styling, light and dark |
 | `all.html`, `sitemap.xml`, `assets/share.png` | plain list for search engines and preview image for social networks, written by `tools/build.js` |
+| `language/` | one page per language, written by `tools/pages` |
 | `data/languages.json` | every entry |
 | `data/evidence/` | the source and the quoted sentence behind every value, by entry id; one file per first character of the id |
 
@@ -22,12 +23,24 @@ python3 -m http.server 8000
 ```
 
 Then open <http://localhost:8000>. Opening `index.html` directly does not work, because
-browsers do not load the JSON file from `file://`.
+browsers do not load the JSON file from `file://`. This server needs the ending in the address of a
+language page (`/language/rust.html`); the published site does not.
 
 ## After a change of the data
 
 `node tools/build.js` writes the plain list, the sitemap and the preview image again. It needs
 [Playwright](https://playwright.dev) with Chromium. The page itself works without this step.
+
+The page of each language in `language/` is written by a program in
+[Nikaia](https://nikaia-lang.org), in `tools/pages`. Run it in the top directory of this repository
+with a [Nikaia compiler](https://github.com/Nikaia-Foundation/Nikaia):
+
+```sh
+nikaia run --project tools/pages
+```
+
+It writes the folder anew each time, so do not edit the pages by hand. Its labels are in
+`tools/pages/src/labels.nika` and have to match those in `assets/app.js`.
 
 ## Publishing
 

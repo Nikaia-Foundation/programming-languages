@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>AILANG programming language (2025) – Nikaia</title>
+        <meta name="description" content="Purely functional language for AI-generated code, with effects in the types and contracts checked by Z3. 2025, by Holosun ApS (Sunholo). Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/ailang">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="AILANG programming language (2025)">
+        <meta property="og:description" content="Purely functional language for AI-generated code, with effects in the types and contracts checked by Z3.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/ailang">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>AILANG</h1>
+        <p>Purely functional language for AI-generated code, with effects in the types and contracts checked by Z3.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://ailang.sunholo.com">https://ailang.sunholo.com</a></dd><dt>Year</dt><dd>2025, first release</dd><dt>Created by</dt><dd>Holosun ApS (Sunholo)</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>Mostly made with AI (74 % of commits)</dd><dt>Used for</dt><dd>For AI agents</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>ailang (bytecode VM)</dd><dt>File extensions</dt><dd>.ail</dd><dt>Influenced by</dt><dd><a href="koka">Koka</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Contracts (partly)</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Compile-time proofs (partly)</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        <li><b>Sandboxed</b>: No access to files or network unless granted</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/sunholo-data/ailang/HEAD/changelogs/v0.0-v0.2-foundation.md">AILANG changelog</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>## [v0.0.3] - 2025-09-26</q> earliest dated entry; 0.0.1 and 0.0.2 have no date</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/sunholo-data/ailang/HEAD/NOTICE">AILANG NOTICE</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>This product includes software developed by Holosun ApS</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/sunholo-data/ailang/HEAD/README.md">AILANG README</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Hindley-Milner with row polymorphism</q> static type inference</dd><dt>Website, Description, Paradigm functional</dt><dd><q>AILANG is a purely functional, effect-typed language designed as a **deterministic execution substrate** for AI-generated code.</q> </dd><dt>Description</dt><dd><q>with Z3-checked `requires`/`ensures` contracts</q> </dd><dt>File extension .ail</dt><dd><q>ailang run --caps IO examples/hello_world.ail</q> </dd><dt>Use of AI</dt><dd><q>AILANG is written autonomously by AI agents</q> </dd></dl></li>
+        <li><a href="https://ailang.sunholo.com/docs/reference/effects">AILANG: effects</a>, read 2026-12-27
+        <dl><dt>Influenced by Koka</dt><dd><q>Leijen (2014) Koka Row Polymorphism</q> listed as a basis of the effect system</dd><dt>Effects in types, Sandboxed</dt><dd><q>Every side effect must be declared in function signatures (! {IO, FS}) and explicitly granted at runtime (--caps IO,FS).</q> </dd></dl></li>
+        <li><a href="https://ailang.sunholo.com/docs/why-ailang">Why AILANG</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>| Memory model | Managed (GC) | Manual / borrow checker | Managed (Go runtime)</q> last column is AILANG: the garbage-collected Go runtime</dd></dl></li>
+        <li><a href="https://ailang.sunholo.com/docs/reference/limitations">AILANG: limitations</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>AILANG runs on the bytecode VM (the default) and the reference evaluator</q> </dd><dt>Exhaustive matching</dt><dd><q>TC_MATCH_002 checks pattern exhaustiveness</q> </dd></dl></li>
+        <li><a href="https://ailang.sunholo.com/docs/guides/contracts">AILANG: contracts</a>, read 2026-12-27
+        <dl><dt>Contracts</dt><dd><q>ailang run does not check contracts unless --verify-contracts is passed</q> checked at run time only with a flag</dd><dt>Compile-time proofs</dt><dd><q>mathematically proved at compile time with Z3 (ailang verify)</q> separate command ailang verify</dd></dl></li>
+        <li><a href="https://ailang.sunholo.com">AILANG website</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>AILANG v1.6.4 is out</q> Past 1.0, but no use by others found</dd></dl></li>
+        <li><a href="https://github.com/sunholo-data/ailang">Commit history of sunholo-data/ailang</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 7,112 of 9,506 commits (last 12 months: 6,695 of 8,210) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=ailang">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

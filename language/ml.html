@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>ML programming language (1974) – Nikaia</title>
+        <meta name="description" content="Metalanguage of the Edinburgh LCF theorem prover, an early functional language with type inference. 1974, by Robin Milner and others, University of Edinburgh. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/ml">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="ML programming language (1974)">
+        <meta property="og:description" content="Metalanguage of the Edinburgh LCF theorem prover, an early functional language with type inference.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/ml">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>ML</h1>
+        <p>Metalanguage of the Edinburgh LCF theorem prover, an early functional language with type inference.</p>
+        <dl class="facts"><dt>Reference, no official site</dt><dd><a href="https://hopl4.sigplan.org/details/hopl-4-papers/16/The-History-of-Standard-ML">https://hopl4.sigplan.org/details/hopl-4-papers/16/The-History-of-Standard-ML</a></dd><dt>Year</dt><dd>1974, design</dd><dt>Created by</dt><dd>Robin Milner and others, University of Edinburgh</dd><dt>Maturity today</dt><dd>Production-ready, Research language</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>functional, imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>Standard ML: SML/NJ, MLton</dd><dt>Not to be confused</dt><dd>The original LCF/ML, not its later descendant Standard ML.</dd><dt>Influenced by</dt><dd><a href="iswim">ISWIM</a></dd><dt>Influence on</dt><dd><a href="dex">Dex</a>, <a href="haskell">Haskell</a>, <a href="lean">Lean</a>, <a href="miranda">Miranda</a>, <a href="ocaml">OCaml</a>, <a href="standard-ml">Standard ML</a>, <a href="ats">ATS</a>, <a href="austral">Austral</a>, <a href="bosque">Bosque</a>, <a href="carp">Carp</a>, <a href="ceylon">Ceylon</a>, <a href="hazel">Hazel</a>, <a href="mezzo">Mezzo</a>, <a href="michelson">Michelson</a>, <a href="motoko">Motoko</a>, <a href="nemerle">Nemerle</a>, <a href="nesl">NESL</a>, <a href="parasail">ParaSail</a>, <a href="ur-web">Ur/Web</a>, <a href="whyml">WhyML</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching (partly)</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://hopl4.sigplan.org/details/hopl-4-papers/16/The-History-of-Standard-ML">MacQueen, Harper, Reppy: The History of Standard ML, ACM HOPL IV (2020), abstract</a>, read 2026-12-27
+        <dl><dt>Year, Creator, Description</dt><dd><q>the Meta Language (hence ML) of the LCF theorem proving system developed by Robin Milner and his research group at Edinburgh from 1974 through 1978</q> Start of development. Wikipedia gives 1973, the year Milner arrived in Edinburgh; the LCF book followed in 1979.</dd><dt>Influenced by ISWIM</dt><dd><q>inspired by Landin’s ISWIM language from the mid 1960s</q> </dd><dt>Typing</dt><dd><q>a static type system to guarantee that programs</q> </dd><dt>Paradigm imperative</dt><dd><q>allowing impure side-effects in the form of variable assignments and exceptions</q> </dd><dt>Not to be confused</dt><dd><q>LCF/ML soon generated interest as a potential general purpose language ... In the spring of 1983 Milner began an effort to integrate these new ideas into a new version of the language</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/ML_(programming_language)?oldid=1389627864">Wikipedia: ML</a>, read 2026-12-27
+        <dl><dt>Paradigm functional, Description</dt><dd><q>It is an early statically typed, functional language with polymorphic type inference</q> </dd><dt>Research language</dt><dd><q>ML started development by Robin Milner upon his arrival at University of Edinburgh in 1973 with the help of research assistants</q> </dd></dl></li>
+        <li><a href="http://mlton.org/">MLton</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>multiple code generation and garbage collection strategies.</q> </dd></dl></li>
+        <li><a href="https://www.smlnj.org/sml.html">Standard ML (smlnj.org)</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>Several Standard ML compilers generate high-quality machine code, including Standard ML of New Jersey</q> </dd><dt>Memory safe</dt><dd><q>ML is safe, in that a program that passes the type-checker cannot dump core, access private fields of abstract data types, mistake integers for pointers</q> </dd><dt>Immutable by default</dt><dd><q>In ML, most variables and data structures -- once created and initialized -- are immutable</q> </dd></dl></li>
+        <li><a href="https://smlfamily.github.io/Basis/array.html">The Standard ML Basis Library: ARRAY</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>If i &lt; 0 or |arr| &lt;= i, then the Subscript exception is raised.</q> </dd></dl></li>
+        <li><a href="https://smlfamily.github.io/Basis/option.html">The Standard ML Basis Library: OPTION</a>, read 2026-12-27
+        <dl><dt>Null safe</dt><dd><q>It can be viewed as a typed version of the C convention of returning a NULL pointer to indicate no value.</q> </dd></dl></li>
+        <li><a href="https://smlfamily.github.io/sml97-defn.pdf">The Definition of Standard ML (Revised)</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>The compiler must give warning on violation of these restrictions, but should still compile the match.</q> warning only</dd></dl></li>
+        <li><a href="https://smlfamily.github.io/Basis/integer.html">The Standard ML Basis Library: INTEGER</a>, read 2026-12-27
+        <dl><dt>Integer overflow caught</dt><dd><q>They raise Overflow when the result is not representable.</q> </dd></dl></li>
+        <li><a href="https://www.smlnj.org/">Standard ML of New Jersey</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>[2026-12-24] Release 2026.4</q> Lower of two possible levels (3 or 4): ML lives on in Standard ML and OCaml, which have their own entries.</dd></dl></li>
+        <li><a href="https://www.tiobe.com/tiobe-index/">TIOBE Index for December 2026</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>36 | ML | 0.33%</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=ml">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

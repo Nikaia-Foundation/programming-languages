@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Acton programming language (2021) – Nikaia</title>
+        <meta name="description" content="A compiled language that adds actors to Python, with static types, tracked effects and capabilities passed as references. 2021, by Data Ductus and Deutsche Telekom. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/acton">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Acton programming language (2021)">
+        <meta property="og:description" content="A compiled language that adds actors to Python, with static types, tracked effects and capabilities passed as references.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/acton">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Acton</h1>
+        <p>A compiled language that adds actors to Python, with static types, tracked effects and capabilities passed as references.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://acton-lang.org/">https://acton-lang.org/</a></dd><dt>Year</dt><dd>2021, first release</dd><dt>Created by</dt><dd>Data Ductus and Deutsche Telekom</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>concurrent</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>Native compiler through C, with its own run-time system</dd><dt>File extensions</dt><dd>.act</dd><dt>Influenced by</dt><dd><a href="python">Python</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        <li><b>Sandboxed (partly)</b>: No access to files or network unless granted</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/actonlang/acton/HEAD/CHANGELOG.md">actonlang/acton CHANGELOG.md</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>## [0.3.0] (2021-04-14)</q> Earliest dated release found; the repository goes back to January 2019</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/actonlang/acton/HEAD/LICENSE">actonlang/acton LICENSE</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Copyright (C) 2019-2021 Data Ductus AB Copyright (C) 2019-2021 Deutsche Telekom AG</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/actonlang/acton/HEAD/README.md">actonlang/acton README.md</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Acton is statically typed</q> </dd><dt>Description</dt><dd><q>Acton is a compiled language, offering the speed of C but with a considerably simpler programming model.</q> </dd><dt>Paradigm concurrent, Influenced by Python</dt><dd><q>Acton adds *actors* to *Python*</q> </dd><dt>File extension .act</dt><dd><q>let&#39;s call it `helloworld.act`</q> </dd><dt>Memory management, Runtime overhead</dt><dd><q>There is no explicit memory management, instead relying on garbage collection.</q> Compiled through C to a native program</dd><dt>In development</dt><dd><q>Acton is in an experimental phase and although much of the syntax has been worked out, there may be changes.</q> </dd><dt>Maturity today</dt><dd><q>Acton is in an experimental phase</q> </dd></dl></li>
+        <li><a href="https://acton-lang.org/">Acton homepage</a>, read 2026-12-27
+        <dl><dt>Website</dt><dd><q>Latest release: v0.33.0</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/actonlang/acton/HEAD/docs/acton-guide/src/types/optionals.md">actonlang/acton docs/acton-guide/src/types/optionals.md</a>, read 2026-12-27
+        <dl><dt>Null safe</dt><dd><q>Before you can use an optional `?T` value as a plain `T` value, Acton must be able to see that the value is present.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/actonlang/acton/HEAD/docs/acton-guide/src/types/effects.md">actonlang/acton docs/acton-guide/src/types/effects.md</a>, read 2026-12-27
+        <dl><dt>Effects in types</dt><dd><q>Acton tracks effects as part of function and callable typing.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/actonlang/acton/HEAD/docs/acton-guide/src/security/capabilities.md">actonlang/acton docs/acton-guide/src/security/capabilities.md</a>, read 2026-12-27
+        <dl><dt>Sandboxed</dt><dd><q>If the right capability is not available, the code does not compile.</q> Enforced by the type system through capability references; there is no run-time sandbox</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=acton">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

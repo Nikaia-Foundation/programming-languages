@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>X07 programming language (2026) – Nikaia</title>
+        <meta name="description" content="Language for coding agents whose source is a JSON syntax tree, compiled through C to native code. 2026, by Bohdan Vitomskyi and the X07 contributors. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/x07">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="X07 programming language (2026)">
+        <meta property="og:description" content="Language for coding agents whose source is a JSON syntax tree, compiled through C to native code.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/x07">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>X07</h1>
+        <p>Language for coding agents whose source is a JSON syntax tree, compiled through C to native code.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://x07lang.org">https://x07lang.org</a></dd><dt>Year</dt><dd>2026, first publication</dd><dt>Created by</dt><dd>Bohdan Vitomskyi and the X07 contributors</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained, Inactive</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>For AI agents</dd><dt>Typing</dt><dd>static</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>x07 (through C)</dd><dt>File extensions</dt><dd>.x07.json</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Compile-time proofs (partly)</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Sandboxed (partly)</b>: No access to files or network unless granted</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/x07lang/x07/HEAD/LICENSE-MIT">X07 licence</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>Copyright (c) 2026 The X07 Contributors</q> </dd></dl></li>
+        <li><a href="https://x07lang.org/docs/governance">X07 governance</a>, read 2026-12-27
+        <dl><dt>Creator, Website</dt><dd><q>X07 is a young project with one current core maintainer:
+Bohdan Vitomskyi</q> </dd></dl></li>
+        <li><a href="https://x07lang.org/docs/language/types-memory">X07: types and memory</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>without an explicit conversion is a type error.</q> </dd><dt>Memory management</dt><dd><q>use-after-move is a compile error
+This gives a Rust-like ownership feel</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/x07lang/x07/HEAD/README.md">X07 README</a>, read 2026-12-27
+        <dl><dt>File extension .x07.json</dt><dd><q>x07 lint --input program.x07.json</q> </dd><dt>Description</dt><dd><q>canonical source is `x07AST` JSON, patched structurally ... X07 compiles via C to optimized native code</q> </dd><dt>Sandboxed</dt><dd><q>Side effects are opt-in through explicit OS worlds and policy files</q> depends on the chosen world and policy</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/x07lang/x07/HEAD/docs/toolchain/formal-verification.md">X07: formal verification</a>, read 2026-12-27
+        <dl><dt>Contracts</dt><dd><q>consumes `requires`, `ensures`, `invariant`, `decreases`</q> </dd><dt>Compile-time proofs</dt><dd><q>emits proof evidence for the reachable symbols that are in the certifiable subset.</q> only with x07 verify --prove, for a certifiable subset</dd></dl></li>
+        <li><a href="https://agentlanguages.dev/languages/x07.md">agentlanguages.dev: x07</a>, read 2026-12-27
+        <dl><dt>Inactive</dt><dd><q>The repository has been archived on GitHub.</q> </dd><dt>Maturity today</dt><dd><q>The repository has been archived on GitHub.</q> No longer maintained.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=x07">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

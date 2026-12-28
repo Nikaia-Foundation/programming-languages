@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Rune (Google) programming language (2022) – Nikaia</title>
+        <meta name="description" content="A systems language with Python-like syntax that handles secrets in constant time and works with C and C++ libraries. 2022, by Google. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/rune-google">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Rune (Google) programming language (2022)">
+        <meta property="og:description" content="A systems language with Python-like syntax that handles secrets in constant time and works with C and C++ libraries.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/rune-google">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Rune (Google)</h1>
+        <p>A systems language with Python-like syntax that handles secrets in constant time and works with C and C++ libraries.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/google/rune">https://github.com/google/rune</a></dd><dt>Year</dt><dd>2022, first release</dd><dt>Created by</dt><dd>Google</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Assembly &amp; IR</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>rune</dd><dt>File extensions</dt><dd>.rn</dd><dt>Not to be confused</dt><dd>Not Rune, the scripting language for Rust programs.</dd><dt>Influenced by</dt><dd><a href="python">Python</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Null safe (partly)</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Outside data tracked</b>: Input has to be checked before sensitive use</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://pldb.io/concepts/rune.html">Rune, PLDB</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>Rune is an open source programming language created in 2022 by Google.</q> Repository begins in November 2021; not an official Google product</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/google/rune/HEAD/README.md">Rune README</a>, read 2026-12-27
+        <dl><dt>Description, Website, Influenced by Python</dt><dd><q>Rune is a Python-inspired efficient systems programming language designed to interact well with C and C++ libraries.</q> </dd><dt>Description</dt><dd><q>constant-time processing of secrets</q> </dd><dt>File extension .rn</dt><dd><q>builtin/doublylinked.rn</q> </dd><dt>Maturity today</dt><dd><q>Rune is an unfinished language.</q> No longer maintained: no commits in the last 12 months</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/google/rune/HEAD/g3doc/rune4python.md">Rune for Python programmers</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Rune is strongly statically typed</q> </dd><dt>Runtime overhead</dt><dd><q>Rune compiles using the LLVM backend</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/google/rune/HEAD/g3doc/index.md">Rune documentation</a>, read 2026-12-27
+        <dl><dt>Memory management, Runtime overhead</dt><dd><q>Classes in Rune are either reference-counted or cascade-deleted.</q> </dd><dt>Integer overflow caught</dt><dd><q>Integer overflow is detected, except in unsafe mode.</q> </dd><dt>Null safe</dt><dd><q>Rune supports null safety. Null is either not possible, or checked at runtime.</q> In part only checked at run time</dd><dt>Outside data tracked</dt><dd><q>Secrecy is sticky: any value in part derived from a secret is considered secret until</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/rune-rs/rune/HEAD/README.md">Rune (rune-rs) README</a>, read 2026-12-27
+        <dl><dt>Not to be confused</dt><dd><q>an embeddable dynamic programming language for Rust</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=rune-google">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>GALA programming language (2026) – Nikaia</title>
+        <meta name="description" content="Functional-first language with sum types, pattern matching and immutable bindings that transpiles to Go and builds native binaries. 2026, by Maksim Martianov. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/gala">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="GALA programming language (2026)">
+        <meta property="og:description" content="Functional-first language with sum types, pattern matching and immutable bindings that transpiles to Go and builds native binaries.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/gala">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>GALA</h1>
+        <p>Functional-first language with sum types, pattern matching and immutable bindings that transpiles to Go and builds native binaries.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/martianoff/gala">https://github.com/martianoff/gala</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Maksim Martianov</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>Mostly made with AI (91 % of commits)</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Implementation described</dt><dd>Transpiler to Go, built with the Go toolchain</dd><dt>File extensions</dt><dd>.gala</dd><dt>Influenced by</dt><dd>scala, go</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No data races (partly)</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Null safe (partly)</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://pldb.io/concepts/gala.html">PLDB: GALA</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>GALA is a programming language created in 2026 by Maksim Martianov.</q> </dd><dt>Influenced by scala, Influenced by go</dt><dd><q>Scala and Go influenced the design of GALA</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/martianoff/gala/HEAD/README.MD">GALA README</a>, read 2026-12-27
+        <dl><dt>Description, Website, Typing, Paradigm functional</dt><dd><q>GALA is a statically typed, functional-first language that transpiles to Go.</q> </dd><dt>File extension .gala, Runtime overhead</dt><dd><q>`gala run main.gala` prints `Hello, GALA!`; `gala build` makes a native binary.</q> Built with the Go toolchain, so the Go runtime and its garbage collector are included.</dd><dt>Exhaustive matching</dt><dd><q>The compiler rejects incomplete matches at build time</q> </dd><dt>Null safe</dt><dd><q>`Option` / `Either` / `Try` replace nil checks and naked error returns</q> Applies to GALA types; values from Go libraries can still be nil.</dd><dt>No data races</dt><dd><q>A value crossing a goroutine boundary must be *deeply immutable*, and the compiler checks it</q> Does not cover called Go code.</dd><dt>Immutable by default</dt><dd><q>**Immutable by default.** `val` bindings</q> </dd><dt>Maturity today</dt><dd><q>To pick a release or directory, end the Linux/macOS command with `| sh -s -- --version 0.101.0</q> Regular releases, still below 1.0.</dd></dl></li>
+        <li><a href="https://github.com/martianoff/gala">Commit history of martianoff/gala</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 2,896 of 3,176 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=gala">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

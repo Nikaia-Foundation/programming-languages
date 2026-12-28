@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Vala programming language (2006) – Nikaia</title>
+        <meta name="description" content="Language with C#-like syntax for GNOME developers whose compiler generates C code. 2006, by Jürg Billeter, Raffaele Sandrini. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/vala">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Vala programming language (2006)">
+        <meta property="og:description" content="Language with C#-like syntax for GNOME developers whose compiler generates C code.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/vala">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Vala</h1>
+        <p>Language with C#-like syntax for GNOME developers whose compiler generates C code.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://vala.dev">https://vala.dev</a></dd><dt>Year</dt><dd>2006, first release</dd><dt>Created by</dt><dd>Jürg Billeter, Raffaele Sandrini</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>object-oriented, imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>valac (via C, GObject)</dd><dt>File extensions</dt><dd>.vala</dd><dt>Influenced by</dt><dd><a href="csharp">C#</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Null safe (partly)</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Errors must be handled (partly)</b>: An ignored failure is a compile error</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://lists.gnome.org/archives/vala-list/2006-July/msg00001.html">[ANNOUNCE] Vala 0.0.1 (Jürg Billeter, GNOME vala-list, 2006)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>Sat, 15 Jul 2006 ... This is the first preview release of Vala 0.0.1</q> </dd><dt>Creator</dt><dd><q>From: Jürg Billeter</q> </dd><dt>Description, Influenced by C#</dt><dd><q>The syntax of Vala is similar to C#, modified to better fit the GObject type system.</q> </dd><dt>Description</dt><dd><q>aims to bring modern programming language features to GNOME developers</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Vala_(programming_language)?oldid=1390914646">Vala (Wikipedia)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Vala was conceived by Jürg Billeter and was implemented by him and Raffaele Sandrini</q> </dd><dt>Paradigm imperative</dt><dd><q>Multi-paradigm: imperative, structured, object-oriented</q> </dd><dt>Typing</dt><dd><q>Static, strong, inferred, structural</q> </dd><dt>Influenced by C#</dt><dd><q>They liked the syntax and semantics of C#</q> </dd><dt>In development</dt><dd><q>the language is under active development with the goal of releasing a stable version 1.0</q> </dd></dl></li>
+        <li><a href="https://vala.dev">Vala (official site)</a>, read 2026-12-27
+        <dl><dt>Website, Paradigm object-oriented, Description</dt><dd><q>Vala is an object-oriented programming language with a self-hosting compiler that generates C code and uses the GObject type system.</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Vala">languages.yml: Vala (GitHub Linguist)</a>, read 2026-12-27
+        <dl><dt>File extension .vala</dt><dd><q>- &quot;.vala&quot;</q> </dd></dl></li>
+        <li><a href="https://vala.dev/">Vala Programming Language</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>Compiles to native binaries - Extremely fast program execution times and no virtual machine or runtime environment is required</q> </dd><dt>Memory management</dt><dd><q>Vala uses ref counting by default, so you won&#39;t have to worry about managing memory in most programs</q> </dd></dl></li>
+        <li><a href="https://docs.vala.dev/tutorials/main/04-00-advanced-features/04-01-assertions-and-contract-programming.html">Vala tutorial: Contract Programming</a>, read 2026-12-27
+        <dl><dt>Contracts</dt><dd><q>A method may have preconditions (requires) and postconditions (ensures) that must be fulfilled at the beginning or the end of a method respectively</q> </dd></dl></li>
+        <li><a href="https://docs.vala.dev/tutorials/main/05-00-experimental-features/05-03-strict-non-null-mode.html">Vala tutorial: Strict Non-Null Mode</a>, read 2026-12-27
+        <dl><dt>Null safe</dt><dd><q>If you compile your code with --enable-experimental-non-null the Vala compiler will run in strict non-null type checking mode</q> Experimental opt-in compiler flag</dd></dl></li>
+        <li><a href="https://docs.vala.dev/tutorials/main/04-00-advanced-features/04-02-error-handling.html">Vala tutorial: Error Handling</a>, read 2026-12-27
+        <dl><dt>Errors must be handled</dt><dd><q>if you don&#39;t catch an error the Vala compiler will only issue a warning without stopping the compilation process</q> Unhandled errors give a warning, not an error</dd></dl></li>
+        <li><a href="https://download.gnome.org/sources/vala/0.56/">Vala 0.56 downloads (GNOME)</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>LATEST-IS-0.56.19 | 3.8 MiB | 2026-Mar-30</q> Maintained and used in GNOME, but still before 1.0.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=vala">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

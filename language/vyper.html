@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Vyper programming language (2017) – Nikaia</title>
+        <meta name="description" content="Contract-oriented, Pythonic language for the Ethereum Virtual Machine that aims for human-readable, auditable code. 2017, by Vitalik Buterin and community. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/vyper">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Vyper programming language (2017)">
+        <meta property="og:description" content="Contract-oriented, Pythonic language for the Ethereum Virtual Machine that aims for human-readable, auditable code.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/vyper">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Vyper</h1>
+        <p>Contract-oriented, Pythonic language for the Ethereum Virtual Machine that aims for human-readable, auditable code.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://docs.vyperlang.org/en/stable/">https://docs.vyperlang.org/en/stable/</a></dd><dt>Year</dt><dd>2017, first release</dd><dt>Created by</dt><dd>Vitalik Buterin and community</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>Small part made with AI (under 1 % of commits)</dd><dt>Used for</dt><dd>Smart contracts</dd><dt>Typing</dt><dd>static</dd><dt>Implementation described</dt><dd>vyper compiler for the EVM</dd><dt>File extensions</dt><dd>.vy</dd><dt>Also called</dt><dd>viper</dd><dt>Not to be confused</dt><dd>Not Viper, the verification language from ETH Zurich.</dd><dt>Influenced by</dt><dd><a href="python">Python</a></dd><dt>Influence on</dt><dd><a href="fe">Fe</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Null safe (partly)</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Termination checked</b>: The compiler shows that functions end</li>
+        <li><b>Effects in types (partly)</b>: A signature shows side effects</li>
+        <li><b>Sandboxed</b>: No access to files or network unless granted</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://docs.vyperlang.org/en/stable/release-notes.html">Release notes (Vyper documentation)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>2017.12.25: Change name from Viper to Vyper.</q> The changelog&#39;s earliest entries are from 2017.</dd><dt>Also viper</dt><dd><q>Change name from Viper to Vyper</q> </dd></dl></li>
+        <li><a href="https://blog.ethereum.org/2020/01/08/update-on-the-vyper-compiler">Update on the Vyper Compiler (Ethereum Foundation Blog, 2020)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>The project was originally authored by Vitalik as a proof-of-concept replacement for Serpent</q> </dd><dt>Creator</dt><dd><q>enthusiastic community members that took up the torch and continued development</q> </dd></dl></li>
+        <li><a href="https://docs.vyperlang.org/en/stable/">Vyper documentation (vyperlang.org)</a>, read 2026-12-27
+        <dl><dt>Website, Description, Influenced by Python</dt><dd><q>Vyper is a contract-oriented, Pythonic programming language that targets the Ethereum Virtual Machine (EVM)</q> </dd><dt>Description</dt><dd><q>Auditability: Vyper code should be maximally human-readable.</q> </dd></dl></li>
+        <li><a href="https://docs.vyperlang.org/en/stable/types.html">Types (Vyper documentation)</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Vyper is a statically typed language.</q> </dd><dt>Null safe</dt><dd><q>Vyper does not have a concept of null. Instead, every variable type has a default value.</q> No null, but unset values silently read as defaults.</dd></dl></li>
+        <li><a href="https://www.pm.inf.ethz.ch/research/viper.html">Viper (Programming Methodology Group, ETH Zurich)</a>, read 2026-12-27
+        <dl><dt>Not to be confused</dt><dd><q>is a language and suite of tools, providing an architecture on which new verification tools</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Vyper">Linguist languages.yml (GitHub)</a>, read 2026-12-27
+        <dl><dt>File extension .vy</dt><dd><q>.vy</q> </dd></dl></li>
+        <li><a href="https://docs.vyperlang.org/en/stable/index.html">Vyper documentation</a>, read 2026-12-27
+        <dl><dt>Integer overflow caught</dt><dd><q>Bounds and overflow checking: On array accesses and arithmetic.</q> </dd><dt>Termination checked</dt><dd><q>It is possible to compute a precise upper bound for the gas consumption of any Vyper function call.</q> Recursion and infinite loops are left out of the language.</dd><dt>Sandboxed</dt><dd><q>programming language that targets the Ethereum Virtual Machine (EVM)</q> </dd></dl></li>
+        <li><a href="https://docs.vyperlang.org/en/stable/control-structures.html">Vyper: Control Structures</a>, read 2026-12-27
+        <dl><dt>Effects in types</dt><dd><q>Functions marked with @view cannot call mutable (payable or nonpayable) functions.</q> Only state access, through pure and view markers.</dd></dl></li>
+        <li><a href="https://docs.soliditylang.org/en/latest/introduction-to-smart-contracts.html">Introduction to Smart Contracts (Solidity documentation)</a>, read 2026-12-27
+        <dl><dt>Sandboxed</dt><dd><q>code running inside the EVM has no access to network, filesystem or other processes</q> </dd></dl></li>
+        <li><a href="https://docs.curve.finance/user/security/practices">Curve docs: security practices</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Curve&#39;s smart contracts have been written in Vyper since day 1.</q> Rated by production use; the compiler is still 0.x.</dd></dl></li>
+        <li><a href="https://github.com/vyperlang/vyper">Commit history of vyperlang/vyper</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 29 of 5,093 commits (last 12 months: 27 of 315) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=vyper">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

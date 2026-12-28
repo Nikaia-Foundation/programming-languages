@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>C3 programming language (2019) – Nikaia</title>
+        <meta name="description" content="A systems language that evolves C and keeps its syntax as far as possible; it began as an experimental fork of C2. 2019, by Christoffer Lernö. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/c3-lang">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="C3 programming language (2019)">
+        <meta property="og:description" content="A systems language that evolves C and keeps its syntax as far as possible; it began as an experimental fork of C2.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/c3-lang">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>C3</h1>
+        <p>A systems language that evolves C and keeps its syntax as far as possible; it began as an experimental fork of C2.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://c3-lang.org/">https://c3-lang.org/</a></dd><dt>Year</dt><dd>2019, first implementation</dd><dt>Created by</dt><dd>Christoffer Lernö</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose, Assembly &amp; IR</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Zero, like C</dd><dt>Memory management</dt><dd>Manual</dd><dt>Implementation described</dt><dd>c3c compiler</dd><dt>File extensions</dt><dd>.c3</dd><dt>Influenced by</dt><dd><a href="c">C</a>, C2</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe (partly)</b>: No access out of bounds or after free</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Contracts (partly)</b>: Preconditions, postconditions or invariants in the language</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://pldb.io/concepts/c3.html">C3, PLDB</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>C3 is an open source programming language created in 2019 by Christoffer Lernö.</q> Third-party date; the GitHub repository dates from July 2019</dd></dl></li>
+        <li><a href="https://compilerspotlight.substack.com/p/language-showcase-c3">Language Showcase: C3, Compiler Spotlight</a>, read 2026-12-27
+        <dl><dt>Creator, Description, Influenced by C</dt><dd><q>C3 is a systems programming language based on C. It’s an evolution of C enabling the same paradigms and retaining the same syntax as far as possible. ... C3’s developer, Christoffer Lernö, talks about what makes it tick.</q> </dd></dl></li>
+        <li><a href="https://c3-lang.org/getting-started/design-goals/">Design Goals, C3 documentation</a>, read 2026-12-27
+        <dl><dt>Description, Influenced by C2</dt><dd><q>C3 started as an experimental fork of the C2 language by Bas van den Berg.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/c3lang/c3c/HEAD/README.md">c3c README</a>, read 2026-12-27
+        <dl><dt>Website</dt><dd><q>C3 is a general-purpose programming language for building fast native software</q> Repository of the project; c3-lang.org is its documentation site</dd><dt>Paradigm imperative</dt><dd><q>Procedural &quot;get things done&quot;-type of language.</q> </dd><dt>Runtime overhead</dt><dd><q>C3 is a general-purpose programming language for building fast native software</q> Native code, manual memory; fast mode omits the checks</dd><dt>Maturity today</dt><dd><q>The current stable version of the compiler is **version 0.8.7**.</q> Before 1.0</dd></dl></li>
+        <li><a href="https://c3-lang.org/language-rules/conversion/">Conversion Rules, C3 documentation</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Narrowing conversions require a cast</q> Types are fixed at compile time; the page gives the conversion rules between them</dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#C3">Linguist languages.yml</a>, read 2026-12-27
+        <dl><dt>File extension .c3</dt><dd><q>- &quot;.c3&quot;</q> </dd></dl></li>
+        <li><a href="https://c3-lang.org/language-common/memory/">Memory Handling, C3 documentation</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>Like in C, memory is manually managed in C3.</q> </dd></dl></li>
+        <li><a href="https://c3-lang.org/faq/allfeatures/">All Features, C3 documentation</a>, read 2026-12-27
+        <dl><dt>Runtime overhead, Memory safe</dt><dd><q>Safe mode will insert checks for out-of-bounds access, null-pointer deref, shifting by negative numbers, division by zero</q> Checks only in safe mode; memory is freed manually</dd><dt>Exhaustive matching</dt><dd><q>Exhaustive switching on enums.</q> For enum switches</dd></dl></li>
+        <li><a href="https://c3-lang.org/language-common/contracts/">Contracts, C3 documentation</a>, read 2026-12-27
+        <dl><dt>Contracts</dt><dd><q>In safe mode, pre- and post-conditions are checked using runtime asserts.</q> Checked only in safe mode</dd></dl></li>
+        <li><a href="https://c3-lang.org/getting-started/roadmap/">Roadmap, C3 documentation</a>, read 2026-12-27
+        <dl><dt>In development</dt><dd><q>The C3 0.8.x series can be run in production with the same general caveats for using any pre-1.0 software.</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=c3-lang">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

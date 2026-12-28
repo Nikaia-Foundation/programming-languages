@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Roc programming language (2019) – Nikaia</title>
+        <meta name="description" content="Pure functional language in which the application&#39;s platform provides all effectful functions. 2019, by Richard Feldman. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/roc">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Roc programming language (2019)">
+        <meta property="og:description" content="Pure functional language in which the application&#39;s platform provides all effectful functions.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/roc">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Roc</h1>
+        <p>Pure functional language in which the application&#39;s platform provides all effectful functions.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://www.roc-lang.org">https://www.roc-lang.org</a></dd><dt>Year</dt><dd>2019, first implementation</dd><dt>Created by</dt><dd>Richard Feldman</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>Small part made with AI (6 % of commits)</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Small, like Koka</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>Roc compiler</dd><dt>File extensions</dt><dd>.roc</dd><dt>Influenced by</dt><dd><a href="elm">Elm</a></dd><dt>Influence on</dt><dd><a href="scrapscript">Scrapscript</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>No data races</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Errors must be handled</b>: An ignored failure is a compile error</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        <li><b>Sandboxed (partly)</b>: No access to files or network unless granted</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://rtfeldman.com/roc-0.1.0">Roc version 0.1.0, eight years in the making - Richard Feldman, 2026</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>I made the first compiler commit in 2019, and talked about the project publicly in 2020.</q> Design began in 2018; the first numbered release, 0.1.0, followed in November 2026.</dd><dt>In development</dt><dd><q>After eight years of development, the Roc programming language has its first numbered release: version 0.1.0!</q> Pre-1.0 release of 30 November 2026.</dd><dt>Maturity today</dt><dd><q>Roc hasn&#39;t achieved all of its goals yet (version 0.1 is not 1.0!)</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/roc-lang/roc/main/LICENSE">Roc LICENSE - roc-lang/roc</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Richard Feldman and subsequent Roc authors</q> </dd></dl></li>
+        <li><a href="https://www.roc-lang.org/functional">Functional - roc-lang.org</a>, read 2026-12-27
+        <dl><dt>Paradigm functional, Description</dt><dd><q>Roc is best described as a pure functional programming language.</q> </dd><dt>Description</dt><dd><q>The application&#39;s platform provides effectful functions and decides how each effect is implemented.</q> </dd><dt>No data races</dt><dd><q>A reliability benefit of semantic immutability is that it rules out data races.</q> </dd><dt>Immutable by default</dt><dd><q>Roc values are semantically immutable.</q> </dd><dt>Effects in types</dt><dd><q>Pure functions cannot call effectful functions, while effectful functions can call both.</q> </dd></dl></li>
+        <li><a href="https://www.roc-lang.org/fast">Fast - roc-lang.org</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Roc tracks types only at compile time</q> </dd><dt>Memory safe</dt><dd><q>Roc is a memory-safe language with automatic memory management.</q> </dd></dl></li>
+        <li><a href="https://www.roc-lang.org/faq">FAQ - roc-lang.org</a>, read 2026-12-27
+        <dl><dt>Influenced by Elm</dt><dd><q>Roc is a direct descendant of Elm.</q> </dd><dt>Null safe</dt><dd><q>in Roc, the convention is that operations that can fail always use Try.</q> </dd><dt>Null safe</dt><dd><q>Why doesn&#39;t Roc have a Maybe or Option or Optional type, or null or nil or undefined?</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Roc">GitHub Linguist languages.yml, entry Roc</a>, read 2026-12-27
+        <dl><dt>File extension .roc</dt><dd><q>- &quot;.roc&quot;</q> </dd></dl></li>
+        <li><a href="https://www.roc-lang.org">The Roc Programming Language - roc-lang.org</a>, read 2026-12-27
+        <dl><dt>Website</dt><dd><q>Roc Programming Language Foundation</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/roc-lang/roc/main/docs/langref/expressions.md">Roc language reference: Expressions</a>, read 2026-12-27
+        <dl><dt>Memory management, Runtime overhead</dt><dd><q>Builtin operations on reference-counted values will update them in place when their reference counts are 1</q> </dd><dt>Runtime overhead</dt><dd><q>functional-but-in-place&quot; reference counting system.</q> </dd></dl></li>
+        <li><a href="https://www.roc-lang.org/">Roc</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>It compiles to machine code or WebAssembly.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/roc-lang/roc/main/docs/langref/pattern-matching.md">Roc language reference: Pattern matching</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>If it doesn&#39;t, you get a compile-time error that shows some example values that aren&#39;t handled.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/roc-lang/roc/main/docs/langref/numbers.md">Roc language reference: Numbers</a>, read 2026-12-27
+        <dl><dt>Integer overflow caught</dt><dd><q>In Roc, integer overflow crashes the program</q> </dd></dl></li>
+        <li><a href="https://www.roc-lang.org/tutorial">Roc tutorial</a>, read 2026-12-27
+        <dl><dt>Errors must be handled</dt><dd><q>you can rest assured that you won&#39;t forget to handle any errors, since the compiler will let you know.</q> </dd></dl></li>
+        <li><a href="https://www.roc-lang.org/platforms">Roc: Platforms</a>, read 2026-12-27
+        <dl><dt>Sandboxed</dt><dd><q>These security guarantees can be relied on because platforms have exclusive control over all I/O primitives</q> I/O only through the platform, which decides what is allowed</dd></dl></li>
+        <li><a href="https://github.com/roc-lang/roc">Commit history of roc-lang/roc</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 2,852 of 45,925 commits (last 12 months: 2,644 of 16,664) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=roc">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

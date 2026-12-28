@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Rue programming language (2025) – Nikaia</title>
+        <meta name="description" content="An experimental systems language that seeks memory safety without garbage collection and with less effort than Rust. 2025, by Steve Klabnik. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/rue">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Rue programming language (2025)">
+        <meta property="og:description" content="An experimental systems language that seeks memory safety without garbage collection and with less effort than Rust.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/rue">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Rue</h1>
+        <p>An experimental systems language that seeks memory safety without garbage collection and with less effort than Rust.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://rue-lang.dev/">https://rue-lang.dev/</a></dd><dt>Year</dt><dd>2025, announcement</dd><dt>Created by</dt><dd>Steve Klabnik</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained, Research language, In development</dd><dt>Use of AI</dt><dd>Mostly made with AI</dd><dt>Used for</dt><dd>Assembly &amp; IR</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>rue</dd><dt>File extensions</dt><dd>.rue</dd><dt>Not to be confused</dt><dd>Not the Rue for smart coins on the Chia blockchain.</dd><dt>Influenced by</dt><dd><a href="rust">Rust</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://rue-lang.dev/blog/hello-world/">Hello, World, Rue blog</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>2025 · 12 · 21</q> </dd><dt>Influenced by Rust</dt><dd><q>with a Rust-like syntax</q> </dd></dl></li>
+        <li><a href="https://rue-lang.dev/">Rue website</a>, read 2026-12-27
+        <dl><dt>Creator, Website</dt><dd><q>Designed by Steve Klabnik.</q> </dd><dt>Research language, In development</dt><dd><q>Rue is an early-stage research language</q> </dd><dt>Maturity today</dt><dd><q>It is not ready for real projects</q> </dd><dt>Use of AI</dt><dd><q>Implemented primarily by Claude, an AI.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/rue-language/rue/HEAD/README.md">Rue README</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>Rue is an experimental systems programming language exploring memory safety without garbage collection and higher-level ergonomics than Rust or Zig.</q> </dd><dt>File extension .rue</dt><dd><q>examples/welcome.rue</q> </dd><dt>Memory management</dt><dd><q>affine ownership, borrowing modes, destructors</q> </dd><dt>Runtime overhead</dt><dd><q>emits native code directly, without LLVM</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/rue-language/rue/HEAD/docs/spec/src/04-expressions/07-match-expressions.md">Rue specification: Match expressions</a>, read 2026-12-27
+        <dl><dt>Typing, Exhaustive matching</dt><dd><q>A match expression with a non-exhaustive pattern set is rejected with a compile-time error.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/rue-language/rue/HEAD/docs/spec/src/08-runtime-behavior/02-bounds-checking.md">Rue specification: Bounds checking</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>Array access with an out-of-range index **MUST** cause a runtime panic</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/rue-language/rue/HEAD/docs/spec/src/05-statements/01-let-statements.md">Rue specification: Let statements</a>, read 2026-12-27
+        <dl><dt>Immutable by default</dt><dd><q>By default, variables are immutable.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/xch-dev/rue/HEAD/README.md">Rue (Chia) README</a>, read 2026-12-27
+        <dl><dt>Not to be confused</dt><dd><q>Rue is a statically typed programming language that compiles to [CLVM]</q> </dd></dl></li>
+        <li><a href="https://github.com/rue-language/rue">Commit history of rue-language/rue</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 1,860 of 5,148 commits (last 12 months: 1,648 of 4,808) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=rue">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

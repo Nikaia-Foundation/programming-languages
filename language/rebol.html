@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Rebol programming language (1997) – Nikaia</title>
+        <meta name="description" content="Language for exchanging and interpreting information, with many built-in data types and support for dialects. 1997, by Carl Sassenrath. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/rebol">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Rebol programming language (1997)">
+        <meta property="og:description" content="Language for exchanging and interpreting information, with many built-in data types and support for dialects.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/rebol">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Rebol</h1>
+        <p>Language for exchanging and interpreting information, with many built-in data types and support for dialects.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://www.rebol.com">https://www.rebol.com</a></dd><dt>Year</dt><dd>1997, first release</dd><dt>Created by</dt><dd>Carl Sassenrath</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>imperative, functional</dd><dt>Typing</dt><dd>dynamic</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>REBOL/Core 2</dd><dt>File extensions</dt><dd>.r, .reb</dd><dt>Influenced by</dt><dd><a href="lisp">Lisp</a>, <a href="forth">Forth</a>, <a href="logo">Logo</a>, <a href="self">Self</a></dd><dt>Influence on</dt><dd><a href="red">Red</a>, <a href="arturo">Arturo</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>Sandboxed (partly)</b>: No access to files or network unless granted</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://homepages.inf.ed.ac.uk/wadler/realworld/REBOL.html">REBOL (Philip Wadler, Functional Programming in the Real World, University of Edinburgh)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>In 1997, REBOL was released for 3 operating systems to a small group of users.</q> Limited release; REBOL/Core 1.0 was announced on 1 October 1998.</dd><dt>Paradigm functional</dt><dd><q>REBOL is highly reflective and promotes functional-style scripting.</q> </dd></dl></li>
+        <li><a href="https://www.rebol.com/">REBOL (official site)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Rebol was designed by Carl Sassenrath</q> </dd><dt>Website, Description</dt><dd><q>Rebol is designed for the exchange and interpretation of information.</q> </dd><dt>Description</dt><dd><q>a wide variety of data-types for expressing data and code</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Rebol?oldid=1389519049">Rebol (Wikipedia)</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>It introduces the concept of dialecting</q> </dd><dt>Paradigm functional, Paradigm imperative, Typing</dt><dd><q>functional, prototype-based, imperative ... Typing discipline | dynamic, strong</q> </dd><dt>Influenced by Lisp, Influenced by Forth, Influenced by Logo, Influenced by Self</dt><dd><q>using concepts from the programming languages Lisp, Forth, Logo, and Self</q> </dd><dt>File extension .r, File extension .reb</dt><dd><q>.r, .reb</q> </dd></dl></li>
+        <li><a href="https://www.rebol.com/docs/core23/rebolcore-5.html">REBOL/Core Users Guide, Scripts (REBOL Technologies)</a>, read 2026-12-27
+        <dl><dt>File extension .r</dt><dd><q>REBOL scripts typically append a .r suffix to file names</q> </dd></dl></li>
+        <li><a href="http://www.rebol.com/docs/words/wrecycle.html">REBOL dictionary: recycle</a>, read 2026-12-27
+        <dl><dt>Memory management, Memory safe</dt><dd><q>This function will force a garbage collection of unused words and values found in memory. This function is not required or recommened for most scripts because the system does it automatically as necessary.</q> </dd></dl></li>
+        <li><a href="http://www.rebol.com/rebol-intro.html">REBOL introduction</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>from its small kernel interpreter (called REBOL/Core)</q> </dd></dl></li>
+        <li><a href="http://www.rebol.com/docs/core23/rebolcore-6.html">REBOL/Core Users Guide: Series</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>Extracting a value past the end of its series generates an error in the case of the ordinal functions and returns none in the case of the pick function or a pick path</q> Bounds checks plus garbage collection</dd></dl></li>
+        <li><a href="http://www.rebol.com/docs/core23/rebolcore-2.html">REBOL/Core Users Guide: Security Issues</a>, read 2026-12-27
+        <dl><dt>Sandboxed</dt><dd><q>By default, security is set to prevent scripts from modifying any of your files or directories.</q> File writes only by default; more via the secure function</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Oldes/Rebol3/master/CHANGES.md">Rebol 3 (Oldes&#39; branch) Changes</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>2026 May</q> The original implementation stopped at 2.7.8 (2011); rated by the maintained Rebol 3 fork by Oldes</dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Rebol?oldid=1389519049?oldid=1389519049">Rebol (Wikipedia)</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>The official Rebol 2.7.8 implementation is available in several editions</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=rebol">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

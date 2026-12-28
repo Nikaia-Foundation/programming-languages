@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>1SubML programming language (2026) – Nikaia</title>
+        <meta name="description" content="An experimental ML-like language that unifies modules with values and adds structural subtyping and global type inference. 2026, by Storyyeller. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/1subml">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="1SubML programming language (2026)">
+        <meta property="og:description" content="An experimental ML-like language that unifies modules with values and adds structural subtyping and global type inference.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/1subml">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>1SubML</h1>
+        <p>An experimental ML-like language that unifies modules with values and adds structural subtyping and global type inference.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/Storyyeller/1subml">https://github.com/Storyyeller/1subml</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Storyyeller</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained, In development</dd><dt>Use of AI</dt><dd>Partly made with AI (10 % of commits)</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>High, like JavaScript</dd><dt>Implementation described</dt><dd>Compiler to JavaScript</dd><dt>Influenced by</dt><dd><a href="polysubml">PolySubML</a>, <a href="ocaml">OCaml</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://blog.polybdenum.com/2026/04/05/1subml-plan-vs-reality.html">1SubML: Plan vs Reality</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>Apr 5, 2026 ... Now that I’ve finally released 1SubML</q> </dd><dt>Influenced by PolySubML</dt><dd><q>PolySubML was my previous language, and I naturally planned to build 1SubML on top of it</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Storyyeller/1subml/HEAD/README.md">Storyyeller/1subml README.md</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>The 1SubML compiler code was 99% hand-written</q> Name of the account that owns the repository</dd><dt>Description, Website, Paradigm functional, In development</dt><dd><q>1SubML is an experimental ML-like programming language with a unified module and value language, structural subtyping, global type inference</q> ML-like: functional; described as experimental</dd><dt>Runtime overhead</dt><dd><q>The `cli` binary will automatically compile your 1SubML code to Javascript and then execute it using `node`.</q> Runs on the JavaScript engine of Node, which has a JIT</dd><dt>Creator</dt><dd><q>storyyeller.github</q> </dd><dt>Maturity today</dt><dd><q>1SubML is an experimental ML-like programming language</q> Experimental language by one author</dd><dt>Use of AI</dt><dd><q>I occasionally used Claude Code to make minor changes to the compiler</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Storyyeller/1subml/HEAD/docs/guide_ch1.md">Storyyeller/1subml docs/guide_ch1.md</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>everything is still statically typed</q> </dd><dt>Integer overflow caught</dt><dd><q>`int` (arbitrary precision integers)</q> Integers cannot overflow</dd><dt>Immutable by default</dt><dd><q>you can optionally make fields mutable by prefixing them with `mut`</q> Variables can only be shadowed, not reassigned</dd></dl></li>
+        <li><a href="https://blog.polybdenum.com/2025/08/19/x-design-notes-unifying-ocaml-modules-and-values.html">X Design Notes: Unifying OCaml Modules and Values</a>, read 2026-12-27
+        <dl><dt>Influenced by OCaml</dt><dd><q>supporting all of OCaml’s most notable functionality on top of everything PolySubML already supports</q> X was the working name of 1SubML</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Storyyeller/1subml/HEAD/docs/guide_ch4.md">Storyyeller/1subml docs/guide_ch4.md</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>SyntaxError: Match expression is not exhaustive.</q> </dd></dl></li>
+        <li><a href="https://github.com/Storyyeller/1subml">Commit history of Storyyeller/1subml</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 7 of 70 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=1subml">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

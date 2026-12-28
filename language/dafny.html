@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Dafny programming language (2009) – Nikaia</title>
+        <meta name="description" content="Verification-aware language with built-in specification constructs and a static program verifier. 2009, by K. Rustan M. Leino, Microsoft Research. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/dafny">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Dafny programming language (2009)">
+        <meta property="og:description" content="Verification-aware language with built-in specification constructs and a static program verifier.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/dafny">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Dafny</h1>
+        <p>Verification-aware language with built-in specification constructs and a static program verifier.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://dafny.org">https://dafny.org</a></dd><dt>Year</dt><dd>2009, first release</dd><dt>Created by</dt><dd>K. Rustan M. Leino, Microsoft Research</dd><dt>Maturity today</dt><dd>Production-ready, Research language</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Proof &amp; verification, General purpose</dd><dt>Paradigms</dt><dd>imperative, functional, object-oriented</dd><dt>Typing</dt><dd>static</dd><dt>Implementation described</dt><dd>Dafny verifier; compiles to C#, Java, JavaScript, Go or Python</dd><dt>File extensions</dt><dd>.dfy</dd><dt>Influence on</dt><dd><a href="fstar">F*</a>, <a href="edict">Edict</a>, <a href="haze">Haze</a>, <a href="vera">Vera</a>, <a href="verus">Verus</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>No data races (partly)</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Compile-time proofs</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Termination checked</b>: The compiler shows that functions end</li>
+        <li><b>Effects in types (partly)</b>: A signature shows side effects</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://en.wikipedia.org/wiki/Dafny?oldid=1388238622">Dafny (Wikipedia)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>First appeared | 2009</q> Microsoft Research dates the project from December 23, 2008; the main paper appeared in 2010.</dd><dt>Website</dt><dd><q>Filename extensions | .dfy | Website | dafny.org</q> </dd><dt>Typing</dt><dd><q>Typing discipline | Static, strong, safe</q> </dd><dt>Paradigm functional, Paradigm object-oriented</dt><dd><q>combines ideas from the functional programming and imperative programming paradigms; it includes support for object-oriented programming</q> </dd><dt>Research language</dt><dd><q>Dafny was created by Rustan Leino at Microsoft Research</q> </dd></dl></li>
+        <li><a href="https://www.microsoft.com/en-us/research/wp-content/uploads/2016/12/krml203.pdf">Dafny: An Automatic Program Verifier for Functional Correctness (Leino, LPAR-16, 2010)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>K. Rustan M. Leino Microsoft Research</q> </dd><dt>Paradigm imperative</dt><dd><q>Dafny is an imperative, class-based language</q> </dd></dl></li>
+        <li><a href="https://www.microsoft.com/en-us/research/project/dafny-a-language-and-program-verifier-for-functional-correctness/">Dafny project page (Microsoft Research)</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>Dafny is a programming language with built-in specification constructs</q> </dd></dl></li>
+        <li><a href="https://dafny.org/latest/DafnyRef/DafnyRef">Dafny Reference Manual (dafny.org)</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>The Dafny programming language is designed to support the static verification of programs</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Dafny">Linguist languages.yml (GitHub)</a>, read 2026-12-27
+        <dl><dt>File extension .dfy</dt><dd><q>.dfy</q> </dd></dl></li>
+        <li><a href="https://dafny.org/latest/OnlineTutorial/guide">Getting Started with Dafny: A Guide</a>, read 2026-12-27
+        <dl><dt>Memory safe, Null safe</dt><dd><q>Dafny proves that there are no run time errors, such as index out of bounds, null dereferences, division by zero, etc.</q> </dd><dt>Contracts, Compile-time proofs</dt><dd><q>Dafny will prove that all the methods satisfy their annotations, and refuse to compile our code until they do.</q> </dd><dt>Termination checked</dt><dd><q>Dafny also proves the termination of code, except in specially designated loops.</q> </dd><dt>Effects in types</dt><dd><q>they are required to list which parts of memory they modify, with a modifies annotation</q> Memory changes only, declared with modifies clauses.</dd></dl></li>
+        <li><a href="https://dafny.org/dafny/DafnyRef/DafnyRef">Dafny Reference Manual</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>The cases must be exhaustive, but you can use a wild variable (_)</q> </dd><dt>Integer overflow caught</dt><dd><q>includes the basic type int of all integers</q> The default int is unbounded, so it cannot overflow.</dd><dt>No data races</dt><dd><q>you can specify that a method does not read or write any shared state, and therefore cannot encounter race conditions</q> Opt-in, for methods specified as free of shared state.</dd></dl></li>
+        <li><a href="https://dafny.org/">Dafny</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>the accumulating expertise of industrial projects using Dafny.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/dafny-lang/dafny/master/RELEASE_NOTES.md">Dafny release notes</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q># 4.11.0</q> </dd></dl></li>
+        <li><a href="https://www.nuget.org/packages/dafny">dafny (NuGet)</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>4.11.1-nightly-2026-12-26</q> Nightly builds show that it is maintained.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=dafny">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Loon programming language (2026) – Nikaia</title>
+        <meta name="description" content="Lisp with square brackets, inferred static types, ownership without lifetime annotations and algebraic effects. 2026, by Cam Pedersen. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/loon">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Loon programming language (2026)">
+        <meta property="og:description" content="Lisp with square brackets, inferred static types, ownership without lifetime annotations and algebraic effects.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/loon">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Loon</h1>
+        <p>Lisp with square brackets, inferred static types, ownership without lifetime annotations and algebraic effects.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://loonlang.com/">https://loonlang.com/</a></dd><dt>Year</dt><dd>2026, announcement</dd><dt>Created by</dt><dd>Cam Pedersen</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>Mostly made with AI (98 % of commits)</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>ecto/loon</dd><dt>File extensions</dt><dd>.oo, .loon</dd><dt>Not to be confused</dt><dd>Not LOON (Label Oriented Object Notation), a configuration language; this is a Lisp.</dd><dt>Influenced by</dt><dd><a href="rust">Rust</a>, <a href="clojure">Clojure</a>, <a href="scheme">Scheme</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://campedersen.com/loon">Loon is a Lisp - Cam Pedersen</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>February 19, 2026</q> </dd><dt>Creator</dt><dd><q>Loon is a Lisp - Cam Pedersen</q> </dd><dt>Description, Not to be confused</dt><dd><q>Square brackets, algebraic effects, pattern matching, macros, compiles to WASM.</q> </dd></dl></li>
+        <li><a href="https://loonlang.com/">Loon home page</a>, read 2026-12-27
+        <dl><dt>Website, Description, Paradigm functional</dt><dd><q>A functional language with invisible types, safe ownership, and algebraic effects.</q> </dd><dt>Typing</dt><dd><q>Hindley-Milner inference eliminates type annotations.</q> </dd><dt>Memory safe</dt><dd><q>The compiler tracks ownership through dataflow analysis and catches use-after-move, double-free, and aliasing errors</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/ecto/loon/HEAD/DESIGN.md">DESIGN.md, ecto/loon (GitHub)</a>, read 2026-12-27
+        <dl><dt>Influenced by Rust, Influenced by Clojure, Influenced by Scheme</dt><dd><q>Loon is a LISP that steals the best ideas from Rust, Clojure, and Scheme</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/ecto/loon/HEAD/CLAUDE.md">CLAUDE.md, ecto/loon (GitHub)</a>, read 2026-12-27
+        <dl><dt>File extension .oo, File extension .loon</dt><dd><q>`.oo` is the primary source file extension ... `.loon` is supported as a backward-compatible fallback</q> </dd></dl></li>
+        <li><a href="https://loonlang.com/concepts/ownership">Ownership (Loon documentation)</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>How Loon manages memory without garbage collection or annotations.</q> </dd></dl></li>
+        <li><a href="https://loonlang.com/changelog">Loon changelog</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>replaces the tree-walking interpreter with a register-based virtual machine</q> The VM is the default; a native backend with Cranelift is optional.</dd></dl></li>
+        <li><a href="https://loonlang.com/guide/pattern-matching">Pattern matching (Loon guide)</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>The compiler checks that every match expression covers every possible case.</q> </dd></dl></li>
+        <li><a href="https://loonlang.com/guide/basics">Basics (Loon guide)</a>, read 2026-12-27
+        <dl><dt>Immutable by default</dt><dd><q>Bindings are immutable by default</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/ecto/loon/HEAD/docs/capabilities.md">docs/capabilities.md, ecto/loon (GitHub)</a>, read 2026-12-27
+        <dl><dt>Effects in types</dt><dd><q>Every side effect in Loon goes through a declared effect operation</q> </dd></dl></li>
+        <li><a href="https://loonlang.com/roadmap">Loon roadmap</a>, read 2026-12-27
+        <dl><dt>In development</dt><dd><q>v0.5 — Type System In Progress</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/ecto/loon/HEAD/Cargo.toml">Cargo.toml, ecto/loon (GitHub)</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>version = &quot;0.7.0&quot;</q> Before 1.0, actively developed.</dd></dl></li>
+        <li><a href="https://github.com/ecto/loon">Commit history of ecto/loon</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 426 of 431 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=loon">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

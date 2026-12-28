@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>D programming language (2001) – Nikaia</title>
+        <meta name="description" content="General-purpose language with static typing, systems-level access and C-like syntax. 2001, by Walter Bright (Digital Mars). Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/d">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="D programming language (2001)">
+        <meta property="og:description" content="General-purpose language with static typing, systems-level access and C-like syntax.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/d">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>D</h1>
+        <p>General-purpose language with static typing, systems-level access and C-like syntax.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://dlang.org">https://dlang.org</a></dd><dt>Year</dt><dd>2001, first release</dd><dt>Created by</dt><dd>Walter Bright (Digital Mars)</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>Small part made with AI (under 1 % of commits)</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>imperative, object-oriented, functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>DMD</dd><dt>File extensions</dt><dd>.d</dd><dt>Also called</dt><dd>dlang</dd><dt>Influenced by</dt><dd><a href="cpp">C++</a>, <a href="c">C</a>, <a href="java">Java</a>, <a href="csharp">C#</a>, <a href="eiffel">Eiffel</a></dd><dt>Influence on</dt><dd><a href="haze">Haze</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe (partly)</b>: No access out of bounds or after free</li>
+        <li><b>Exhaustive matching (partly)</b>: Every case of a type has to be covered</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Effects in types (partly)</b>: A signature shows side effects</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://digitalmars.com/d/1.0/changelog1.html">D Change Log - Digital Mars</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>What&#39;s New for D 0.00 Dec 8, 2001 New/Changed Features Initial release</q> </dd></dl></li>
+        <li><a href="https://dlang.org/foundation/about.html">About the D Language Foundation - dlang.org</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>The D programming language was started by Walter Bright</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/D_(programming_language)?oldid=1393030091">D (programming language) - Wikipedia</a>, read 2026-12-27
+        <dl><dt>Creator, Also dlang</dt><dd><q>D, also known as dlang, is a multi-paradigm system programming language created by Walter Bright at Digital Mars and released in 2001.</q> </dd><dt>Influenced by C++, Influenced by C, Influenced by Java, Influenced by C#, Influenced by Eiffel</dt><dd><q>Influenced by | BASIC, C, C++, C#, Eiffel, Java, Python, Ruby</q> </dd><dt>Website</dt><dd><q>Website | dlang.org</q> </dd></dl></li>
+        <li><a href="https://dlang.org/overview.html">D Overview - dlang.org</a>, read 2026-12-27
+        <dl><dt>Paradigm imperative, Paradigm object-oriented, Paradigm functional</dt><dd><q>imperative, structured, object oriented, generic and even functional programming paradigms.</q> </dd><dt>Runtime overhead, Memory management</dt><dd><q>There is no D vm, it&#39;s a straightforward compiler that generates linkable object files. ... D memory allocation is fully garbage collected.</q> </dd></dl></li>
+        <li><a href="https://dlang.org">D Programming Language - dlang.org</a>, read 2026-12-27
+        <dl><dt>Typing, Description</dt><dd><q>D is a general-purpose programming language with static typing, systems-level access, and C-like syntax.</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#D">GitHub Linguist languages.yml, entry D</a>, read 2026-12-27
+        <dl><dt>File extension .d</dt><dd><q>- &quot;.d&quot;</q> </dd></dl></li>
+        <li><a href="https://dlang.org/spec/memory-safe-d.html">D specification: Memory-Safe D</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>the safe subset of D consists only of programming language features that are guaranteed to never result in memory corruption</q> only in code marked @safe</dd></dl></li>
+        <li><a href="https://dlang.org/spec/contracts.html">D specification: Contract Programming</a>, read 2026-12-27
+        <dl><dt>Contracts</dt><dd><q>Contracts enable specifying conditions that must hold true when the flow of runtime execution reaches the contract</q> </dd></dl></li>
+        <li><a href="https://dlang.org/spec/statement.html">D specification: Statements</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>If the IfCondition&#39;s Expression is of enum type, all the enum members must appear in the CaseStatements.</q> only for final switch</dd></dl></li>
+        <li><a href="https://dlang.org/spec/function.html">D specification: Functions</a>, read 2026-12-27
+        <dl><dt>Effects in types</dt><dd><q>Pure functions cannot directly access global or static mutable state. Pure functions can only call pure functions.</q> only functions marked pure</dd></dl></li>
+        <li><a href="https://dlang.org/changelog/">D Change Log</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>2.114.0 (Nov 01, 2026)</q> </dd></dl></li>
+        <li><a href="https://dlang.org/orgs-using-d.html">Organizations using the D Language</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Large scale use of D for distributed systems and cloud storage.</q> </dd></dl></li>
+        <li><a href="https://github.com/dlang/dmd">Commit history of dlang/dmd</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 189 of 31,755 commits (last 12 months: 188 of 1,833) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=d">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

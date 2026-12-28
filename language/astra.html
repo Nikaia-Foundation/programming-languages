@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Astra programming language (2026) – Nikaia</title>
+        <meta name="description" content="Language for LLMs and AI agents to write, verify and maintain code, with capabilities declared in function signatures. 2026, by jaimeam (GitHub). Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/astra">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Astra programming language (2026)">
+        <meta property="og:description" content="Language for LLMs and AI agents to write, verify and maintain code, with capabilities declared in function signatures.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/astra">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Astra</h1>
+        <p>Language for LLMs and AI agents to write, verify and maintain code, with capabilities declared in function signatures.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/jaimeam/astra">https://github.com/jaimeam/astra</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>jaimeam (GitHub)</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>Mostly made with AI (98 % of commits)</dd><dt>Used for</dt><dd>For AI agents</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Implementation described</dt><dd>astra (tree-walking interpreter)</dd><dt>File extensions</dt><dd>.astra</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/jaimeam/astra/HEAD/CHANGELOG.md">Astra changelog</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>## [1.0.0] - 2026-03-05</q> </dd><dt>Maturity today</dt><dd><q>## [1.0.0] - 2026-03-05</q> 1.0 of a young one-person project; no use by others found</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/jaimeam/astra/HEAD/CONTRIBUTING.md">Astra: contributing</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>git clone https://github.com/jaimeam/astra.git</q> the repository names only this account</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/jaimeam/astra/HEAD/README.md">Astra README</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>the checker mirrors the
+runtime&#39;s types exactly (no silent &quot;unknown&quot; types), and `astra run` refuses
+to execute a program that fails it</q> </dd><dt>Website, Description</dt><dd><q>is a programming language designed for LLMs and AI agents to write, verify, and maintain code.</q> </dd><dt>Description, Effects in types</dt><dd><q>function signatures declare all capabilities (`Net`, `Fs`, `Clock`); the compiler rejects undeclared effects</q> </dd><dt>File extension .astra</dt><dd><q>astra run src/main.astra</q> </dd><dt>Runtime overhead</dt><dd><q>**Interpreted only** — Tree-walking interpreter.</q> </dd><dt>Null safe</dt><dd><q>**No null** - `Option[T]` with exhaustive matching; compiler catches missing cases</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/jaimeam/astra/HEAD/docs/spec.md">Astra specification</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>Match expressions on known types (Option, Result, Bool, user enums) must
+cover all variants.</q> </dd><dt>Immutable by default</dt><dd><q>let x = 42 ## Immutable binding</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/jaimeam/astra/HEAD/docs/testing.md">Astra: testing</a>, read 2026-12-27
+        <dl><dt>Contracts</dt><dd><q>Functions with `requires` and `ensures` clauses have their contracts checked at runtime:</q> </dd></dl></li>
+        <li><a href="https://github.com/jaimeam/astra">Commit history of jaimeam/astra</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 125 of 127 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=astra">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Nushell programming language (2019) – Nikaia</title>
+        <meta name="description" content="Shell and language whose pipelines pass structured data such as tables instead of plain text. 2019, by Sophia Turner, Yehuda Katz, Andrés Robalino. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/nushell">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Nushell programming language (2019)">
+        <meta property="og:description" content="Shell and language whose pipelines pass structured data such as tables instead of plain text.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/nushell">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Nushell</h1>
+        <p>Shell and language whose pipelines pass structured data such as tables instead of plain text.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://www.nushell.sh">https://www.nushell.sh</a></dd><dt>Year</dt><dd>2019, announcement</dd><dt>Created by</dt><dd>Sophia Turner, Yehuda Katz, Andrés Robalino</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>Small part made with AI (1 % of commits)</dd><dt>Used for</dt><dd>Shell &amp; scripting, Data &amp; queries</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>gradual</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Implementation described</dt><dd>Nushell (nu)</dd><dt>File extensions</dt><dd>.nu</dd><dt>Also called</dt><dd>nu</dd><dt>Not to be confused</dt><dd>Not the separate language Nu with the nush interpreter, which also uses .nu files.</dd><dt>Influenced by</dt><dd><a href="powershell">PowerShell</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://www.nushell.sh/blog/2019-08-23-introducing-nushell.html">Introducing nushell (Sophia Turner, Nushell blog, 2019)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>Today, we&#39;re introducing a new shell, written in Rust.</q> The date, 23 August 2019, is in the address of the post.</dd><dt>Creator</dt><dd><q>This release was made by Sophia Turner (me), Yehuda Katz, and Andrés Robalino</q> </dd><dt>Influenced by PowerShell</dt><dd><q>It draws inspiration from the classic Unix philosophy of pipelines, the structured data approach of PowerShell</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/nushell/nushell/main/README.md">Nushell README (Nushell project)</a>, read 2026-12-27
+        <dl><dt>Paradigm functional</dt><dd><q>Finally, Nu views data functionally.</q> </dd><dt>Description</dt><dd><q>what you get back is a table of rows ... Rather than thinking of files and data as raw streams of text</q> </dd><dt>Website</dt><dd><q>The [Nushell book](https://www.nushell.sh/book/) is the primary source of Nushell documentation.</q> </dd><dt>Also nu</dt><dd><q>Nu draws inspiration from projects like PowerShell, functional programming languages, and modern CLI tools.</q> </dd><dt>In development</dt><dd><q>it may be unstable for some commands. Nu&#39;s design is subject to change as it matures.</q> </dd></dl></li>
+        <li><a href="https://www.nushell.sh/lang-guide/chapters/types/00_types_overview.html">Types, Nushell Language Reference Guide (Nushell project)</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Nu is strongly typed and gradually typed.</q> </dd></dl></li>
+        <li><a href="https://www.nushell.sh/">Nushell (official site)</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>Nu pipelines use structured data so you can safely select, filter, and sort the same way every time.</q> </dd></dl></li>
+        <li><a href="https://www.nushell.sh/book/scripts.html">Scripts, Nushell Book (Nushell project)</a>, read 2026-12-27
+        <dl><dt>File extension .nu</dt><dd><q>nu myscript.nu</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Nu">languages.yml: Nu (GitHub Linguist)</a>, read 2026-12-27
+        <dl><dt>Not to be confused</dt><dd><q>Nu: ... - nush ... codemirror_mode: scheme</q> Linguist lists this other language separately from Nushell.</dd></dl></li>
+        <li><a href="https://www.nushell.sh/book/how_nushell_code_gets_run.html">Nushell Book: How Nushell Code Gets Run</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>Nushell, Python, and Bash (and many others) are &quot;interpreted&quot; languages.</q> </dd></dl></li>
+        <li><a href="https://www.nushell.sh/book/thinking_in_nu.html">Nushell Book: Thinking in Nu</a>, read 2026-12-27
+        <dl><dt>Immutable by default</dt><dd><q>Nushell variables are immutable by default</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/nushell/nushell/main/crates/nu-protocol/src/errors/shell_error/mod.rs">Nushell source: ShellError</a>, read 2026-12-27
+        <dl><dt>Integer overflow caught</dt><dd><q>An arithmetic operation&#39;s resulting value overflowed its possible size.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/nushell/nushell/main/crates/nu-protocol/src/value/mod.rs">Nushell source: integer arithmetic</a>, read 2026-12-27
+        <dl><dt>Integer overflow caught</dt><dd><q>add operation overflowed</q> Overflow is a run-time error.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/nushell/nushell/HEAD/README.md">Nushell README</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>it may be unstable for some commands. Nu&#39;s design is subject to change as it matures.</q> Before 1.0</dd></dl></li>
+        <li><a href="https://github.com/nushell/nushell">Commit history of nushell/nushell</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 124 of 11,336 commits (last 12 months: 118 of 1,716) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=nushell">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

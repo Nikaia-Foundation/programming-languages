@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Futhark programming language (2014) – Nikaia</title>
+        <meta name="description" content="Purely functional data-parallel array language that runs on GPU and CPU. 2014, by Troels Henriksen, Cosmin Oancea, Martin Elsman, University of Copenhagen. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/futhark">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Futhark programming language (2014)">
+        <meta property="og:description" content="Purely functional data-parallel array language that runs on GPU and CPU.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/futhark">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Futhark</h1>
+        <p>Purely functional data-parallel array language that runs on GPU and CPU.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://futhark-lang.org">https://futhark-lang.org</a></dd><dt>Year</dt><dd>2014, first publication</dd><dt>Created by</dt><dd>Troels Henriksen, Cosmin Oancea, Martin Elsman, University of Copenhagen</dd><dt>Maturity today</dt><dd>Production-ready, Research language</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>GPU &amp; shaders, Science &amp; arrays</dd><dt>Paradigms</dt><dd>functional, array</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>futhark compiler (C backend)</dd><dt>File extensions</dt><dd>.fut</dd><dt>Influenced by</dt><dd><a href="standard-ml">Standard ML</a>, <a href="haskell">Haskell</a>, <a href="apl">APL</a></dd><dt>Influence on</dt><dd><a href="chelis">Chelis</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://en.wikipedia.org/wiki/Futhark_(programming_language)?oldid=1393147740">Wikipedia: Futhark</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>First appeared | 2014</q> The thesis below cites the 2014 paper &quot;Size slicing: a hybrid approach to size inference in Futhark&quot;.</dd><dt>Creator</dt><dd><q>Designed by | Troels Henriksen, Cosmin Oancea, Martin Elsman ... University of Copenhagen</q> </dd><dt>Influenced by Standard ML, Influenced by Haskell, Influenced by APL</dt><dd><q>Influenced by | APL, Haskell, NESL, Standard ML</q> </dd></dl></li>
+        <li><a href="https://di.ku.dk/english/research/phd/phd-theses/2017/Troels_Henriksen_thesis.pdf">Troels Henriksen: Design and Implementation of the Futhark Programming Language, PhD thesis, University of Copenhagen (2017)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>a purely functional ML-like array language that has been developed as part of my PhD work</q> </dd><dt>Typing</dt><dd><q>Futhark is statically typed and eagerly evaluated.</q> </dd></dl></li>
+        <li><a href="https://futhark-lang.org">Futhark website</a>, read 2026-12-27
+        <dl><dt>Paradigm functional, Paradigm array, Description, Website</dt><dd><q>A high-performance and high-level purely functional data-parallel array programming language that can execute on the GPU and CPU.</q> </dd><dt>Research language</dt><dd><q>the Futhark language and compiler is an ongoing research project</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Futhark">GitHub Linguist: languages.yml, Futhark</a>, read 2026-12-27
+        <dl><dt>File extension .fut</dt><dd><q>- &quot;.fut&quot;</q> </dd></dl></li>
+        <li><a href="https://futhark.readthedocs.io/en/latest/performance.html">Futhark: Writing Fast Futhark Programs</a>, read 2026-12-27
+        <dl><dt>Memory management, Runtime overhead</dt><dd><q>Futhark can use straightforward reference counting to keep track of when to free the memory backing an array, as circular references are not possible.</q> </dd></dl></li>
+        <li><a href="https://futhark.readthedocs.io/en/latest/man/futhark-c.html">futhark-c manual</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>translates a Futhark program to sequential C code, and either compiles that C code with a C compiler</q> </dd></dl></li>
+        <li><a href="https://futhark.readthedocs.io/en/latest/language-reference.html">Futhark Language Reference</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>It is a type error if there is not a case for every possible value of x - inexhaustive pattern matching is not allowed.</q> </dd><dt>Immutable by default</dt><dd><q>In-place updates do not provide observable side effects</q> The language is purely functional; arrays are updated only by consuming them.</dd></dl></li>
+        <li><a href="https://futhark-lang.org/">Futhark</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Futhark is production-ready</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=futhark">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

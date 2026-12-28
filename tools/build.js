@@ -1,6 +1,7 @@
 // Writes the files that search engines and social networks read, from data/languages.json:
 // all.html, sitemap.xml, assets/share.png and the version of that image in index.html.
 // Run after every change of the data: node tools/build.js (needs Playwright with Chromium).
+// The pages in language/ are written by tools/pages, see the README.
 const fs = require("fs");
 const http = require("http");
 const path = require("path");
@@ -20,7 +21,7 @@ function writeList() {
   for (const l of [...languages].sort((a, b) => a.name.localeCompare(b.name, "en"))) (groups[letter(l)] ??= []).push(l);
   const letters = Object.keys(groups).sort();
   const anchor = (c) => (c === "#" ? "other" : c.toLowerCase());
-  const entry = (l) => `<li><a href="${escapeHtml(l.url)}">${escapeHtml(l.name)}</a> (${l.year}) ${escapeHtml(l.about)} <a href="./#${escapeHtml(l.id)}" aria-label="Details of ${escapeHtml(l.name)}">Details</a></li>`;
+  const entry = (l) => `<li><a href="${escapeHtml(l.url)}">${escapeHtml(l.name)}</a> (${l.year}) ${escapeHtml(l.about)} <a href="language/${escapeHtml(l.id)}" aria-label="Details of ${escapeHtml(l.name)}">Details</a></li>`;
   fs.writeFileSync(file("all.html"), `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -66,6 +67,7 @@ function writeSitemap() {
   fs.writeFileSync(file("sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${[site, `${site}all`].map((url) => `<url><loc>${url}</loc><lastmod>${today}</lastmod></url>`).join("\n")}
+${languages.map((l) => `<url><loc>${site}language/${l.id}</loc></url>`).join("\n")}
 </urlset>
 `);
 }

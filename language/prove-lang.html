@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Prove programming language (2026) – Nikaia</title>
+        <meta name="description" content="Language in which every function declares its purpose through a verb, with optional contracts and explanations. 2026, by Magnus Knutas. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/prove-lang">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Prove programming language (2026)">
+        <meta property="og:description" content="Language in which every function declares its purpose through a verb, with optional contracts and explanations.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/prove-lang">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Prove</h1>
+        <p>Language in which every function declares its purpose through a verb, with optional contracts and explanations.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://prove-lang.org/">https://prove-lang.org/</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Magnus Knutas</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>Compiler to native binaries via C</dd><dt>File extensions</dt><dd>.prv</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Errors must be handled (partly)</b>: An ignored failure is a compile error</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Contracts (partly)</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        <li><b>Structured concurrency (partly)</b>: A task cannot outlive the scope that started it</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://agentlanguages.dev/languages/prove.md">agentlanguages.dev: Prove</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>First seen:** February 2026</q> Year stated by a third-party catalogue.</dd></dl></li>
+        <li><a href="https://prove-lang.org/">Prove website</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Copyright © 2026 Magnus Knutas</q> </dd><dt>Description, Website</dt><dd><q>Every function in Prove declares its purpose through a verb. Optional contracts and explanations describe guarantees and reasoning.</q> </dd><dt>Paradigm functional</dt><dd><q>Prove enforces functional iteration (map, filter, reduce) over traditional loops.</q> </dd><dt>File extension .prv</dt><dd><q>The Prove language, its specification, and .prv source files</q> </dd><dt>Errors must be handled</dt><dd><q>Errors are values. ! propagates failures. No exceptions.</q> Errors are values; forced handling is not stated here.</dd><dt>Effects in types</dt><dd><q>Pure verbs (transforms, validates, derives, creates, matches) cannot perform IO.</q> </dd><dt>Maturity today</dt><dd><q>Prove v1.3.2 is released.</q> Maintained and called stable by the project, but no documented use by others found, so rated early.</dd></dl></li>
+        <li><a href="https://prove-lang.org/compiler/">Prove: compiler</a>, read 2026-12-27
+        <dl><dt>Typing, Exhaustive matching</dt><dd><q>Type inference, verb enforcement, match exhaustiveness</q> </dd><dt>Memory management</dt><dd><q>Type mapping, name mangling, lambda hoisting, reference counting</q> </dd><dt>Runtime overhead</dt><dd><q>Prove compiles .prv source files to native binaries through a seven-stage pipeline: ... reference counting</q> </dd></dl></li>
+        <li><a href="https://prove-lang.org/types/">Prove: types</a>, read 2026-12-27
+        <dl><dt>Null safe</dt><dd><q>Prove has no null. Instead, two algebraic types handle absence and failure:</q> </dd><dt>Immutable by default</dt><dd><q>variables are immutable by default</q> </dd></dl></li>
+        <li><a href="https://prove-lang.org/contracts/">Prove: contracts</a>, read 2026-12-27
+        <dl><dt>Contracts</dt><dd><q>Supported conditions generate runtime entry guards ... Ordinary generated function bodies do not automatically assert every postcondition.</q> Entry guards run; postconditions mainly supply generated tests.</dd></dl></li>
+        <li><a href="https://prove-lang.org/async/">Prove: async</a>, read 2026-12-27
+        <dl><dt>Structured concurrency</dt><dd><q>Prove provides structured concurrency via cooperative coroutines.</q> The detached verb is fire and forget.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=prove-lang">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

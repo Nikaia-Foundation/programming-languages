@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Lom programming language (2026) – Nikaia</title>
+        <meta name="description" content="Language designed around LLMs repairing their own code, with structured JSON diagnostics, pipelines and gradual typing. 2026, by lom-lang. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/lom">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Lom programming language (2026)">
+        <meta property="og:description" content="Language designed around LLMs repairing their own code, with structured JSON diagnostics, pipelines and gradual typing.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/lom">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Lom</h1>
+        <p>Language designed around LLMs repairing their own code, with structured JSON diagnostics, pipelines and gradual typing.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/lom-lang/lom">https://github.com/lom-lang/lom</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>lom-lang</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>Mostly made with AI</dd><dt>Used for</dt><dd>For AI agents, General purpose</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>gradual</dd><dt>Implementation described</dt><dd>lom (Rust)</dd><dt>File extensions</dt><dd>.lom</dd><dt>Also called</dt><dd>Language of Machine</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Exhaustive matching (partly)</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default (partly)</b>: A value changes only where marked</li>
+        <li><b>Effects in types (partly)</b>: A signature shows side effects</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/lom-lang/lom/HEAD/README.md">Lom README</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>Current: **v1.18.0** (2026-11-25). Language surface frozen since v1.0 (2026-09-02)</q> </dd><dt>Website, Description, Also Language of Machine</dt><dd><q>**Lom (Language of Machine)** — an AI-native programming language designed around the LLM repair loop</q> </dd><dt>Description, Paradigm functional</dt><dd><q>structured JSON diagnostics, linear pipeline syntax, structural types, gradual typing, explicit effect system</q> Function pipelines over immutable values.</dd><dt>File extension .lom</dt><dd><q>hello.lom</q> </dd><dt>Maturity today</dt><dd><q>Language surface frozen since v1.0 (2026-09-02)</q> Version 1.0 or later, but a project of a few months; no documented use by others found, so rated early.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/lom-lang/lom/HEAD/Cargo.toml">Lom Cargo.toml</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>https://github.com/lom-lang/lom</q> Project organisation; no author is named.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/lom-lang/lom/HEAD/LANGUAGE_SPEC.md">Lom language specification</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Phase 2.4 adds a **gradual** type checker</q> </dd><dt>Immutable by default</dt><dd><q>`x` is immutable. Reassigning it makes the typechecker emit a **`MUT001` warning**</q> reassignment only gives a warning</dd><dt>Exhaustive matching</dt><dd><q>Non-exhaustive match is a compile-time **warning**</q> warning only</dd><dt>Effects in types</dt><dd><q>Pure functions (no `!`) cannot call effectful functions — `EFF001` warning.</q> violations only give a warning</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/lom-lang/lom/HEAD/docs/HANDOFF_PROMPT.md">lom-lang/lom docs/HANDOFF_PROMPT.md</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd><q>子智能体=执行者：读码供料、实施代码与用例</q> The maintainer role is an AI session that plans; its subagents write the code, the human decides direction.</dd></dl></li>
+        <li><a href="https://agentlanguages.dev/languages/lom.md">agentlanguages.dev: lom</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd><q>with LLM co-authorship throughout</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=lom">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

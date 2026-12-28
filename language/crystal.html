@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Crystal programming language (2014) – Nikaia</title>
+        <meta name="description" content="General-purpose, object-oriented compiled language with Ruby-inspired syntax and static type checking. 2014, by Ary Borenszweig, Juan Wajnerman, Brian Cardiff. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/crystal">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Crystal programming language (2014)">
+        <meta property="og:description" content="General-purpose, object-oriented compiled language with Ruby-inspired syntax and static type checking.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/crystal">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Crystal</h1>
+        <p>General-purpose, object-oriented compiled language with Ruby-inspired syntax and static type checking.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://crystal-lang.org">https://crystal-lang.org</a></dd><dt>Year</dt><dd>2014, first release</dd><dt>Created by</dt><dd>Ary Borenszweig, Juan Wajnerman, Brian Cardiff</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>object-oriented, concurrent</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>Official Crystal compiler (LLVM)</dd><dt>File extensions</dt><dd>.cr</dd><dt>Influenced by</dt><dd><a href="ruby">Ruby</a>, <a href="go">Go</a></dd><dt>Influence on</dt><dd><a href="civet">Civet</a>, <a href="iyi">iyi</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching (partly)</b>: Every case of a type has to be covered</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://crystal-lang.org/2014/06/19/crystal-0.1.0-released/">Crystal blog, 19 June 2014: Crystal 0.1.0 released</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>Yesterday we released the first official version of Crystal: 0.1.0.</q> The post is dated 19 June 2014.</dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Crystal_(programming_language)?oldid=1356825762">Wikipedia: Crystal (programming language)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>designed and developed by Ary Borenszweig, Juan Wajnerman, Brian Cardiff and more than 530 contributors</q> </dd><dt>Influenced by Ruby, Influenced by Go</dt><dd><q>Influenced by | Ruby, Go</q> </dd></dl></li>
+        <li><a href="https://crystal-lang.org">Crystal website</a>, read 2026-12-27
+        <dl><dt>Website</dt><dd><q>The Crystal Programming Language</q> </dd><dt>Description, Typing, Paradigm object-oriented, Influenced by Ruby</dt><dd><q>Crystal is a general-purpose, object-oriented programming language. With syntax inspired by Ruby, it’s a compiled language with static type-checking.</q> </dd><dt>Paradigm concurrent</dt><dd><q>Crystal uses green threads, called fibers, to achieve concurrency.</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Crystal">GitHub Linguist, languages.yml: Crystal</a>, read 2026-12-27
+        <dl><dt>File extension .cr</dt><dd><q>Crystal:...&quot;.cr&quot;</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/crystal-lang/crystal/master/README.md">Crystal README</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>Compile to efficient native code.</q> </dd></dl></li>
+        <li><a href="https://crystal-lang.org/reference/latest/guides/performance.html">Crystal reference: Performance</a>, read 2026-12-27
+        <dl><dt>Runtime overhead, Memory management, Memory safe</dt><dd><q>it puts more pressure on the Garbage Collector (GC) as it will later have to free that memory</q> </dd></dl></li>
+        <li><a href="https://crystal-lang.org/api/latest/Array.html">Crystal API: Array</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>Raises IndexError if index is out of range.</q> </dd></dl></li>
+        <li><a href="https://crystal-lang.org/reference/latest/syntax_and_semantics/unsafe.html">Crystal reference: Unsafe code</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>These parts of the language are considered unsafe: Code involving raw pointers</q> </dd></dl></li>
+        <li><a href="https://crystal-lang.org/2013/07/13/null-pointer-exception/">Crystal: Null Pointer Exception</a>, read 2026-12-27
+        <dl><dt>Null safe</dt><dd><q>Crystal doesn&#39;t allow you to have null pointer exceptions</q> </dd></dl></li>
+        <li><a href="https://crystal-lang.org/reference/latest/syntax_and_semantics/case.html">Crystal reference: case</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>in an exhaustive case, it is a compile-time error to omit any of the required in conditions.</q> Only case ... in; case ... when is not checked</dd></dl></li>
+        <li><a href="https://crystal-lang.org/reference/latest/syntax_and_semantics/operators.html">Crystal reference: Operators</a>, read 2026-12-27
+        <dl><dt>Integer overflow caught</dt><dd><q>raise an OverflowError exception when the resulting value is not representable in the result type</q> </dd></dl></li>
+        <li><a href="https://crystal-lang.org/used_in_prod/">Crystal in production</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Companies and individuals all over the world are using Crystal in production for projects of all kinds.</q> </dd></dl></li>
+        <li><a href="https://crystal-lang.org/blog/">Crystal blog</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Crystal 1.22.3</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=crystal">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

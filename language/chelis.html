@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Chelis programming language (2026) – Nikaia</title>
+        <meta name="description" content="Numerical language for code that agents write and people supervise, with named dimensions and precision in tensor types. 2026, by 2nd Set AI Corp.. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/chelis">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Chelis programming language (2026)">
+        <meta property="og:description" content="Numerical language for code that agents write and people supervise, with named dimensions and precision in tensor types.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/chelis">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Chelis</h1>
+        <p>Numerical language for code that agents write and people supervise, with named dimensions and precision in tensor types.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://chelis.ch/">https://chelis.ch/</a></dd><dt>Year</dt><dd>2026, first implementation</dd><dt>Created by</dt><dd>2nd Set AI Corp.</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Science &amp; arrays, For AI agents</dd><dt>Paradigms</dt><dd>functional, array</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>chelis (generates C)</dd><dt>File extensions</dt><dd>.ch, .dp</dd><dt>Influenced by</dt><dd><a href="dex">Dex</a>, <a href="futhark">Futhark</a>, <a href="rust">Rust</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Compile-time proofs (partly)</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/Chelis-Lang/chelis/HEAD/LICENSE">LICENSE, Chelis-Lang/chelis (GitHub)</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>Copyright (c) 2026 2nd Set AI Corp.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Chelis-Lang/chelis/HEAD/README.md">README.md, Chelis-Lang/chelis (GitHub)</a>, read 2026-12-27
+        <dl><dt>Description, Typing, Website, Paradigm array</dt><dd><q>Chelis is a numerical computing language for code that agents write and people supervise. Tensors carry named dimensions and precision in their type</q> </dd><dt>File extension .ch, File extension .dp</dt><dd><q>Surf (`.ch`) is the readable syntax; Deep (`.dp`) is the canonical form</q> </dd><dt>Compile-time proofs</dt><dd><q>`chelis prove` checks `@property` declarations with type checking, an SMT solver, or seeded sampling</q> Some properties are only sampled, not proven</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Chelis-Lang/chelis/HEAD/spec/00-context.md">spec/00-context.md, Chelis-Lang/chelis (GitHub)</a>, read 2026-12-27
+        <dl><dt>Paradigm functional, Influenced by Futhark</dt><dd><q>**Futhark** for purity-driven compilation</q> </dd><dt>Influenced by Dex</dt><dd><q>**Dex** for algebraic effects</q> </dd><dt>Influenced by Rust</dt><dd><q>**Rust** for explicitness and error-quality ambitions</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Chelis-Lang/chelis/HEAD/docs/book/src/types.md">docs/book/src/types.md, Chelis-Lang/chelis (GitHub)</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>An explicit `drop(x)` makes any later use of that owner an error.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Chelis-Lang/chelis/HEAD/docs/book/src/backends.md">docs/book/src/backends.md, Chelis-Lang/chelis (GitHub)</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>`chelis build` checks a program, emits C, and invokes the host&#39;s C compiler</q> </dd></dl></li>
+        <li><a href="https://chelis.ch/">Chelis</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>A negative index stops the program instead of reading from the end of the series.</q> Indexes are checked at run time</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Chelis-Lang/chelis/HEAD/docs/book/src/effects.md">docs/book/src/effects.md, Chelis-Lang/chelis (GitHub)</a>, read 2026-12-27
+        <dl><dt>Effects in types</dt><dd><q>Chelis tracks observable host work and resource requirements in function types.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Chelis-Lang/chelis/HEAD/docs/book/src/surf-reference.md">docs/book/src/surf-reference.md, Chelis-Lang/chelis (GitHub)</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>Matching must be exhaustive over the</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Chelis-Lang/chelis/HEAD/CHANGELOG.md">CHANGELOG.md, Chelis-Lang/chelis (GitHub)</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>BREAKING</q> Version 0.23 with frequent breaking changes</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=chelis">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

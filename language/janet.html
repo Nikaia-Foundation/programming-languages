@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Janet programming language (2018) – Nikaia</title>
+        <meta name="description" content="Small interpreted Lisp for system scripting and for embedding in other programs. 2018, by Calvin Rose. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/janet">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Janet programming language (2018)">
+        <meta property="og:description" content="Small interpreted Lisp for system scripting and for embedding in other programs.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/janet">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Janet</h1>
+        <p>Small interpreted Lisp for system scripting and for embedding in other programs.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://janet-lang.org">https://janet-lang.org</a></dd><dt>Year</dt><dd>2018, first implementation</dd><dt>Created by</dt><dd>Calvin Rose</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose, Shell &amp; scripting</dd><dt>Paradigms</dt><dd>imperative, functional</dd><dt>Typing</dt><dd>dynamic</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>Janet</dd><dt>File extensions</dt><dd>.janet</dd><dt>Influenced by</dt><dd><a href="lisp">Lisp</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>No data races (partly)</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Immutable by default (partly)</b>: A value changes only where marked</li>
+        <li><b>Sandboxed (partly)</b>: No access to files or network unless granted</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://pldb.io/concepts/janet.html">Janet - PLDB, a programming language database</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>Janet is a programming language created in 2018 by Calvin Rose.</q> Secondary source; the first dated entry in the project changelog is 0.3.0 of 26 January 2019.</dd></dl></li>
+        <li><a href="https://liberapay.com/bakpakin">Calvin Rose (bakpakin) - Liberapay profile</a>, read 2026-12-27
+        <dl><dt>Creator, Description, Influenced by Lisp</dt><dd><q>Primary author of the Janet Programming Language ... Janet is a small, interpreted Lisp</q> Janet is a member of the Lisp family.</dd></dl></li>
+        <li><a href="https://janet-lang.org">Janet language website</a>, read 2026-12-27
+        <dl><dt>Website, Paradigm functional, Paradigm imperative</dt><dd><q>Janet is a functional and imperative programming language</q> </dd><dt>Description</dt><dd><q>Janet makes a good system scripting language, or a language to embed in other programs</q> </dd><dt>Typing</dt><dd><q>dynamic systems, and other domains where dynamic languages shine</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Janet">Linguist languages.yml: Janet (GitHub)</a>, read 2026-12-27
+        <dl><dt>File extension .janet</dt><dd><q>.janet</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/janet-lang/janet/master/README.md">Janet README</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>It is about the same speed as most interpreted languages without a JIT compiler.</q> </dd><dt>Memory management, Memory safe</dt><dd><q>Garbage collection</q> </dd></dl></li>
+        <li><a href="https://janet-lang.org/docs/data_structures/arrays.html">Janet documentation: Arrays</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>in will require an index within bounds and will throw an error otherwise.</q> Bounds checks plus garbage collection; the FFI is outside this.</dd></dl></li>
+        <li><a href="https://janet-lang.org/docs/threads.html">Janet documentation: Multithreading</a>, read 2026-12-27
+        <dl><dt>No data races</dt><dd><q>For the most part, Janet values are not shared between threads.</q> Native code can still share memory between threads.</dd></dl></li>
+        <li><a href="https://janet-lang.org/docs/bindings.html">Janet documentation: Bindings</a>, read 2026-12-27
+        <dl><dt>Immutable by default</dt><dd><q>Bindings created with def have lexical scoping and are constant; they cannot be changed after definition.</q> def bindings are constant; var, arrays and tables are mutable.</dd></dl></li>
+        <li><a href="https://janet-lang.org/api/misc.html">Janet API: sandbox</a>, read 2026-12-27
+        <dl><dt>Sandboxed</dt><dd><q>Disable feature sets to prevent the interpreter from using certain system resources. Once a feature is disabled, there is no way to re-enable it.</q> Opt-in: everything is allowed until sandbox is called.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/janet-lang/janet/HEAD/CHANGELOG.md">Janet changelog</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>1.43.1 - 2026-11-22</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=janet">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

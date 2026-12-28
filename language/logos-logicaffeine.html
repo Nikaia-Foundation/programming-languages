@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>LOGOS (Logicaffeine) programming language (2026) – Nikaia</title>
+        <meta name="description" content="Language whose programs are English sentences; they compile to programs or to formulas of first-order logic. 2026, by Tristen Harr. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/logos-logicaffeine">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="LOGOS (Logicaffeine) programming language (2026)">
+        <meta property="og:description" content="Language whose programs are English sentences; they compile to programs or to formulas of first-order logic.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/logos-logicaffeine">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>LOGOS (Logicaffeine)</h1>
+        <p>Language whose programs are English sentences; they compile to programs or to formulas of first-order logic.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://logicaffeine.com">https://logicaffeine.com</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Tristen Harr</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>Partly made with AI (36 % of commits)</dd><dt>Used for</dt><dd>General purpose, Proof &amp; verification</dd><dt>Paradigms</dt><dd>imperative, logic</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>Interpreter, bytecode VM with JIT, and compiler through Rust</dd><dt>Not to be confused</dt><dd>Not the scripting language Logos with result objects, and not Logo.</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>No data races</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/Brahmastra-Labs/logicaffeine/HEAD/CHANGELOG.md">CHANGELOG.md, Brahmastra-Labs/logicaffeine (GitHub)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>## [0.5.5] - 2026-01-01</q> Oldest version in the changelog</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Brahmastra-Labs/logicaffeine/HEAD/Cargo.toml">Cargo.toml, Brahmastra-Labs/logicaffeine (GitHub)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Tristen Harr</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Brahmastra-Labs/logicaffeine/HEAD/README.md">README.md, Brahmastra-Labs/logicaffeine (GitHub)</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>You write English; it emits a formal artifact.</q> </dd><dt>Runtime overhead</dt><dd><q>or Rust, C, WASM and RISC-V ahead of time</q> For programs compiled ahead of time</dd><dt>In development, Maturity today</dt><dd><q>the language surface is still settling and may change.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Brahmastra-Labs/logicaffeine/HEAD/docs/imperative-mode.md">docs/imperative-mode.md, Brahmastra-Labs/logicaffeine (GitHub)</a>, read 2026-12-27
+        <dl><dt>Typing, Paradigm imperative</dt><dd><q>Imperative LOGOS is a statically-typed programming language written in</q> </dd><dt>Exhaustive matching</dt><dd><q>matches enum variants with exhaustiveness checking.</q> </dd></dl></li>
+        <li><a href="https://logicaffeine.com/guide">LOGOS language guide (logicaffeine.com)</a>, read 2026-12-27
+        <dl><dt>Paradigm logic</dt><dd><q>Logic Mode</q> </dd><dt>Memory management, Website, Memory safe</dt><dd><q>LOGOS provides memory safety through an ownership system expressed in natural English.</q> </dd><dt>No data races</dt><dd><q>One owner at a time is why data races are unrepresentable.</q> </dd><dt>Integer overflow caught</dt><dd><q>When Int arithmetic exceeds 64 bits, LOGOS promotes the result automatically instead of wrapping or crashing.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/codetesla51/logos/HEAD/README.md">README.md, codetesla51/logos (GitHub)</a>, read 2026-12-27
+        <dl><dt>Not to be confused</dt><dd><q>is a scripting language built for clarity</q> </dd></dl></li>
+        <li><a href="https://github.com/Brahmastra-Labs/logicaffeine">Commit history of Brahmastra-Labs/logicaffeine</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 118 of 325 commits (last 12 months: 117 of 324) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=logos-logicaffeine">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

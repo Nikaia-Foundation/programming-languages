@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Vera programming language (2026) – Nikaia</title>
+        <meta name="description" content="Language meant to be written by language models: every function states contracts and effects, and a solver checks them. 2026, by Alasdair Allan. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/vera">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Vera programming language (2026)">
+        <meta property="og:description" content="Language meant to be written by language models: every function states contracts and effects, and a solver checks them.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/vera">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Vera</h1>
+        <p>Language meant to be written by language models: every function states contracts and effects, and a solver checks them.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://veralang.dev">https://veralang.dev</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Alasdair Allan</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>Mostly made with AI (95 % of commits)</dd><dt>Used for</dt><dd>For AI agents, General purpose, Proof &amp; verification</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Bytecode VM, like Java</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>Compiler to WebAssembly</dd><dt>File extensions</dt><dd>.vera</dd><dt>Not to be confused</dt><dd>Not the older, unrelated language that the Vim editor already knows as &quot;vera&quot;.</dd><dt>Influenced by</dt><dd><a href="eiffel">Eiffel</a>, <a href="dafny">Dafny</a>, <a href="koka">Koka</a>, <a href="fstar">F*</a>, <a href="idris">Idris</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Compile-time proofs (partly)</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Termination checked (partly)</b>: The compiler shows that functions end</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/aallan/vera/HEAD/CHANGELOG.md">Vera changelog</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>## [0.0.1] - 2026-02-23</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/aallan/vera/HEAD/README.md">Vera README</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Copyright &amp;copy; 2026 Alasdair Allan</q> </dd><dt>Description</dt><dd><q>is a programming language designed for large language models to write.</q> </dd><dt>Description, Compile-time proofs</dt><dd><q>adds contract verification with Z3</q> contracts the solver cannot decide become run-time checks</dd><dt>Compile-time proofs</dt><dd><q>contracts Z3 cannot decide become Tier 3 runtime checks</q> </dd><dt>Not to be confused</dt><dd><q>because Vim has used `vera` for an unrelated language since 2005</q> </dd><dt>Termination checked</dt><dd><q>Recursive functions need a `decreases()` clause, or `Diverge` in their effect row if they may not terminate</q> functions marked Diverge may run forever</dd></dl></li>
+        <li><a href="https://veralang.dev">Vera website (Alasdair Allan)</a>, read 2026-12-27
+        <dl><dt>Website</dt><dd><q>© 2026 Alasdair Allan</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/aallan/vera/HEAD/spec/00-introduction.md">Vera specification, introduction</a>, read 2026-12-27
+        <dl><dt>Typing, Paradigm functional, Effects in types, Contracts</dt><dd><q>Vera is a statically typed, purely functional programming language that compiles to WebAssembly. It has algebraic effects, full contracts, and refinement types.</q> </dd><dt>Influenced by Eiffel</dt><dd><q>Vera&#39;s mandatory contract syntax is a direct descendant of this tradition.</q> the tradition named in this passage is Eiffel</dd><dt>Influenced by Dafny</dt><dd><q>Vera&#39;s contract system is directly inspired by Dafny&#39;s approach</q> </dd><dt>Influenced by Koka</dt><dd><q>Vera&#39;s effect system follows Koka&#39;s model of declared effects</q> </dd><dt>Influenced by F*</dt><dd><q>combination of refinement types with effect tracking</q> </dd><dt>Influenced by Idris</dt><dd><q>Idris&#39;s approach to ensuring programs terminate</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/aallan/vera/HEAD/SKILL.md">Vera language reference (SKILL.md)</a>, read 2026-12-27
+        <dl><dt>File extension .vera</dt><dd><q>Vera code (.vera files)</q> </dd><dt>Memory management</dt><dd><q>Memory is managed automatically by a conservative mark-sweep garbage collector; there is no manual allocation or deallocation.</q> </dd><dt>Exhaustive matching</dt><dd><q>Match must be exhaustive.</q> </dd><dt>Integer overflow caught</dt><dd><q>trap on overflow</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/aallan/vera/HEAD/DESIGN.md">Vera design notes</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>`vera run` uses wasmtime</q> WebAssembly is compiled ahead and run by wasmtime, a JIT</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/aallan/vera/HEAD/spec/11-compilation.md">Vera specification, compilation</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>compiles to a bounds-checked element load</q> memory itself is garbage collected</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/aallan/vera/HEAD/spec/02-types.md">Vera specification, types</a>, read 2026-12-27
+        <dl><dt>Immutable by default</dt><dd><q>ADTs are immutable: there is no way to modify a value after construction.</q> </dd></dl></li>
+        <li><a href="https://pypi.org/pypi/veralang/json">veralang on PyPI</a>, read 2026-12-27
+        <dl><dt>In development, Maturity today</dt><dd><q>Development Status :: 2 - Pre-Alpha</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/aallan/vera/HEAD/HISTORY.md">aallan/vera HISTORY.md</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd><q>The compiler was built by a single developer working with Claude Code</q> </dd></dl></li>
+        <li><a href="https://github.com/aallan/vera">Commit history of aallan/vera</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 2,592 of 2,709 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=vera">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

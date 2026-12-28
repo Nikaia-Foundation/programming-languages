@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>NanoLang programming language (2025) – Nikaia</title>
+        <meta name="description" content="Small statically typed language meant for machines to write and people to read; compiles to C or to bytecode for its own VM. 2025, by Jordan Hubbard. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/nanolang">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="NanoLang programming language (2025)">
+        <meta property="og:description" content="Small statically typed language meant for machines to write and people to read; compiles to C or to bytecode for its own VM.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/nanolang">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>NanoLang</h1>
+        <p>Small statically typed language meant for machines to write and people to read; compiles to C or to bytecode for its own VM.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://jordanhubbard.github.io/nanolang">https://jordanhubbard.github.io/nanolang</a></dd><dt>Year</dt><dd>2025, first release</dd><dt>Created by</dt><dd>Jordan Hubbard</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained</dd><dt>Use of AI</dt><dd>Partly made with AI (11 % of commits)</dd><dt>Used for</dt><dd>For AI agents, General purpose</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>NanoLang compiler (C output)</dd><dt>File extensions</dt><dd>.nano</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Exhaustive matching (partly)</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Effects in types (partly)</b>: A signature shows side effects</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/jordanhubbard/nanolang/HEAD/CHANGELOG.md">NanoLang changelog</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>## [3.0.0] - 2025-12</q> Agentlanguages.dev lists the project from September 2025.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/jordanhubbard/nanolang/HEAD/README.md">NanoLang README</a>, read 2026-12-27
+        <dl><dt>Creator, Website</dt><dd><q>jordanhubbard/nanolang</q> Repository of Jordan Hubbard.</dd><dt>Description</dt><dd><q>**I am a programming language designed for machines to write and humans to read.** ... I can transpile to C or run verified NanoISA bytecode in NanoVM.</q> </dd><dt>Memory management, Runtime overhead</dt><dd><q>I use reference counting so you never call `free()`. ... C remains my production native path.</q> </dd><dt>Effects in types</dt><dd><q>I support typed, resumable effects with `effect`, `perform`, and `handle`.</q> only effects the program declares itself</dd><dt>File extension .nano</dt><dd><q>hello.nano</q> </dd><dt>Maturity today</dt><dd><q>NanoLang has been used in production by exactly one person, who also wrote it</q> Hobby project by its own account</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/jordanhubbard/nanolang/HEAD/docs/SPECIFICATION.md">NanoLang specification</a>, read 2026-12-27
+        <dl><dt>Description, Typing</dt><dd><q>I am a minimal, statically-typed programming language.</q> </dd><dt>Paradigm imperative, Immutable by default</dt><dd><q>I make variables immutable by default. You must use `mut` to declare a mutable variable.</q> </dd><dt>Exhaustive matching</dt><dd><q>Every value and statement match is statically total.</q> specification requires it; the README speaks of warnings</dd></dl></li>
+        <li><a href="https://github.com/jordanhubbard/nanolang">Commit history of jordanhubbard/nanolang</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 822 of 7,460 commits (last 12 months: 802 of 6,689) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=nanolang">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

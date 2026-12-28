@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>LLVM IR programming language (2003) – Nikaia</title>
+        <meta name="description" content="Low-level, typed code representation in static single assignment form, used throughout the LLVM compiler. 2003, by Chris Lattner, Vikram Adve. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/llvm-ir">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="LLVM IR programming language (2003)">
+        <meta property="og:description" content="Low-level, typed code representation in static single assignment form, used throughout the LLVM compiler.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/llvm-ir">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>LLVM IR</h1>
+        <p>Low-level, typed code representation in static single assignment form, used throughout the LLVM compiler.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://llvm.org/docs/LangRef.html">https://llvm.org/docs/LangRef.html</a></dd><dt>Year</dt><dd>2003, first release</dd><dt>Created by</dt><dd>Chris Lattner, Vikram Adve</dd><dt>Maturity today</dt><dd>Established, Research language</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Assembly &amp; IR</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Zero, like C</dd><dt>Memory management</dt><dd>Manual</dd><dt>Implementation described</dt><dd>LLVM</dd><dt>File extensions</dt><dd>.ll</dd><dt>Influence on</dt><dd><a href="mlir">MLIR</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://releases.llvm.org/1.0/docs/ReleaseNotes.html">LLVM 1.0 Release Notes (LLVM Project)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>This is the first public release of the LLVM compiler infrastructure. ... Dec 8 00:30:50 CST 2003</q> Lattner&#39;s thesis describing the design is dated December 2002.</dd></dl></li>
+        <li><a href="https://llvm.org/pubs/2004-01-30-CGO-LLVM.html">LLVM: A Compilation Framework for Lifelong Program Analysis &amp; Transformation (Lattner, Adve, CGO 2004)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Chris Lattner and Vikram Adve</q> </dd></dl></li>
+        <li><a href="https://llvm.org/docs/LangRef.html">LLVM Language Reference Manual (LLVM Project)</a>, read 2026-12-27
+        <dl><dt>Website, Description</dt><dd><q>reference manual for the LLVM assembly language. LLVM is a Static Single Assignment (SSA) based representation that provides type safety, low-level operations</q> </dd><dt>Description</dt><dd><q>It is the common code representation used throughout all phases of the LLVM compilation strategy.</q> </dd><dt>File extension .ll</dt><dd><q>They are important for keeping .ll files readable</q> </dd><dt>Runtime overhead, Memory management</dt><dd><q>It is undefined behavior to access an allocated object that isn&#39;t alive</q> </dd><dt>Memory management</dt><dd><q>a memory-deallocation function like free</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/LLVM?oldid=1393412253">LLVM (Wikipedia)</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>strongly typed reduced instruction set computer (RISC) instruction set</q> Every IR value carries a type fixed in the program text (see the Language Reference).</dd></dl></li>
+        <li><a href="https://llvm.org/docs/CommandGuide/llc.html">llc - LLVM static compiler</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>The llc command compiles LLVM source inputs into assembly language for a specified architecture.</q> </dd></dl></li>
+        <li><a href="https://llvm.org/docs/GarbageCollection.html">Garbage Collection with LLVM</a>, read 2026-12-27
+        <dl><dt>Runtime overhead, Memory management</dt><dd><q>Note that LLVM itself does not provide a garbage collector. You must provide your own.</q> </dd></dl></li>
+        <li><a href="https://llvm.org/">LLVM: official site</a>, read 2026-12-27
+        <dl><dt>Research language</dt><dd><q>LLVM began as a research project at the University of Illinois</q> About LLVM as a whole; origin only.</dd><dt>Maturity today</dt><dd><q>23.1.8: Dec 2026</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/LLVM?oldid=1393412253?oldid=1393412253">LLVM (Wikipedia)</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Widespread interest in LLVM has led to several efforts to develop new frontends for many other languages, including Ada, D, Delphi, Fortran, Haskell, Julia, Rust, Swift, and others.</q> The common code form of the LLVM compilers</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=llvm-ir">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

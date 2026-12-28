@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Cadence programming language (2020) – Nikaia</title>
+        <meta name="description" content="Resource-oriented language for smart contracts on the Flow blockchain. 2020, by Flow Foundation. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/cadence">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Cadence programming language (2020)">
+        <meta property="og:description" content="Resource-oriented language for smart contracts on the Flow blockchain.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/cadence">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Cadence</h1>
+        <p>Resource-oriented language for smart contracts on the Flow blockchain.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://cadence-lang.org">https://cadence-lang.org</a></dd><dt>Year</dt><dd>2020, announcement</dd><dt>Created by</dt><dd>Flow Foundation</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>Small part made with AI (under 1 % of commits)</dd><dt>Used for</dt><dd>Smart contracts</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Implementation described</dt><dd>cadence (interpreter and VM)</dd><dt>File extensions</dt><dd>.cdc</dd><dt>Influenced by</dt><dd><a href="swift">Swift</a>, <a href="kotlin">Kotlin</a>, <a href="typescript">TypeScript</a>, <a href="rust">Rust</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Effects in types (partly)</b>: A signature shows side effects</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://cadence-lang.org/docs/language/control-flow">Cadence documentation: Control flow</a>, read 2026-12-27
+        <dl><dt>Paradigm imperative</dt><dd><q>The following sections describe looping statements.</q> </dd></dl></li>
+        <li><a href="https://flow.com/post/resources-programming-ownership">Flow: Resource-oriented programming</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>March 5, 2020 ... Introducing Cadence, the first high-level resource-oriented programming language</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/onflow/cadence/HEAD/NOTICE">NOTICE, onflow/cadence (GitHub)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>This product includes software developed at the Flow Foundation</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/onflow/cadence/HEAD/README.md">README.md, onflow/cadence (GitHub)</a>, read 2026-12-27
+        <dl><dt>Description, Website</dt><dd><q>Cadence is the resource-oriented smart contract programming language used on the [Flow network]</q> </dd><dt>Maturity today</dt><dd><q>**Status:** Cadence 1.0, current release</q> </dd><dt>Maturity today</dt><dd><q>Flow powers NBA Top Shot, NFL All Day, Disney Pinnacle</q> </dd></dl></li>
+        <li><a href="https://cadence-lang.org/docs/">Cadence documentation</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Cadence is type-safe and has a strong static type system</q> </dd></dl></li>
+        <li><a href="https://cadence-lang.org/docs/language/">Cadence documentation: Language reference</a>, read 2026-12-27
+        <dl><dt>Influenced by Swift, Influenced by Kotlin, Influenced by TypeScript, Influenced by Rust</dt><dd><q>Much of the language&#39;s syntax is inspired by Swift, Kotlin, and TypeScript. ... Resources are based on linear types which were popularized by Rust.</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Cadence">GitHub Linguist: languages.yml, Cadence</a>, read 2026-12-27
+        <dl><dt>File extension .cdc</dt><dd><q>- &quot;.cdc&quot;</q> </dd></dl></li>
+        <li><a href="https://cadence-lang.org/docs/language/pre-and-post-conditions">Cadence documentation: Pre- and post-conditions</a>, read 2026-12-27
+        <dl><dt>Contracts</dt><dd><q>Functions may have pre-conditions and may have post-conditions.</q> </dd></dl></li>
+        <li><a href="https://cadence-lang.org/docs/language/operators/arithmetic-logical-operators">Cadence documentation: Arithmetic operators</a>, read 2026-12-27
+        <dl><dt>Integer overflow caught</dt><dd><q>do not cause values to overflow or underflow - the program will abort with a fatal overflow error.</q> </dd></dl></li>
+        <li><a href="https://cadence-lang.org/docs/language/values-and-types/anystruct-anyresource-opts-never">Cadence documentation: Optionals</a>, read 2026-12-27
+        <dl><dt>Null safe</dt><dd><q>Optionals are values which can represent the absence of a value. ... Invalid: Declare a constant with a non-optional integer type `Int`,</q> </dd></dl></li>
+        <li><a href="https://cadence-lang.org/docs/language/functions">Cadence documentation: Functions</a>, read 2026-12-27
+        <dl><dt>Effects in types</dt><dd><q>Functions can be annotated as view to indicate that they do not modify any external state or any account state.</q> Only an optional view marker</dd></dl></li>
+        <li><a href="https://github.com/onflow/cadence">Commit history of onflow/cadence</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 77 of 14,187 commits (last 12 months: 59 of 902) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=cadence">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

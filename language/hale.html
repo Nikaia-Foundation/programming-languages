@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Hale programming language (2026) – Nikaia</title>
+        <meta name="description" content="Compiled systems and service language with arena memory, actor-like components, typed message channels and compile-time claims. 2026, by the Hale authors. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/hale">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Hale programming language (2026)">
+        <meta property="og:description" content="Compiled systems and service language with arena memory, actor-like components, typed message channels and compile-time claims.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/hale">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Hale</h1>
+        <p>Compiled systems and service language with arena memory, actor-like components, typed message channels and compile-time claims.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://hale-lang.org">https://hale-lang.org</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>the Hale authors</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>Partly made with AI (24 % of commits)</dd><dt>Used for</dt><dd>General purpose, Assembly &amp; IR, For AI agents</dd><dt>Paradigms</dt><dd>concurrent, imperative</dd><dt>Typing</dt><dd>static</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>Hale compiler (LLVM)</dd><dt>File extensions</dt><dd>.hl</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Errors must be handled</b>: An ignored failure is a compile error</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Termination checked (partly)</b>: The compiler shows that functions end</li>
+        <li><b>Effects in types (partly)</b>: A signature shows side effects</li>
+        <li><b>No deadlocks (partly)</b>: Ruled out by the design of the language</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://agentlanguages.dev/languages/hale.md">Hale (agentlanguages.dev)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>First seen ... May 2026</q> Third-party date; the project changelog lists the first release v0.8.0 without a date.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/hale-lang/hale/HEAD/Cargo.toml">Hale Cargo.toml</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>authors = [&quot;the Hale authors&quot;]</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/hale-lang/hale/HEAD/README.md">Hale README</a>, read 2026-12-27
+        <dl><dt>Website, File extension .hl</dt><dd><q>Hale is a general-purpose programming language ... Save the following as `worker.hl`</q> </dd><dt>In development</dt><dd><q>Hale is [pre-1.0](./STABILITY.md). Any release can break language or standard library compatibility without a deprecation period.</q> </dd><dt>Maturity today</dt><dd><q>Any release can break language or standard library compatibility without a deprecation period.</q> Pre-1.0.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/hale-lang/hale/HEAD/docs/src/introduction.md">Hale documentation: introduction</a>, read 2026-12-27
+        <dl><dt>Description, Paradigm concurrent</dt><dd><q>Hale is an LLVM-compiled systems and service programming language designed around **hierarchical arena ownership**, **actor-like components (`locus`)**, **typed message channels (`topic`)**, and **compile-time architectural verification (`claims`)**.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/hale-lang/hale/HEAD/docs/src/basics/control-flow.md">Hale documentation: control flow</a>, read 2026-12-27
+        <dl><dt>Paradigm imperative, Exhaustive matching</dt><dd><q>`while` loops, and `for` range/collection loops ... Every `match` is checked for exhaustiveness at compile time.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/hale-lang/hale/HEAD/docs/src/basics/values.md">Hale documentation: values</a>, read 2026-12-27
+        <dl><dt>Typing, Immutable by default</dt><dd><q>Hale is a statically typed systems language where local bindings are immutable by default</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/hale-lang/hale/HEAD/docs/src/basics/fallible.md">Hale documentation: fallible functions</a>, read 2026-12-27
+        <dl><dt>Errors must be handled</dt><dd><q>Every call to a `fallible(E)` function must be followed immediately by an `or` clause.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/hale-lang/hale/HEAD/docs/src/systems/memory.md">Hale documentation: memory</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>Hale manages memory through hierarchical region allocation rather than garbage collection or compile-time borrow checking.</q> Regions released with their owning component.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/hale-lang/hale/HEAD/docs/src/effects.md">Hale documentation: effects</a>, read 2026-12-27
+        <dl><dt>Effects in types</dt><dd><q>Effect contracts are opt-in and have zero runtime cost.</q> only where an effect contract is declared</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/hale-lang/hale/HEAD/docs/src/claims.md">Hale documentation: claims</a>, read 2026-12-27
+        <dl><dt>Termination checked, No deadlocks</dt><dd><q>`require terminates(all G);`&lt;br&gt;`require deadlock_free(all G);`</q> only where the program states the claim</dd></dl></li>
+        <li><a href="https://github.com/hale-lang/hale">Commit history of hale-lang/hale</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 1,858 of 7,461 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=hale">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

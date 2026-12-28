@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Common Expression Language (2018) – Nikaia</title>
+        <meta name="description" content="Non-Turing-complete expression language that applications embed for policy and validation rules. 2018, by Google. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/cel">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Common Expression Language (2018)">
+        <meta property="og:description" content="Non-Turing-complete expression language that applications embed for policy and validation rules.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/cel">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Common Expression Language</h1>
+        <p>Non-Turing-complete expression language that applications embed for policy and validation rules.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://cel.dev/">https://cel.dev/</a></dd><dt>Year</dt><dd>2018, first release</dd><dt>Created by</dt><dd>Google</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Configuration &amp; formats</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>gradual</dd><dt>Implementation described</dt><dd>cel-go</dd><dt>Also called</dt><dd>CEL</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Termination checked</b>: The compiler shows that functions end</li>
+        <li><b>Sandboxed</b>: No access to files or network unless granted</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://proxy.golang.org/github.com/google/cel-spec/@v/v0.0.1.info">cel-spec v0.0.1, Go module proxy</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>&quot;Version&quot;:&quot;v0.0.1&quot;,&quot;Time&quot;:&quot;2018-01-09T01:34:59Z&quot;</q> </dd></dl></li>
+        <li><a href="https://cel.dev/">CEL website (Google)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>common syntax across multiple Google and external systems</q> The specification is published in Google&#39;s own repository, google/cel-spec.</dd><dt>Description</dt><dd><q>CEL is designed to be embedded in an application ... Non-Turing complete ... Use CEL for things like list filters for API calls, validation constraints on protocol buffers, and authorization rules</q> </dd><dt>Website, Sandboxed</dt><dd><q>Non-Turing complete, and only accesses data provided by the host application.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/google/cel-spec/HEAD/README.md">CEL specification README (Google)</a>, read 2026-12-27
+        <dl><dt>Also CEL</dt><dd><q>The Common Expression Language (CEL) implements common semantics for expression evaluation</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/google/cel-spec/HEAD/doc/langdef.md">CEL language definition (Google)</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>**gradually-typed:** an optional type-checking phase before runtime</q> </dd><dt>Paradigm functional</dt><dd><q>**side-effect-free:** a CEL program only computes an output from its inputs</q> </dd><dt>Memory safe</dt><dd><q>**memory-safe:** programs cannot access unrelated memory</q> </dd><dt>Termination checked</dt><dd><q>**terminating:** CEL programs cannot loop forever;</q> </dd><dt>Integer overflow caught</dt><dd><q>Arithmetic operations raise an error when the results exceed the range of the integer type</q> </dd></dl></li>
+        <li><a href="https://kubernetes.io/docs/reference/using-api/cel/">Kubernetes documentation</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>The Common Expression Language (CEL) is used in the Kubernetes API to declare validation rules, policy rules, and other constraints</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=cel">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

@@ -162,10 +162,20 @@ footer a { margin-right: 16px; display: inline-block; padding-block: 4px; }
 .text address { font-style: normal; }
 .text ul { padding-left: 20px; }
 .text li { margin-bottom: 6px; overflow-wrap: anywhere; }
+.facts { display: grid; grid-template-columns: max-content minmax(0, 1fr); gap: 8px 24px; margin-block: 24px; }
+.facts dt { color: var(--muted); }
+.facts dd { margin: 0; overflow-wrap: anywhere; }
+.sources { padding-left: 24px; }
+.text .sources li { margin-bottom: 20px; }
+.sources dl { margin: 4px 0 0; font-size: 15px; }
+.sources dt { color: var(--muted); }
+.sources dd { margin: 0 0 8px; }
 .letters { display: flex; flex-wrap: wrap; gap: 4px; }
 .letters a { padding: 8px 10px; }
 
 @media (max-width: 480px) {
+  .facts { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .facts dd { margin-bottom: 10px; }
   .bar .wide { display: none; }
   .bar div { gap: 14px; }
 }

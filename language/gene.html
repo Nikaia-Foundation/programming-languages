@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Gene programming language (2026) – Nikaia</title>
+        <meta name="description" content="Gradually typed language implemented in Nim that combines Lisp-like expressions with records, object messages, protocols and tasks. 2026, by Guoliang Cao. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/gene">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Gene programming language (2026)">
+        <meta property="og:description" content="Gradually typed language implemented in Nim that combines Lisp-like expressions with records, object messages, protocols and tasks.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/gene">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Gene</h1>
+        <p>Gradually typed language implemented in Nim that combines Lisp-like expressions with records, object messages, protocols and tasks.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/gene-lang/gene">https://github.com/gene-lang/gene</a></dd><dt>Year</dt><dd>2026, first publication</dd><dt>Created by</dt><dd>Guoliang Cao</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>Partly made with AI (38 % of commits)</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>functional, object-oriented, concurrent</dd><dt>Typing</dt><dd>gradual</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Implementation described</dt><dd>Virtual machine written in Nim</dd><dt>File extensions</dt><dd>.gene</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Errors must be handled (partly)</b>: An ignored failure is a compile error</li>
+        <li><b>Exhaustive matching (partly)</b>: Every case of a type has to be covered</li>
+        <li><b>Structured concurrency (partly)</b>: A task cannot outlive the scope that started it</li>
+        <li><b>Sandboxed (partly)</b>: No access to files or network unless granted</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/gene-lang/gene/HEAD/README.md">Gene README</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>© 2026 Guoliang Cao</q> Licence year; earlier prototypes exist.</dd><dt>Description, Website, Typing, Paradigm functional, Paradigm object-oriented</dt><dd><q>Gene is a general-purpose, gradually typed language implemented in Nim. It combines Lisp-like expressions with records, object messages, protocols</q> </dd><dt>In development</dt><dd><q>Gene is under active development.</q> </dd><dt>Maturity today</dt><dd><q>Gene is under active development. The VM and a checked browser subset work; APIs are still evolving.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/gene-lang/gene/HEAD/docs/book/overview.md">Gene book: overview</a>, read 2026-12-27
+        <dl><dt>File extension .gene</dt><dd><q>gene run todos.gene</q> </dd><dt>Runtime overhead</dt><dd><q>Programs run on Gene&#39;s virtual machine</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/gene-lang/gene/HEAD/docs/book/concurrency.md">Gene book: concurrency</a>, read 2026-12-27
+        <dl><dt>Structured concurrency, Paradigm concurrent</dt><dd><q>So no task outlives the scope that started it, unless it was started detached on purpose.</q> Detached tasks are an explicit exception.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/gene-lang/gene/HEAD/docs/book/control_flow.md">Gene book: control flow</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>match is not exhaustive; add else, a binding arm, or ^!exhaustive</q> Can be switched off per match.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/gene-lang/gene/HEAD/docs/book/errors.md">Gene book: errors</a>, read 2026-12-27
+        <dl><dt>Errors must be handled</dt><dd><q>By default, error rows are checked at run time</q> Only strict mode rejects undeclared errors before the program runs.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/gene-lang/gene/HEAD/docs/book/native.md">Gene book: native code</a>, read 2026-12-27
+        <dl><dt>Sandboxed</dt><dd><q>The sandbox loader is what limits untrusted code.</q> Only for modules loaded that way; native libraries are not contained.</dd></dl></li>
+        <li><a href="https://github.com/gene-lang/gene">Commit history of gene-lang/gene</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 709 of 1,825 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=gene">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>DTrace programming language (2004) – Nikaia</title>
+        <meta name="description" content="The D scripting language of the DTrace tool, which traces the operating system kernel and running programs. 2004, by Sun Microsystems (Bryan Cantrill, Mike Shapiro, Adam Leventhal). Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/dtrace">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="DTrace programming language (2004)">
+        <meta property="og:description" content="The D scripting language of the DTrace tool, which traces the operating system kernel and running programs.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/dtrace">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>DTrace</h1>
+        <p>The D scripting language of the DTrace tool, which traces the operating system kernel and running programs.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://dtrace.org/">https://dtrace.org/</a></dd><dt>Year</dt><dd>2004, first publication</dd><dt>Created by</dt><dd>Sun Microsystems (Bryan Cantrill, Mike Shapiro, Adam Leventhal)</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Assembly &amp; IR, Shell &amp; scripting</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Implementation described</dt><dd>DTrace compiler and in-kernel execution</dd><dt>File extensions</dt><dd>.d</dd><dt>Also called</dt><dd>D</dd><dt>Not to be confused</dt><dd>Not the general-purpose language D from dlang.org</dd><dt>Influenced by</dt><dd><a href="c">C</a>, <a href="awk">AWK</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://www.usenix.org/conference/2004-usenix-annual-technical-conference/dynamic-instrumentation-production-systems">Dynamic Instrumentation of Production Systems, USENIX 2004</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>year = {2004}</q> Paper that describes the language; released with Solaris 10 in 2005</dd></dl></li>
+        <li><a href="https://dtrace.org/about/">About DTrace</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Bryan Cantrill and Adam Leventhal, who with Mike Shapiro invented and developed DTrace at Sun Microsystems</q> </dd><dt>Description, Influenced by C, Influenced by AWK, Website, Also D</dt><dd><q>DTrace provides a language, ‘D’, for writing DTrace scripts and one-liners. The language is like C and awk</q> </dd><dt>Description</dt><dd><q>DTrace instruments all software. Not just user-level software, including applications, databases and webservers, but also the operating system kernel</q> </dd><dt>Maturity today</dt><dd><q>included by default with various operating systems, including Solaris, Mac OS X and FreeBSD</q> </dd></dl></li>
+        <li><a href="https://illumos.org/books/dtrace/chp-intro.html">Introduction, Dynamic Tracing Guide</a>, read 2026-12-27
+        <dl><dt>Not to be confused</dt><dd><q>DTrace&#39;s D programming language is very similar to C. Indeed, D is derived from a large subset of C combined with a special set of functions and variables to help make tracing easy.</q> The other D is the general-purpose language of dlang.org</dd><dt>Runtime overhead</dt><dd><q>DTrace D programs are compiled into a safe intermediate form that is used for execution when your probes fire.</q> illumos implementation</dd><dt>Memory safe</dt><dd><q>handles any run-time errors that might occur during your D program&#39;s execution, including dividing by zero, dereferencing invalid memory, and so on, and reports them to you. As a result, you can never construct an unsafe program</q> </dd></dl></li>
+        <li><a href="https://illumos.org/books/dtrace/chp-variables.html">Variables, Dynamic Tracing Guide</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>The D compiler will produce an appropriate error message if you attempt an incompatible assignment.</q> Types are inferred from the first assignment</dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#DTrace">GitHub Linguist</a>, read 2026-12-27
+        <dl><dt>File extension .d</dt><dd><q>- &quot;.d&quot;</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/oracle/dtrace-utils/devel/README.md">DTrace for Linux README</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>This is the official Linux port of the DTrace tracing tool.</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=dtrace">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

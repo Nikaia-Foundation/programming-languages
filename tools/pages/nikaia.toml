@@ -1,0 +1,17 @@
+# Writes one page per language, see src/main.nika.
+[package]
+name = "pages"
+version = "0.1.0"
+
+[dependencies]
+html = { git = "https://github.com/Nikaia-Foundation/Nikaia", rev = "1392ff376f780c3a0171017397f7f8fe31fb5480", subdir = "packages/html" }
+json = { git = "https://github.com/Nikaia-Foundation/Nikaia", rev = "1392ff376f780c3a0171017397f7f8fe31fb5480", subdir = "packages/json" }
+
+# The data is this repository's own.
+[trust]
+files = ["data"]
+
+# Links are built as `html::Raw`, because a template takes no address in `href`. The
+# compiler does not see that every part of them went through `html::escape` first.
+[allow]
+untrusted-markup = true

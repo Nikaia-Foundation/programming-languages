@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Clojure programming language (2007) – Nikaia</title>
+        <meta name="description" content="Dynamic, general-purpose, predominantly functional dialect of Lisp, designed for concurrency. 2007, by Rich Hickey. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/clojure">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Clojure programming language (2007)">
+        <meta property="og:description" content="Dynamic, general-purpose, predominantly functional dialect of Lisp, designed for concurrency.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/clojure">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Clojure</h1>
+        <p>Dynamic, general-purpose, predominantly functional dialect of Lisp, designed for concurrency.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://clojure.org">https://clojure.org</a></dd><dt>Year</dt><dd>2007, announcement</dd><dt>Created by</dt><dd>Rich Hickey</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>functional, concurrent</dd><dt>Typing</dt><dd>dynamic</dd><dt>Runtime overhead</dt><dd>Bytecode VM, like Java</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>Clojure on the JVM</dd><dt>File extensions</dt><dd>.clj, .cljs</dd><dt>Influenced by</dt><dd><a href="lisp">Lisp</a>, <a href="common-lisp">Common Lisp</a>, <a href="haskell">Haskell</a>, <a href="erlang">Erlang</a>, <a href="scheme">Scheme</a></dd><dt>Influence on</dt><dd><a href="elixir">Elixir</a>, <a href="anglican">Anglican</a>, <a href="carp">Carp</a>, <a href="clojurenative">ClojureNative</a>, <a href="hy">Hy</a>, <a href="loon">Loon</a>, <a href="lux">Lux</a>, <a href="sema">Sema</a>, <a href="sheaf">Sheaf</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>No data races (partly)</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://clojure.org/news/2012/02/17/clojure-governance">Clojure Governance and How It Got That Way (clojure.org, 2012)</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>In late 2007, Rich Hickey presented Clojure at a meeting of the New York Lisp users&#39; group</q> </dd></dl></li>
+        <li><a href="https://clojure.org">Clojure (clojure.org)</a>, read 2026-12-27
+        <dl><dt>Website</dt><dd><q>Clojure is a dynamic, general-purpose programming language ... Copyright 2008-2022 Rich Hickey</q> </dd><dt>Description, Typing</dt><dd><q>Clojure is a dynamic, general-purpose programming language</q> The infobox on Wikipedia also gives dynamic typing.</dd><dt>Description, Influenced by Lisp</dt><dd><q>Clojure is a dialect of Lisp</q> </dd><dt>Description, Paradigm functional</dt><dd><q>predominantly a functional programming language</q> </dd></dl></li>
+        <li><a href="https://clojure.org/about/rationale">Rationale (clojure.org)</a>, read 2026-12-27
+        <dl><dt>Description, Paradigm concurrent</dt><dd><q>designed for Concurrency</q> </dd><dt>Runtime overhead</dt><dd><q>Bytecode + JIT compilation</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Clojure?oldid=1388786732">Clojure (Wikipedia)</a>, read 2026-12-27
+        <dl><dt>Influenced by Common Lisp, Influenced by Erlang, Influenced by Haskell</dt><dd><q>Influenced by | C# C++ Common Lisp Erlang Haskell</q> </dd><dt>Influenced by Scheme</dt><dd><q>Racket Ruby Scheme Wolfram Language</q> From the infobox list Influenced by.</dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Clojure">Linguist languages.yml (GitHub)</a>, read 2026-12-27
+        <dl><dt>File extension .clj</dt><dd><q>.clj</q> </dd><dt>File extension .cljs</dt><dd><q>.cljs</q> </dd></dl></li>
+        <li><a href="https://clojure.org/about/jvm_hosted">Clojure: Hosted on the JVM</a>, read 2026-12-27
+        <dl><dt>Memory management, Runtime overhead, Memory safe</dt><dd><q>Clojure is designed to be a hosted language, sharing the JVM type system, GC, threads etc. It compiles all functions to JVM bytecode.</q> </dd></dl></li>
+        <li><a href="https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-2.html">JVM Specification SE 21, chapter 2</a>, read 2026-12-27
+        <dl><dt>Memory management, Memory safe</dt><dd><q>Heap storage for objects is reclaimed by an automatic storage management system (known as a garbage collector); objects are never explicitly deallocated.</q> </dd></dl></li>
+        <li><a href="https://docs.oracle.com/javase/specs/jvms/se21/html/jvms-6.html">JVM Specification SE 21, chapter 6 (aaload)</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>if index is not within the bounds of the array referenced by arrayref, the aaload instruction throws an ArrayIndexOutOfBoundsException.</q> </dd></dl></li>
+        <li><a href="https://clojure.org/reference/data_structures">Clojure reference: Data Structures</a>, read 2026-12-27
+        <dl><dt>Integer overflow caught</dt><dd><q>When a primitive integer operation results in a value that is too large to be contained in a primitive value, a java.lang.ArithmeticException is thrown.</q> Default operators; unchecked-* variants wrap</dd><dt>Immutable by default</dt><dd><q>All of the Clojure collections are immutable and persistent.</q> </dd></dl></li>
+        <li><a href="https://clojure.org/reference/special_forms">Clojure reference: Special Forms (fn)</a>, read 2026-12-27
+        <dl><dt>Contracts</dt><dd><q>Functions support specifying runtime pre- and post-conditions.</q> Checked at run time</dd></dl></li>
+        <li><a href="https://clojure.org/reference/atoms">Clojure reference: Atoms</a>, read 2026-12-27
+        <dl><dt>No data races</dt><dd><q>Changes to atoms are always free of race conditions.</q> Atoms and other reference types; Java objects stay unprotected</dd></dl></li>
+        <li><a href="https://clojure.org/releases/downloads">Clojure downloads</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Stable Release: 1.12.8 (Dec 2, 2026)</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Clojure?oldid=1388786732?oldid=1388786732">Clojure (Wikipedia)</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Clojure is used in industry by firms such as Apple, Atlassian, Funding Circle, Netflix, Nubank, Puppet, and Walmart</q> In doubt between 3 and 4 the lower level: only in places 51-100 of the TIOBE index.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=clojure">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

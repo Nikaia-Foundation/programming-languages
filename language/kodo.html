@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Kōdo programming language (2026) – Nikaia</title>
+        <meta name="description" content="Compiled language for AI agents, with contracts, linear ownership and records of who wrote each function. 2026, by Kōdo Contributors. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/kodo">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Kōdo programming language (2026)">
+        <meta property="og:description" content="Compiled language for AI agents, with contracts, linear ownership and records of who wrote each function.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/kodo">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Kōdo</h1>
+        <p>Compiled language for AI agents, with contracts, linear ownership and records of who wrote each function.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/rfunix/kodo">https://github.com/rfunix/kodo</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Kōdo Contributors</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained, Inactive</dd><dt>Use of AI</dt><dd>Mostly made with AI (92 % of commits)</dd><dt>Used for</dt><dd>For AI agents, General purpose</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>kodoc in Rust with Cranelift</dd><dt>File extensions</dt><dd>.ko</dd><dt>Influenced by</dt><dd><a href="rust">Rust</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Compile-time proofs (partly)</b>: Contracts or refined types are proved before the program runs</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/rfunix/kodo/HEAD/CHANGELOG.md">CHANGELOG.md, rfunix/kodo (GitHub)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>## [0.1.0-alpha] — 2026-03-12</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/rfunix/kodo/HEAD/LICENSE">LICENSE, rfunix/kodo (GitHub)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Copyright (c) 2026 Kōdo Contributors</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/rfunix/kodo/HEAD/README.md">README.md, rfunix/kodo (GitHub)</a>, read 2026-12-27
+        <dl><dt>Description, Website</dt><dd><q>The programming language designed for AI agents ... `@authored_by`, `@confidence`, `@reviewed_by` — compiler-enforced ... linear ownership (`own`/`ref`)</q> </dd><dt>File extension .ko</dt><dd><q>examples/option_demo.ko</q> </dd><dt>Runtime overhead</dt><dd><q>native binary output via Cranelift</q> Machine code with ordinary reference counting</dd><dt>Null safe</dt><dd><q>no null, no exceptions</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/rfunix/kodo/HEAD/docs/guide/language-basics.md">docs/guide/language-basics.md, rfunix/kodo (GitHub)</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Function signatures always require explicit type annotations. Type inference is local to `let` bindings only.</q> </dd><dt>Immutable by default</dt><dd><q>By default, variables are immutable</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/rfunix/kodo/HEAD/docs/guide/ownership.md">docs/guide/ownership.md, rfunix/kodo (GitHub)</a>, read 2026-12-27
+        <dl><dt>Influenced by Rust</dt><dd><q>Kōdo uses a linear ownership system inspired by Rust</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/rfunix/kodo/HEAD/docs/KNOWN_LIMITATIONS.md">docs/KNOWN_LIMITATIONS.md, rfunix/kodo (GitHub)</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>all heap-allocated values (strings, closures, collections) use **atomic reference counting**</q> </dd><dt>Maturity today</dt><dd><q>This document lists the known limitations of the current alpha release.</q> Numbered 1.11.0 but called alpha by its own documentation</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/rfunix/kodo/HEAD/docs/guide/pattern-matching.md">docs/guide/pattern-matching.md, rfunix/kodo (GitHub)</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>The compiler requires all variants to be handled. Missing a variant produces a compile-time error</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/rfunix/kodo/HEAD/docs/guide/contracts.md">docs/guide/contracts.md, rfunix/kodo (GitHub)</a>, read 2026-12-27
+        <dl><dt>Contracts</dt><dd><q>A contract is a boolean expression attached to a function</q> </dd><dt>Compile-time proofs</dt><dd><q>Kōdo can verify contracts at **compile time** using the Z3 SMT solver.</q> Optional mode; the default checks at run time</dd></dl></li>
+        <li><a href="https://github.com/rfunix/kodo">Commit history of rfunix/kodo</a>, read 2026-12-27
+        <dl><dt>Inactive</dt><dd>Last commit on any branch: 2026-04-09.</dd></dl></li>
+        <li><a href="https://github.com/rfunix/kodo">Commit history of rfunix/kodo</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 358 of 388 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=kodo">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Bend programming language (2024) – Nikaia</title>
+        <meta name="description" content="Pure language with Python-like syntax that runs in parallel on CPU cores and GPUs and checks proofs. 2024, by Victor Taelin, HigherOrderCO. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/bend">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Bend programming language (2024)">
+        <meta property="og:description" content="Pure language with Python-like syntax that runs in parallel on CPU cores and GPUs and checks proofs.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/bend">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Bend</h1>
+        <p>Pure language with Python-like syntax that runs in parallel on CPU cores and GPUs and checks proofs.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://bend-lang.com">https://bend-lang.com</a></dd><dt>Year</dt><dd>2024, Bend 1</dd><dt>Created by</dt><dd>Victor Taelin, HigherOrderCO</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>Mostly made with AI</dd><dt>Used for</dt><dd>GPU &amp; shaders, AI &amp; machine learning</dd><dt>Paradigms</dt><dd>functional, concurrent</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Small, like Koka</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>bend compiler (Bend 2; C, Metal, CUDA, JavaScript)</dd><dt>File extensions</dt><dd>.bend</dd><dt>Not to be confused</dt><dd>Describes Bend 2, a new language that does not run programs written for Bend 1 (2024).</dd><dt>Influenced by</dt><dd><a href="python">Python</a>, <a href="haskell">Haskell</a>, <a href="lean">Lean</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught (partly)</b>: Checked, or impossible with big integers</li>
+        <li><b>Compile-time proofs (partly)</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Termination checked</b>: The compiler shows that functions end</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://docs.rs/crate/bend-lang/0.2.36/source/CHANGELOG.md">bend-lang changelog (HigherOrderCO, docs.rs)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>## [0.2.11] - 2024-05-22</q> Public release of Bend 1 in May 2024; Bend 2 is a later redesign.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/HigherOrderCO/Bend/main/README.md">Bend README (HigherOrderCO)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Bend is created by [Victor Taelin](https://github.com/VictorTaelin)</q> </dd><dt>Website</dt><dd><q>- Website: https://bend-lang.com</q> </dd><dt>Paradigm concurrent, Description</dt><dd><q>Split the work in two, and Bend spreads the calls over every core it can find</q> </dd><dt>Description</dt><dd><q>The entire language runs on the GPU</q> </dd><dt>Not to be confused</dt><dd><q>Bend 2 is a new language. Bend 1 programs and HVM do not carry over.</q> </dd><dt>Runtime overhead</dt><dd><q>Bend compiles to fast executables</q> </dd><dt>Termination checked</dt><dd><q>Recursion must terminate; `@unsafe` or `def f?(..)` turns the check off.</q> </dd><dt>Integer overflow caught</dt><dd><q>Compiled Nat arithmetic stops the program if a result exceeds 2^48-1.</q> Documented for Nat only.</dd></dl></li>
+        <li><a href="https://docs.rs/crate/bend-lang/0.2.6/source/README.md">bend-lang 0.2.6 README (HigherOrderCO, docs.rs)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Bend is developed by [HigherOrderCO.com]</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/HigherOrderCO/Bend/main/guide/GUIDE.md">Bend Guide (HigherOrderCO)</a>, read 2026-12-27
+        <dl><dt>Paradigm functional, Influenced by Haskell, Description</dt><dd><q>Bend is a *pure language*, with effects denoted via a Haskell-inspired [IO Monad]</q> </dd><dt>Influenced by Python, Influenced by Haskell, Influenced by Lean</dt><dd><q>Bend&#39;s syntax is Python-shaped, but its semantics are closer to Haskell / Lean,</q> </dd><dt>Memory management, Runtime overhead</dt><dd><q>There is no garbage collector. Since values are affine, a `match` frees the node it opens on the spot, but copying any value of a datatype makes all its nodes count their fields.</q> </dd><dt>Effects in types</dt><dd><q>Bend is a *pure language*, with effects denoted via a Haskell-inspired</q> </dd><dt>Compile-time proofs</dt><dd><q>A law states a fact that must hold. It must be proven inside a paired def.</q> Separately written laws are proven, not contracts attached to functions.</dd></dl></li>
+        <li><a href="https://bend-lang.com">Bend (official site)</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Bend&#39;s type checker is a proof checker, as in Lean and Rocq.</q> Types are checked by the type checker before the program runs. The untyped/optionally typed Bend 1 no longer applies.</dd><dt>Description</dt><dd><q>C speed · CUDA parallelism · Lean proofs · Python syntax</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Bend">languages.yml: Bend (GitHub Linguist)</a>, read 2026-12-27
+        <dl><dt>File extension .bend</dt><dd><q>- &quot;.bend&quot;</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/HigherOrderCO/Bend/HEAD/README.md">Bend README</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>not yet fully audited</q> </dd><dt>Use of AI</dt><dd><q>The compiler (not kernel) is 99% AI-written</q> </dd></dl></li>
+        <li><a href="https://github.com/HigherOrderCO/Bend">Commit history of HigherOrderCO/Bend</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 355 of 3,074 commits (last 12 months: 355 of 1,410) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=bend">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Limbo programming language (1996) – Nikaia</title>
+        <meta name="description" content="Concurrent application language of the Inferno operating system, compiled to portable virtual machine code. 1996, by Sean Dorward, Phil Winterbottom, Rob Pike. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/limbo">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Limbo programming language (1996)">
+        <meta property="og:description" content="Concurrent application language of the Inferno operating system, compiled to portable virtual machine code.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/limbo">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Limbo</h1>
+        <p>Concurrent application language of the Inferno operating system, compiled to portable virtual machine code.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://www.vitanuova.com/inferno/limbo.html">https://www.vitanuova.com/inferno/limbo.html</a></dd><dt>Year</dt><dd>1996, announcement</dd><dt>Created by</dt><dd>Sean Dorward, Phil Winterbottom, Rob Pike</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>concurrent</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>Inferno Dis virtual machine</dd><dt>File extensions</dt><dd>.b</dd><dt>Influenced by</dt><dd><a href="c">C</a>, <a href="pascal">Pascal</a>, <a href="alef">Alef</a>, <a href="csp">CSP</a>, <a href="newsqueak">Newsqueak</a></dd><dt>Influence on</dt><dd><a href="go">Go</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>Errors must be handled (partly)</b>: An ignored failure is a compile error</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://blu.org/meetings/1998/07/description.html">Boston Linux &amp; Unix, T. Kochanski: Update on Bell Labs Network OSes (1998)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>In May of 1996, Lucent Technologies announced the Inferno network operating system and Limbo programming language.</q> Wikipedia gives 1995, the year development of Inferno began.</dd></dl></li>
+        <li><a href="http://doc.cat-v.org/inferno/4th_edition/limbo_language/descent">Brian W. Kernighan, A Descent into Limbo (Bell Labs)</a>, read 2026-12-27
+        <dl><dt>Creator, Influenced by C, Influenced by Pascal, Influenced by Alef, Influenced by CSP, Influenced by Newsqueak</dt><dd><q>designed by Sean Dorward, Phil Winterbottom, and Rob Pike. Limbo borrows from, among other things, C (expression syntax and control flow), Pascal (declarations), Winterbottom&#39;s Alef (abstract data types and channels), and Hoare&#39;s CSP and Pike&#39;s Newsqueak (processes).</q> </dd><dt>Typing</dt><dd><q>Limbo is strongly typed; programs are checked at compile time, and further when modules are loaded.</q> </dd></dl></li>
+        <li><a href="https://www.vitanuova.com/inferno/limbo.html">Vita Nuova, Limbo</a>, read 2026-12-27
+        <dl><dt>Website, Description</dt><dd><q>Limbo is the application programming language for Inferno.</q> Vita Nuova publishes Inferno and revised the Limbo language paper in 2005.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/inferno-os/inferno-os/master/README.md">Inferno, README</a>, read 2026-12-27
+        <dl><dt>Paradigm concurrent, Description</dt><dd><q>Applications written in Inferno&#39;s concurrent programming language, Limbo, are compiled to its portable virtual machine code</q> </dd><dt>Maturity today</dt><dd><q>developed and maintained by Vita Nuova</q> Lower level taken in doubt: the Inferno repository still gets a few commits (14 in 12 months), but no recent stable release was found</dd></dl></li>
+        <li><a href="http://doc.cat-v.org/inferno/4th_edition/limbo_language/limbo">Dennis M. Ritchie, The Limbo Programming Language</a>, read 2026-12-27
+        <dl><dt>File extension .b</dt><dd><q>conventionally named with the suffix .b</q> </dd><dt>Runtime overhead</dt><dd><q>object programs generated by the Limbo compiler run using an interpreter for a fixed virtual machine.</q> </dd><dt>Errors must be handled</dt><dd><q>The type of a function includes user-defined exceptions that it raises, which must be listed in a corresponding raises clause.</q> user-defined exceptions only</dd></dl></li>
+        <li><a href="https://www.vitanuova.com/inferno/papers/dis.html">Dis Virtual Machine Specification</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>The Dis machine performs both reference counted and real time mark and sweep garbage collection.</q> </dd></dl></li>
+        <li><a href="https://www.vitanuova.com/inferno/man/1/emu.html">emu(1), Inferno manual</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>emu uses an interpreter to execute Dis instructions. Setting n to 1 (the default value is 0) makes the default behaviour to compile Dis into native instructions when a module is loaded</q> </dd></dl></li>
+        <li><a href="https://www.vitanuova.com/inferno/papers/bltj.html">The Inferno Operating System (Dorward, Pike, Presotto, Ritchie, Trickey, Winterbottom)</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>Limbo programs run safely on a machine without memory-protection hardware. Moreover, all Limbo data and program objects are subject to a garbage collector</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/inferno-os/inferno-os/master/libinterp/xec.c">Inferno source: libinterp/xec.c</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>if(a == H || i &gt;= a-&gt;len) error(exBounds);</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=limbo">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

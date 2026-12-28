@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Stan programming language (2012) – Nikaia</title>
+        <meta name="description" content="Probabilistic language for specifying statistical models, with Bayesian inference by Hamiltonian Monte Carlo. 2012, by Andrew Gelman, Bob Carpenter and the Stan Development Team. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/stan">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Stan programming language (2012)">
+        <meta property="og:description" content="Probabilistic language for specifying statistical models, with Bayesian inference by Hamiltonian Monte Carlo.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/stan">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Stan</h1>
+        <p>Probabilistic language for specifying statistical models, with Bayesian inference by Hamiltonian Monte Carlo.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://mc-stan.org">https://mc-stan.org</a></dd><dt>Year</dt><dd>2012, first release</dd><dt>Created by</dt><dd>Andrew Gelman, Bob Carpenter and the Stan Development Team</dd><dt>Maturity today</dt><dd>Established, Research language</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>AI &amp; machine learning, Science &amp; arrays</dd><dt>Paradigms</dt><dd>probabilistic, imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>stanc and CmdStan (via C++)</dd><dt>File extensions</dt><dd>.stan</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe (partly)</b>: No access out of bounds or after free</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://sites.stat.columbia.edu/gelman/research/published/stan_jebs_2.pdf">Stan: A Probabilistic Programming Language for Bayesian Inference and Optimization (Gelman, Lee &amp; Guo, 2015)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>Stan 1.0 was released in 2012</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Stan_(software)?oldid=1388574627">Stan (software) (Wikipedia)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>including Andrew Gelman, Bob Carpenter, Daniel Lee, Ben Goodrich, and others</q> </dd></dl></li>
+        <li><a href="https://mc-stan.org/about/">About the Stan Project (mc-stan.org)</a>, read 2026-12-27
+        <dl><dt>Creator, Website</dt><dd><q>Stan Development Team</q> </dd><dt>Research language</dt><dd><q>Stan has grown from a small research project started in 2011 at Columbia University</q> </dd></dl></li>
+        <li><a href="https://www.jstatsoft.org/article/view/v076i01">Stan: A Probabilistic Programming Language (Carpenter et al., Journal of Statistical Software 76(1), 2017)</a>, read 2026-12-27
+        <dl><dt>Description, Paradigm probabilistic, Paradigm imperative</dt><dd><q>Stan is a probabilistic programming language for specifying statistical models. A Stan program imperatively defines a log probability function</q> </dd><dt>Description</dt><dd><q>Stan provides full Bayesian inference ... an adaptive form of Hamiltonian Monte Carlo</q> </dd></dl></li>
+        <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9788645/">Stan: A Probabilistic Programming Language (Carpenter et al., J. Stat. Softw. 2017; PMC)</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>All expressions in Stan are statically typed, including variables.</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Stan">Linguist languages.yml (GitHub)</a>, read 2026-12-27
+        <dl><dt>File extension .stan</dt><dd><q>.stan</q> </dd></dl></li>
+        <li><a href="https://arxiv.org/pdf/1509.07164">The Stan Math Library (Carpenter et al., 2015)</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>Memory is freed when the object goes out of scope. ... memory is managed in a custom arena for stan::math::var instances</q> </dd></dl></li>
+        <li><a href="https://mc-stan.org/docs/cmdstan-guide/index.html">CmdStan User&#39;s Guide</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>CmdStan provides the programs and tools to compile Stan programs into C++ executables that can be run directly from the command line</q> </dd></dl></li>
+        <li><a href="https://mc-stan.org/docs/cmdstan-guide/installation.html">CmdStan User&#39;s Guide: Installation</a>, read 2026-12-27
+        <dl><dt>Runtime overhead, Memory safe</dt><dd><q>STAN_NO_RANGE_CHECKS: Removes the range checks from the model for performance.</q> index checks on by default, can be switched off</dd></dl></li>
+        <li><a href="https://sites.stat.columbia.edu/gelman/research/published/Bayesian_software_review-8.pdf">Past, Present, and Future of Software for Bayesian Inference</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Stan is by far the most popular software for ... Bayesian inference</q> Survey paper; Stan developers (Gelman, Vehtari) are among its authors.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/stan-dev/stan/develop/RELEASE-NOTES.txt">Stan release notes</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>v2.40.0 (16 September 2026)</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=stan">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

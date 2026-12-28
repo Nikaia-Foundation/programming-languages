@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Nikaia programming language (2026) – Nikaia</title>
+        <meta name="description" content="Experimental statically typed, compiled language that aims for easy verification. 2026, by Keywan Ghadami. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/nikaia">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Nikaia programming language (2026)">
+        <meta property="og:description" content="Experimental statically typed, compiled language that aims for easy verification.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/nikaia">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Nikaia</h1>
+        <p>Experimental statically typed, compiled language that aims for easy verification.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://nikaia-lang.org">https://nikaia-lang.org</a></dd><dt>Year</dt><dd>2026, first implementation</dd><dt>Created by</dt><dd>Keywan Ghadami</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>Mostly made with AI (99 % of commits)</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>concurrent</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Small, like Koka</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>nikaia compiler (to machine code through Rust)</dd><dt>File extensions</dt><dd>.nika</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>No data races</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Errors must be handled</b>: An ignored failure is a compile error</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Compile-time proofs</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Effects in types (partly)</b>: A signature shows side effects</li>
+        <li><b>Crash isolation</b>: A failing task does not stop the others</li>
+        <li><b>Structured concurrency</b>: A task cannot outlive the scope that started it</li>
+        <li><b>No deadlocks (partly)</b>: Ruled out by the design of the language</li>
+        <li><b>Outside data tracked (partly)</b>: Input has to be checked before sensitive use</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://nikaia-lang.org/good/built-in-the-open.html">Nikaia website: Built in the open</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>Claude Opus started writing the compiler on September 5, 2026.</q> </dd><dt>In development, Maturity today</dt><dd><q>Nikaia is experimental and not for production use.</q> </dd></dl></li>
+        <li><a href="https://nikaia-lang.org/foundation/">Nikaia website: Foundation</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Keywan Ghadami founded Nikaia.</q> </dd><dt>Website</dt><dd><q>The Nikaia Foundation is the name of the governance initiative of the Nikaia programming language.</q> </dd></dl></li>
+        <li><a href="https://nikaia-lang.org">Nikaia website</a>, read 2026-12-27
+        <dl><dt>Description, Typing</dt><dd><q>A statically typed, compiled, type-safe programming language with easy verification.</q> </dd><dt>Description</dt><dd><q>Experimental, built in the open</q> </dd></dl></li>
+        <li><a href="https://nikaia-lang.org/docs/specification/">Nikaia Language Specification</a>, read 2026-12-27
+        <dl><dt>Paradigm concurrent</dt><dd><q>Concurrency and Metaprogramming | concurrency, parallelism</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Nikaia-Foundation/Nikaia/main/README.md">Nikaia repository: README</a>, read 2026-12-27
+        <dl><dt>File extension .nika</dt><dd><q>// src/main.nika</q> </dd></dl></li>
+        <li><a href="https://nikaia-lang.org/fast/no-garbage-collector.html">Nikaia: No garbage collector</a>, read 2026-12-27
+        <dl><dt>Memory management, Runtime overhead</dt><dd><q>A program writes no free and no lifetimes, and runs without a garbage collector. The compiler works out for every function which arguments it keeps, and releases a value with the frame that outlives it or, where no frame does, with a reference count.</q> </dd></dl></li>
+        <li><a href="https://nikaia-lang.org/safe/index.html">Nikaia: Safe</a>, read 2026-12-27
+        <dl><dt>Memory safe, Integer overflow caught</dt><dd><q>An index outside a list or an integer that overflows stops the program and names the line, before anything reads or writes memory it does not own.</q> </dd><dt>No data races</dt><dd><q>refuses a task that changes a value bound outside it, and two tasks that write the same file, the same lock or standard output</q> </dd><dt>Errors must be handled</dt><dd><q>A call that can fail and is neither handled nor declared is refused when the program is built.</q> </dd><dt>Null safe</dt><dd><q>A value that may be absent has the type T?, and the program handles the absent case before it uses the value.</q> </dd><dt>Contracts, Compile-time proofs</dt><dd><q>An expectation written as an assert becomes a contract. A call that breaks it is refused ... A claim the compiler cannot prove refuses the program too, unless the project asks for it to be checked while the program runs.</q> </dd><dt>Crash isolation</dt><dd><q>A panic in a task ends only that task.</q> </dd><dt>Effects in types</dt><dd><q>nikaia.contracts, which records for each function what it can fail with, whether it can pause or panic and what it touches</q> Recorded in a committed ledger file, not in the types.</dd></dl></li>
+        <li><a href="https://nikaia-lang.org/fast/index.html">Nikaia: Fast</a>, read 2026-12-27
+        <dl><dt>No data races</dt><dd><q>Thread safety is checked at compile time</q> Threads started inside Rust crates or C libraries are not checked.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Nikaia-Foundation/Nikaia/main/guide/syntax.md">Nikaia guide: Syntax</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>`match` must cover every case. Leave out `Shape::Rectangle` and the program does not compile.</q> </dd><dt>Immutable by default</dt><dd><q>Values are immutable unless declared `mut`.</q> </dd><dt>Structured concurrency</dt><dd><q>belongs to the block it is written in, so it has ended before that block does</q> async(detached) opts out explicitly.</dd></dl></li>
+        <li><a href="https://nikaia-lang.org/safe/outside-data.html">Nikaia: Outside data</a>, read 2026-12-27
+        <dl><dt>Outside data tracked</dt><dd><q>The compiler knows which values come from outside. ... The raw-sink check warns by default today</q> The check on raw sinks only warns by default.</dd></dl></li>
+        <li><a href="https://nikaia-lang.org/safe/stuck-tasks.html">Nikaia: Stuck tasks</a>, read 2026-12-27
+        <dl><dt>No deadlocks</dt><dd><q>A task that pauses while it holds a lock is rejected ... not every possible deadlock can be ruled out in every situation</q> Pausing with a lock and nested locks refused; not every deadlock.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/Nikaia-Foundation/Nikaia/HEAD/CONTRIBUTING.md">Nikaia-Foundation/Nikaia CONTRIBUTING.md</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd><q>Most of Nikaia is written by AI agents working under</q> </dd></dl></li>
+        <li><a href="https://github.com/Nikaia-Foundation/Nikaia">Commit history of Nikaia-Foundation/Nikaia</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 12,486 of 12,582 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=nikaia">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

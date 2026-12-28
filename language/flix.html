@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Flix programming language (2016) – Nikaia</title>
+        <meta name="description" content="Functional, logic and imperative language on the Java Virtual Machine with a type and effect system. 2016, by Aarhus University and open source contributors. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/flix">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Flix programming language (2016)">
+        <meta property="og:description" content="Functional, logic and imperative language on the Java Virtual Machine with a type and effect system.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/flix">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Flix</h1>
+        <p>Functional, logic and imperative language on the Java Virtual Machine with a type and effect system.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://flix.dev/">https://flix.dev/</a></dd><dt>Year</dt><dd>2016, first publication</dd><dt>Created by</dt><dd>Aarhus University and open source contributors</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>functional, logic, imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Bytecode VM, like Java</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>compiles to JVM bytecode</dd><dt>File extensions</dt><dd>.flix</dd><dt>Influenced by</dt><dd><a href="ocaml">OCaml</a>, <a href="haskell">Haskell</a>, <a href="rust">Rust</a>, <a href="scala">Scala</a>, <a href="datalog">Datalog</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        <li><b>Structured concurrency</b>: A task cannot outlive the scope that started it</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://plg.uwaterloo.ca/~olhotak/pubs/pldi16.pdf">From Datalog to Flix (Madsen, Yee, Lhoták, PLDI 2016)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>We present F LIX, a declarative programming language for</q> Paper of PLDI 2016; the year is in the file name (pldi16) and the venue, not in the quoted text.</dd><dt>Influenced by Datalog</dt><dd><q>F LIX is inspired by Datalog</q> </dd></dl></li>
+        <li><a href="https://doc.flix.dev/">Programming Flix</a>, read 2026-12-27
+        <dl><dt>Creator, Description, Paradigm functional, Paradigm logic, Paradigm imperative, Website</dt><dd><q>Flix is a principled functional, logic, and imperative programming language developed at Aarhus University and by a community of open source contributors</q> </dd><dt>Influenced by OCaml, Influenced by Haskell, Influenced by Rust, Influenced by Scala</dt><dd><q>Flix is inspired by OCaml and Haskell with ideas from Rust and Scala.</q> </dd><dt>Typing</dt><dd><q>type system is based on Hindley-Milner</q> </dd><dt>Description, Runtime overhead, Memory management</dt><dd><q>Flix compiles to efficient JVM bytecode, runs on the Java Virtual Machine</q> The JVM supplies the garbage collector and the JIT.</dd></dl></li>
+        <li><a href="https://flix.dev/principles/">Flix: Design Principles</a>, read 2026-12-27
+        <dl><dt>Null safe</dt><dd><q>Flix does not have the null value.</q> </dd><dt>Exhaustive matching</dt><dd><q>The Flix compiler enforces that pattern matches handle all cases of an algebraic data type.</q> </dd></dl></li>
+        <li><a href="https://doc.flix.dev/concurrency.html">Programming Flix: Concurrency</a>, read 2026-12-27
+        <dl><dt>Structured concurrency</dt><dd><q>Spawned processes are always associated with a region; the region will not exit until all the processes associated with it have completed</q> </dd></dl></li>
+        <li><a href="https://doc.flix.dev/effect-system.html">Programming Flix: Effect System</a>, read 2026-12-27
+        <dl><dt>Effects in types, Description</dt><dd><q>A type and effect system separates pure and impure functions. In Flix, a pure function cannot have any side-effects</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Flix">GitHub Linguist, languages.yml</a>, read 2026-12-27
+        <dl><dt>File extension .flix</dt><dd><q>.flix</q> </dd></dl></li>
+        <li><a href="https://flix.dev/">Flix</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>0.82.2</q> Still 0.x.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=flix">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

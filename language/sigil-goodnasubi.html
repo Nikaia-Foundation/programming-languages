@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Sigil programming language (2026) – Nikaia</title>
+        <meta name="description" content="General-purpose language designed for AI to write and maintain code while humans review only the specification. 2026, by Takashi Ikeda. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/sigil-goodnasubi">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Sigil programming language (2026)">
+        <meta property="og:description" content="General-purpose language designed for AI to write and maintain code while humans review only the specification.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/sigil-goodnasubi">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Sigil</h1>
+        <p>General-purpose language designed for AI to write and maintain code while humans review only the specification.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/goodnasubi/sigil">https://github.com/goodnasubi/sigil</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Takashi Ikeda</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>Mostly made with AI (59 % of commits)</dd><dt>Used for</dt><dd>General purpose, For AI agents</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>Compiler to native code through Cranelift</dd><dt>File extensions</dt><dd>.sigil</dd><dt>Not to be confused</dt><dd>Not the machine-first language Sigil by inerte, which targets Claude Code and other AI coding agents.</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe (partly)</b>: No access out of bounds or after free</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Compile-time proofs (partly)</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        <li><b>Outside data tracked (partly)</b>: Input has to be checked before sensitive use</li>
+        <li><b>Sandboxed (partly)</b>: No access to files or network unless granted</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://agentlanguages.dev/languages/sigil.md">agentlanguages.dev: Sigil</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>First seen:** October 2026</q> Year stated by a third-party catalogue.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/goodnasubi/sigil/HEAD/LICENSE">Sigil licence</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Copyright (c) 2026 Takashi Ikeda</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/goodnasubi/sigil/HEAD/README.md">Sigil README</a>, read 2026-12-27
+        <dl><dt>Description, Website</dt><dd><q>Sigil is a general-purpose programming language designed for AI to write and maintain code while humans review only the specification.</q> </dd><dt>File extension .sigil</dt><dd><q>sigil check hello.sigil</q> </dd><dt>Effects in types</dt><dd><q>the compiler rejects code whose inferred effects differ from the declared ones.</q> </dd><dt>In development, Maturity today</dt><dd><q>not yet a production-ready replacement for existing languages.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/goodnasubi/sigil/HEAD/llms.txt">Sigil llms.txt</a>, read 2026-12-27
+        <dl><dt>Typing, Memory management</dt><dd><q>parsing and checking of types, ownership, borrowing, effects, closures and contract expressions</q> </dd><dt>Memory safe</dt><dd><q>Goal of memory safety comparable to Rust: ownership and borrowing are checked at compile time</q> Rust-level safety is a goal; ownership and borrowing are checked.</dd><dt>Runtime overhead</dt><dd><q>native executables through Cranelift (Linux x86-64 only)</q> </dd><dt>Runtime overhead, Contracts</dt><dd><q>`requires` and `ensures` are checked at run time</q> </dd><dt>Compile-time proofs</dt><dd><q>proved statically only for a limited subset</q> Static proof only for a limited subset.</dd><dt>Outside data tracked</dt><dd><q>secret values use the `Secret` type, kept apart from types that can be printed or sent out</q> Covers secret values, not untrusted input.</dd><dt>Sandboxed</dt><dd><q>all effects are denied at run time by default; permissions are given only with `--allow`. `sigil run` is an exception for now</q> sigil run is currently an exception.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/goodnasubi/sigil/HEAD/docs/DESIGN.md">Sigil design document (Japanese)</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>メモリ管理はガベージコレクションに頼らず、所有権と借用の静的検査で安全性を得る</q> No garbage collection; ownership and borrowing are checked statically.</dd><dt>Integer overflow caught</dt><dd><q>桁あふれは異常停止</q> Integer overflow stops the program.</dd></dl></li>
+        <li><a href="https://inerte.github.io/sigil/">Sigil (inerte)</a>, read 2026-12-27
+        <dl><dt>Not to be confused</dt><dd><q>A programming language for Claude Code and other AI coding agents.</q> </dd></dl></li>
+        <li><a href="https://github.com/goodnasubi/sigil">Commit history of goodnasubi/sigil</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 830 of 1,406 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=sigil-goodnasubi">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

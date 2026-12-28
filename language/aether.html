@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Aether programming language (2025) – Nikaia</title>
+        <meta name="description" content="A language for concurrent programs built from actors that compiles through C to native code, without a garbage collector. 2025, by Nicolas Maman and contributors. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/aether">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Aether programming language (2025)">
+        <meta property="og:description" content="A language for concurrent programs built from actors that compiles through C to native code, without a garbage collector.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/aether">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Aether</h1>
+        <p>A language for concurrent programs built from actors that compiles through C to native code, without a garbage collector.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://aether-lang.dev/">https://aether-lang.dev/</a></dd><dt>Year</dt><dd>2025, first release</dd><dt>Created by</dt><dd>Nicolas Maman and contributors</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>Partly made with AI (35 % of commits)</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>concurrent, imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>Native compiler through C</dd><dt>File extensions</dt><dd>.ae</dd><dt>Not to be confused</dt><dd>Not the archived Aether demo language from Google Cloud, which has S-expression syntax.</dd><dt>Influenced by</dt><dd><a href="erlang">Erlang</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Sandboxed (partly)</b>: No access to files or network unless granted</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/nicolasmd87/aether/HEAD/LICENSE">nicolasmd87/aether LICENSE</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>Copyright (c) 2025 Aether Programming Language Contributors</q> First commit in the repository: March 2025</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/nicolasmd87/aether/HEAD/README.md">nicolasmd87/aether README.md</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>[sponsoring the project on GitHub](https://github.com/sponsors/nicolas-maman)</q> Owner of the repository; the licence names the contributors</dd><dt>Description, Website</dt><dd><q>Aether compiles to C and then to a native executable, with no virtual machine or garbage collector.</q> </dd><dt>File extension .ae</dt><dd><q>ae run hello.ae</q> </dd><dt>Influenced by Erlang</dt><dd><q>Aether&#39;s main lineage is: - **Erlang/OTP**, actor model</q> </dd><dt>Memory management, Runtime overhead</dt><dd><q>Strings, closures and the structs, tuples and optionals built from them are reference counted by the compiler</q> Handles such as lists, maps and sockets are freed with `defer`</dd><dt>Contracts</dt><dd><q>functions can state `requires` and `ensures`</q> </dd><dt>Sandboxed</dt><dd><q>A library built with `--emit=lib` can reach no files, network or processes until the host grants them</q> Only for libraries built this way; the documentation lists what it does not stop</dd><dt>In development</dt><dd><q>Aether is before 1.0.</q> </dd><dt>Maturity today</dt><dd><q>Aether is before 1.0. Real programs are built in it every day</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/nicolasmd87/aether/HEAD/docs/language-reference.md">nicolasmd87/aether docs/language-reference.md</a>, read 2026-12-27
+        <dl><dt>Typing, Paradigm concurrent</dt><dd><q>Aether is a statically-typed compiled language with actor-based concurrency and type inference.</q> </dd><dt>Paradigm imperative</dt><dd><q>free functions, structs, channels (`!` send, `?` ask), explicit error returns, no classes</q> Procedural style; the reference calls it a hybrid</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/GoogleCloudPlatform/aether/HEAD/README.md">GoogleCloudPlatform/aether README.md</a>, read 2026-12-27
+        <dl><dt>Not to be confused</dt><dd><q>A modern systems programming language with LLM-first design principles</q> </dd></dl></li>
+        <li><a href="https://github.com/nicolasmd87/aether">Commit history of nicolasmd87/aether</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 1,959 of 5,541 commits (last 12 months: 1,959 of 5,483) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=aether">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

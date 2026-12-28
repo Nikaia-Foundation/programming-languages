@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Pony programming language (2015) – Nikaia</title>
+        <meta name="description" content="Object-oriented actor-model language whose type system rules out data races at compile time. 2015, by Sylvan Clebsch. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/pony">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Pony programming language (2015)">
+        <meta property="og:description" content="Object-oriented actor-model language whose type system rules out data races at compile time.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/pony">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Pony</h1>
+        <p>Object-oriented actor-model language whose type system rules out data races at compile time.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://www.ponylang.io">https://www.ponylang.io</a></dd><dt>Year</dt><dd>2015, first release</dd><dt>Created by</dt><dd>Sylvan Clebsch</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, Research language, In development</dd><dt>Use of AI</dt><dd>Small part made with AI</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>object-oriented, concurrent</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>ponyc</dd><dt>File extensions</dt><dd>.pony</dd><dt>Influenced by</dt><dd><a href="e">E</a></dd><dt>Influence on</dt><dd><a href="motoko">Motoko</a>, <a href="savi">Savi</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>No data races</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Errors must be handled</b>: An ignored failure is a compile error</li>
+        <li><b>Integer overflow caught (partly)</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching (partly)</b>: Every case of a type has to be covered</li>
+        <li><b>No deadlocks</b>: Ruled out by the design of the language</li>
+        <li><b>Sandboxed (partly)</b>: No access to files or network unless granted</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://www.ponylang.io/blog/2017/05/an-early-history-of-pony/">Sylvan Clebsch, An Early History of Pony (Pony blog, 2017)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>in May 2015 we open sourced the whole thing.</q> Wikipedia dates the first public release to 28 April 2015.</dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Pony_(programming_language)?oldid=1375982884">Wikipedia: Pony (programming language)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Sylvan Clebsch is the original creator of the language.</q> </dd><dt>Typing</dt><dd><q>Typing discipline | strong, static, inferred, nominal, structural</q> </dd><dt>Influenced by E</dt><dd><q>Pony is itself inspired by the design of E&#39;s programming model</q> </dd><dt>Research language</dt><dd><q>The language was created by Sylvan Clebsch, while a PhD student at Imperial College London.</q> </dd></dl></li>
+        <li><a href="https://www.ponylang.io">Pony website</a>, read 2026-12-27
+        <dl><dt>Website, Paradigm concurrent</dt><dd><q>Pony is a language for building high-performance, highly concurrent systems.</q> </dd></dl></li>
+        <li><a href="https://tutorial.ponylang.io/index.html">Pony Tutorial</a>, read 2026-12-27
+        <dl><dt>Description, Paradigm object-oriented</dt><dd><q>Pony is an object-oriented, actor-model, capabilities-secure programming language.</q> </dd></dl></li>
+        <li><a href="https://www.ponylang.io/discover/what-makes-pony-different/">Pony website: What makes Pony different</a>, read 2026-12-27
+        <dl><dt>Description, No data races</dt><dd><q>the type system ensures at compile time that your concurrent program can never have data races</q> </dd><dt>Runtime overhead</dt><dd><q>Pony is an ahead-of-time (AOT) compiled language. There is no interpreter nor virtual machine.</q> </dd><dt>Memory safe, Null safe</dt><dd><q>There are no dangling pointers and no buffer overruns. The language doesn&#39;t even have the concept of null!</q> </dd><dt>No deadlocks</dt><dd><q>This one is easy because Pony has no locks at all! So they definitely don&#39;t deadlock</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Pony">GitHub Linguist, languages.yml: Pony</a>, read 2026-12-27
+        <dl><dt>File extension .pony</dt><dd><q>Pony:...&quot;.pony&quot;</q> </dd></dl></li>
+        <li><a href="https://tutorial.ponylang.io/appendices/garbage-collection.html">Pony Tutorial: Garbage collection</a>, read 2026-12-27
+        <dl><dt>Runtime overhead, Memory management</dt><dd><q>ORCA, a concurrent garbage collection protocol for actors</q> </dd></dl></li>
+        <li><a href="https://tutorial.ponylang.io/expressions/errors.html">Pony Tutorial: Errors</a>, read 2026-12-27
+        <dl><dt>Errors must be handled</dt><dd><q>must appear within a try block or a function that is marked as partial. This is checked at compile time</q> </dd></dl></li>
+        <li><a href="https://tutorial.ponylang.io/expressions/match.html">Pony Tutorial: Match expressions</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>With \exhaustive\, the compiler reports the missing case directly.</q> Only with the \exhaustive\ annotation; otherwise None is returned</dd></dl></li>
+        <li><a href="https://tutorial.ponylang.io/expressions/arithmetic.html">Pony Tutorial: Arithmetic</a>, read 2026-12-27
+        <dl><dt>Integer overflow caught</dt><dd><q>If your program needs to detect overflow, use partial or checked arithmetic.</q> Separate partial or checked operators; the plain ones wrap</dd></dl></li>
+        <li><a href="https://tutorial.ponylang.io/object-capabilities/derived-authority.html">Pony Tutorial: Derived authority</a>, read 2026-12-27
+        <dl><dt>Sandboxed</dt><dd><q>in Pony, any piece of code interacting with the outside world needs the authority to do so</q> Capability tokens for Pony code; C FFI calls bypass them</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/ponylang/ponyc/HEAD/README.md">Pony: README</a>, read 2026-12-27
+        <dl><dt>In development</dt><dd><q>Pony is still pre-1.0 and as such, semi-regularly introduces breaking changes.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/ponylang/ponyc/main/README.md">Pony README</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Pony is still pre-1.0 and as such, semi-regularly introduces breaking changes.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/ponylang/ponyc/main/CONTRIBUTING.md">Pony contributing guide</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd><q>Many of us use AI tools ourselves.</q> Statement by the maintainers; only 4 of 4790 commits of the last 12 months credit an AI.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=pony">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

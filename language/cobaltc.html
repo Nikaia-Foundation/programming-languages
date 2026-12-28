@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>CobaltC programming language (2026) – Nikaia</title>
+        <meta name="description" content="C-family systems language with ownership, checked arithmetic and a specification designed with AI. 2026, by strawberry9. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/cobaltc">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="CobaltC programming language (2026)">
+        <meta property="og:description" content="C-family systems language with ownership, checked arithmetic and a specification designed with AI.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/cobaltc">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>CobaltC</h1>
+        <p>C-family systems language with ownership, checked arithmetic and a specification designed with AI.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://strawberry9.github.io/the-wrong-memory/Appendix_06.html">https://strawberry9.github.io/the-wrong-memory/Appendix_06.html</a></dd><dt>Year</dt><dd>2026, first implementation</dd><dt>Created by</dt><dd>strawberry9</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained</dd><dt>Use of AI</dt><dd>Mostly made with AI (100 % of commits)</dd><dt>Used for</dt><dd>General purpose, Assembly &amp; IR</dd><dt>Paradigms</dt><dd>imperative, concurrent</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>cobc (written in CobaltC, generates C)</dd><dt>File extensions</dt><dd>.cb</dd><dt>Influenced by</dt><dd><a href="c">C</a>, <a href="rust">Rust</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>No data races</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Errors must be handled</b>: An ignored failure is a compile error</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/strawberry9/CobaltC/HEAD/README.md">README.md, strawberry9/CobaltC (GitHub)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>This project began on 19 September 2026</q> </dd><dt>Description, Typing, Influenced by C, Paradigm imperative</dt><dd><q>statically typed C-family systems programming language that emerged from an exploration of C&#39;s memory-safety flaws</q> </dd><dt>Memory management</dt><dd><q>affine resource ownership, explicit shared and exclusive references, deterministic destruction</q> </dd><dt>Runtime overhead</dt><dd><q>builds it into a native executable through C compiled by the system `cc`</q> </dd><dt>Maturity today</dt><dd><q>CobaltC is specified, implemented and usable, but remains experimental.</q> </dd><dt>Use of AI</dt><dd><q>The language specification is intentionally designed by AI for AI consumption</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/strawberry9/CobaltC/HEAD/LICENSE">LICENSE, strawberry9/CobaltC (GitHub)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Copyright (c) 2026, strawberry9</q> </dd></dl></li>
+        <li><a href="https://strawberry9.github.io/the-wrong-memory/Appendix_06.html">The Wrong Memory: CobaltC</a>, read 2026-12-27
+        <dl><dt>Website, Influenced by Rust</dt><dd><q>CobaltC unashamedly draws on the ownership and memory-safety techniques demonstrated by Rust.</q> Guide by the author of the language</dd><dt>File extension .cb</dt><dd><q>Save a program as a .cb file.</q> </dd><dt>Memory safe</dt><dd><q>A well-formed program that writes no unsafe block of its own cannot violate any of those invariants</q> </dd><dt>No data races, Paradigm concurrent</dt><dd><q>Threads do not race</q> </dd><dt>Integer overflow caught, Runtime overhead</dt><dd><q>overflow is a fault, never silent wrap.</q> </dd><dt>Exhaustive matching</dt><dd><q>match must be exhaustive.</q> </dd><dt>Errors must be handled</dt><dd><q>A Result must be used (dropping one is rejected)</q> </dd></dl></li>
+        <li><a href="https://github.com/strawberry9/CobaltC">Commit history of strawberry9/CobaltC</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 1 of 1 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=cobaltc">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

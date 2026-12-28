@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>MoonBit programming language (2023) – Nikaia</title>
+        <meta name="description" content="Language and toolchain for cloud and edge computing that compiles to WebAssembly, JavaScript and native code. 2023, by Hongbo Zhang and team, MoonBit Technology. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/moonbit">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="MoonBit programming language (2023)">
+        <meta property="og:description" content="Language and toolchain for cloud and edge computing that compiles to WebAssembly, JavaScript and native code.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/moonbit">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>MoonBit</h1>
+        <p>Language and toolchain for cloud and edge computing that compiles to WebAssembly, JavaScript and native code.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://www.moonbitlang.com">https://www.moonbitlang.com</a></dd><dt>Year</dt><dd>2023, announcement</dd><dt>Created by</dt><dd>Hongbo Zhang and team, MoonBit Technology</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose, Web, For AI agents</dd><dt>Paradigms</dt><dd>functional, imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Small, like Koka</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>C (native) backend</dd><dt>File extensions</dt><dd>.mbt</dd><dt>Influenced by</dt><dd><a href="go">Go</a>, <a href="rust">Rust</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Errors must be handled</b>: An ignored failure is a compile error</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Exhaustive matching (partly)</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Contracts (partly)</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Compile-time proofs (partly)</b>: Contracts or refined types are proved before the program runs</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://www.moonbitlang.com/blog/first-announce">First announcement of MoonBit (MoonBit blog)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>August 18, 2023</q> </dd><dt>Creator</dt><dd><q>led by Hongbo Zhang and his experienced team</q> </dd><dt>Influenced by Go, Influenced by Rust</dt><dd><q>Moonbit is also influenced by Golang and Rust.</q> </dd></dl></li>
+        <li><a href="https://docs.moonbitlang.com/en/latest/">MoonBit documentation</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>By MoonBit Technology Co., Ltd.</q> </dd><dt>Description, Website</dt><dd><q>MoonBit is an end-to-end programming language toolchain for cloud and edge computing across wasm, wasm-gc, js, and native backends.</q> </dd></dl></li>
+        <li><a href="https://docs.moonbitlang.com/en/latest/language/async-experimental.html">MoonBit documentation: async</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Since MoonBit is a statically typed language</q> </dd></dl></li>
+        <li><a href="https://docs.moonbitlang.com/en/latest/language/error-handling.html">MoonBit documentation: error handling</a>, read 2026-12-27
+        <dl><dt>Paradigm functional</dt><dd><q>a higher order function accepts another function as parameter</q> Higher-order functions, algebraic data types and pattern matching.</dd><dt>Errors must be handled</dt><dd><q>The type declaration of a function can use raise with an Error type to indicate that the function might raise an error during an execution.</q> </dd></dl></li>
+        <li><a href="https://docs.moonbitlang.com/en/latest/language/verification.html">MoonBit documentation: verification</a>, read 2026-12-27
+        <dl><dt>Paradigm imperative</dt><dd><q>Imperative features such as local mutation</q> </dd><dt>File extension .mbt</dt><dd><q>Write executable code in .mbt files.</q> </dd><dt>Compile-time proofs, Contracts</dt><dd><q>MoonBit has experimental support for formal verification through moon prove.</q> experimental, only through moon prove</dd></dl></li>
+        <li><a href="https://docs.moonbitlang.com/en/latest/language/introduction.html">MoonBit documentation: introduction</a>, read 2026-12-27
+        <dl><dt>Immutable by default</dt><dd><q>A variable can be declared as mutable or immutable using let mut or let, respectively.</q> </dd></dl></li>
+        <li><a href="https://docs.moonbitlang.com/en/latest/language/fundamentals.html">MoonBit documentation: fundamentals</a>, read 2026-12-27
+        <dl><dt>Null safe</dt><dd><q>Option[T] represents a possibly missing value of type T.</q> </dd><dt>Exhaustive matching</dt><dd><q>If a possible condition is omitted, the compiler will issue a warning, and the program will terminate if that case were reached.</q> missing cases only give a warning</dd></dl></li>
+        <li><a href="https://docs.moonbitlang.com/en/latest/language/ffi.html">MoonBit documentation: foreign functions</a>, read 2026-12-27
+        <dl><dt>Memory management, Runtime overhead</dt><dd><q>MoonBit&#39;s Wasm backend and C backend uses compiler-optimized reference counting to manage lifetime of objects</q> Wasm and C backends; the wasm-gc and JavaScript backends use the host collector.</dd></dl></li>
+        <li><a href="https://www.moonbitlang.com/blog">MoonBit blog</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>The MoonBit 1.0 Compiler Is Stable</q> 1.0 announced in November 2026; the ecosystem is still early</dd></dl></li>
+        <li><a href="https://pandaily.com/idea-moonbit-1-0-programming-language-ai-agents">Pandaily: IDEA unveils MoonBit 1.0</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>The 1.0 announcement is a language and toolchain release</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=moonbit">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

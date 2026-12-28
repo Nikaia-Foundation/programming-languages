@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>V programming language (2019) – Nikaia</title>
+        <meta name="description" content="Statically typed compiled language for maintainable software, similar to Go. 2019, by Alexander Medvednikov. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/v">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="V programming language (2019)">
+        <meta property="og:description" content="Statically typed compiled language for maintainable software, similar to Go.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/v">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>V</h1>
+        <p>Statically typed compiled language for maintainable software, similar to Go.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://vlang.io">https://vlang.io</a></dd><dt>Year</dt><dd>2019, first release</dd><dt>Created by</dt><dd>Alexander Medvednikov</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>imperative, concurrent, functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>Official V compiler (C backend)</dd><dt>File extensions</dt><dd>.v</dd><dt>Also called</dt><dd>vlang</dd><dt>Influenced by</dt><dd><a href="go">Go</a>, <a href="oberon">Oberon</a>, <a href="rust">Rust</a>, <a href="swift">Swift</a>, <a href="kotlin">Kotlin</a></dd><dt>Influence on</dt><dd><a href="mach">Mach</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Errors must be handled</b>: An ignored failure is a compile error</li>
+        <li><b>Integer overflow caught (partly)</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Contracts (partly)</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Compile-time proofs (partly)</b>: Contracts or refined types are proved before the program runs</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://en.wikipedia.org/wiki/V_(programming_language)?oldid=1388115266">V (programming language), Wikipedia</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>First appeared | 20 June 2019</q> </dd><dt>Creator, Also vlang</dt><dd><q>V, also known as vlang, is an in-development statically typed, compiled programming language created by Alexander Medvednikov in early 2019.</q> </dd><dt>Paradigm functional, Paradigm imperative, Paradigm concurrent</dt><dd><q>functional, imperative, structured, concurrent</q> </dd><dt>In development</dt><dd><q>released under the MIT License, and currently in beta</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/vlang/v/master/doc/docs.md">V Documentation, vlang/v</a>, read 2026-12-27
+        <dl><dt>Typing, Description, Influenced by Go, Influenced by Oberon, Influenced by Rust, Influenced by Swift, Influenced by Kotlin</dt><dd><q>V is a statically typed compiled programming language designed for building maintainable software. It&#39;s similar to Go and its design has also been influenced by Oberon, Rust, Swift, Kotlin, and Python.</q> </dd><dt>Runtime overhead, Memory management, Memory safe</dt><dd><q>There are 4 ways to manage memory in V. The default is a minimal and a well performing tracing GC.</q> </dd><dt>Errors must be handled</dt><dd><q>the advantage is that errors can&#39;t be unhandled</q> </dd><dt>Exhaustive matching</dt><dd><q>Enum match must be exhaustive or have an `else` branch.</q> </dd><dt>Integer overflow caught</dt><dd><q>integer arithmetic wraps on overflow ... Two opt-in flags turn the runtime behaviors into panics</q> Only with the compiler flag -check-overflow</dd><dt>Immutable by default</dt><dd><q>In V, variables are immutable by default.</q> </dd><dt>Contracts</dt><dd><q>Experimental `requires` and `ensures` clauses specify a function&#39;s preconditions and postconditions.</q> Experimental; -prod builds remove the checks</dd><dt>Compile-time proofs</dt><dd><q>`v verify` can prove contracts, assertions, and arithmetic safety for its supported subset.</q> Experimental separate command for a subset of the language</dd></dl></li>
+        <li><a href="https://vlang.io">The V Programming Language, vlang.io</a>, read 2026-12-27
+        <dl><dt>Website</dt><dd><q>V is a simple, fast, safe, compiled language for developing maintainable software.</q> </dd><dt>Runtime overhead</dt><dd><q>V&#39;s main backend compiles to human readable C</q> </dd><dt>Memory safe</dt><dd><q>V does introduce some overhead for safety (such as array bounds checking, GC free)</q> </dd><dt>Null safe</dt><dd><q>No null (allowed in unsafe code)</q> </dd><dt>Errors must be handled</dt><dd><q>Option/Result and mandatory error checks</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#V">languages.yml (V), GitHub Linguist</a>, read 2026-12-27
+        <dl><dt>File extension .v</dt><dd><q>- &quot;.v&quot;</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/vlang/v/HEAD/README.md">V README</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Despite being at an early development stage, the V language is relatively stable</q> Before 1.0</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=v">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

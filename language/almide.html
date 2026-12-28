@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Almide programming language (2026) – Nikaia</title>
+        <meta name="description" content="Statically typed language for code that AI agents write and edit, compiled to WebAssembly and, through Rust, to native code. 2026, by Almide contributors. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/almide">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Almide programming language (2026)">
+        <meta property="og:description" content="Statically typed language for code that AI agents write and edit, compiled to WebAssembly and, through Rust, to native code.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/almide">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Almide</h1>
+        <p>Statically typed language for code that AI agents write and edit, compiled to WebAssembly and, through Rust, to native code.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/almide/almide">https://github.com/almide/almide</a></dd><dt>Year</dt><dd>2026, first publication</dd><dt>Created by</dt><dd>Almide contributors</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>Mostly made with AI (70 % of commits)</dd><dt>Used for</dt><dd>For AI agents, General purpose</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Small, like Koka</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>almide (WebAssembly; native through Rust)</dd><dt>File extensions</dt><dd>.almd</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe (partly)</b>: No access out of bounds or after free</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Errors must be handled</b>: An ignored failure is a compile error</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        <li><b>Structured concurrency</b>: A task cannot outlive the scope that started it</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/almide/almide/HEAD/LICENSE-MIT">Almide licence</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>Copyright (c) 2026 Almide contributors</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/almide/almide/HEAD/README.md">Almide README</a>, read 2026-12-27
+        <dl><dt>Typing, Website, Description</dt><dd><q>Almide is a statically typed programming language for code that AI agents write and edit. One source compiles directly to WebAssembly and, through Rust, to native binaries.</q> </dd><dt>File extension .almd</dt><dd><q>examples/order-total.almd</q> </dd><dt>Runtime overhead</dt><dd><q>through Rust, to native binaries. ... Perceus-style ownership inference, no GC, no lifetimes</q> </dd><dt>Errors must be handled</dt><dd><q>a bare fallible call is an error, never silent</q> </dd><dt>Structured concurrency</dt><dd><q>**Fan** — structured concurrency on threads natively</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/almide/almide/HEAD/docs/design/MEMORY-SAFETY.md">Almide: memory safety</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>where memory is allocated, where reference counts go up and down, and where bounds are checked.</q> </dd><dt>Memory safe</dt><dd><q>where reference counts go up and down, and where bounds are checked. ... is not proven yet.</q> bounds checks and automatic memory; the formal proof is incomplete</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/almide/almide/HEAD/docs/SPEC.md">Almide specification</a>, read 2026-12-27
+        <dl><dt>Null safe</dt><dd><q>There is **no** null literal.</q> </dd><dt>Exhaustive matching</dt><dd><q>**match must be exhaustive** (enforced by the type checker).</q> </dd><dt>Effects in types</dt><dd><q>Calling an `effect fn` from a non-`effect` function is a **compile error**, not a warning.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/almide/almide/HEAD/docs/status.md">Almide: status</a>, read 2026-12-27
+        <dl><dt>In development</dt><dd><q>Pre-1.0, under active development on `develop`</q> </dd><dt>Maturity today</dt><dd><q>Pre-1.0, under active development</q> </dd></dl></li>
+        <li><a href="https://github.com/almide/almide">Commit history of almide/almide</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 13,686 of 19,287 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=almide">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

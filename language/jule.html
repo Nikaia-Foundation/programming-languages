@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Jule programming language (2021) – Nikaia</title>
+        <meta name="description" content="Systems language with a Go-like design, reference counting, and direct use of C and C++ code. 2021, by Mertcan Davulcu. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/jule">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Jule programming language (2021)">
+        <meta property="og:description" content="Systems language with a Go-like design, reference counting, and direct use of C and C++ code.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/jule">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Jule</h1>
+        <p>Systems language with a Go-like design, reference counting, and direct use of C and C++ code.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://jule.dev">https://jule.dev</a></dd><dt>Year</dt><dd>2021, first implementation</dd><dt>Created by</dt><dd>Mertcan Davulcu</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose, Assembly &amp; IR</dd><dt>Paradigms</dt><dd>concurrent</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>julec, output in C++</dd><dt>File extensions</dt><dd>.jule</dd><dt>Influenced by</dt><dd><a href="go">Go</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe (partly)</b>: No access out of bounds or after free</li>
+        <li><b>Errors must be handled (partly)</b>: An ignored failure is a compile error</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://pldb.io/concepts/jule.html">Jule, PLDB</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>created in 2021 by Mertcan Davulcu</q> </dd><dt>Typing</dt><dd><q>Jule is the simple, efficient, statically typed and compiled system programming language.</q> </dd><dt>Runtime overhead</dt><dd><q>statically typed and compiled system programming language</q> Compiled, with ordinary reference counting</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/julelang/jule/HEAD/README.md">README.md, julelang/jule (GitHub)</a>, read 2026-12-27
+        <dl><dt>Description, Website</dt><dd><q>Simple and safe programming language with built-in concurrency, first-class C/C++ interoperability and powerful compile-time capabilities.</q> </dd><dt>In development</dt><dd><q>Jule does not have a stable release yet</q> </dd><dt>Maturity today</dt><dd><q>Jule does not have a stable release yet and continues to improve with each commit.</q> </dd></dl></li>
+        <li><a href="https://manual.jule.dev/the-mission">The mission, Jule manual</a>, read 2026-12-27
+        <dl><dt>Influenced by Go</dt><dd><q>Jule is heavily influenced by Go</q> </dd><dt>Memory safe</dt><dd><q>Like Go, Jule performs runtime checks for boundary violations and nil dereferencing, ensuring baseline memory safety.</q> Unsafe code can bypass the checks</dd></dl></li>
+        <li><a href="https://manual.jule.dev/concurrency/">Concurrency, Jule manual</a>, read 2026-12-27
+        <dl><dt>Paradigm concurrent</dt><dd><q>In Jule, concurrency is built-in</q> </dd></dl></li>
+        <li><a href="https://manual.jule.dev/getting-started/first-project">First project, Jule manual</a>, read 2026-12-27
+        <dl><dt>File extension .jule</dt><dd><q>Jule source code is written in files with the .jule extension.</q> </dd></dl></li>
+        <li><a href="https://manual.jule.dev/memory/management">Memory management, Jule manual</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>Jule uses reference counting for heap allocations.</q> </dd></dl></li>
+        <li><a href="https://manual.jule.dev/memory/immutability">Immutability, Jule manual</a>, read 2026-12-27
+        <dl><dt>Immutable by default</dt><dd><q>by default, variables are immutable</q> </dd></dl></li>
+        <li><a href="https://manual.jule.dev/error-handling/fallible-functions">Fallible functions, Jule manual</a>, read 2026-12-27
+        <dl><dt>Errors must be handled</dt><dd><q>Errors must be handled. ... if there is an error, your program will panic, or the handler will be executed.</q> Without a handler the program panics</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=jule">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

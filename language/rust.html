@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Rust programming language (2012) – Nikaia</title>
+        <meta name="description" content="Offers memory safety without a garbage collector, through ownership and borrowing. 2012, by Graydon Hoare, Mozilla. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/rust">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Rust programming language (2012)">
+        <meta property="og:description" content="Offers memory safety without a garbage collector, through ownership and borrowing.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/rust">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Rust</h1>
+        <p>Offers memory safety without a garbage collector, through ownership and borrowing.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://www.rust-lang.org">https://www.rust-lang.org</a></dd><dt>Year</dt><dd>2012, first release</dd><dt>Created by</dt><dd>Graydon Hoare, Mozilla</dd><dt>Maturity today</dt><dd>Established</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>imperative, functional, concurrent</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>rustc</dd><dt>File extensions</dt><dd>.rs</dd><dt>Influenced by</dt><dd><a href="cpp">C++</a>, <a href="ocaml">OCaml</a>, <a href="haskell">Haskell</a></dd><dt>Influence on</dt><dd><a href="cairo">Cairo</a>, <a href="carbon">Carbon</a>, <a href="gleam">Gleam</a>, <a href="mojo">Mojo</a>, <a href="move">Move</a>, <a href="swift">Swift</a>, <a href="v">V</a>, <a href="wgsl">WGSL</a>, <a href="zig">Zig</a>, <a href="ad-astra">Ad Astra</a>, <a href="aicore">AICore</a>, <a href="aiken">Aiken</a>, <a href="aiscript">AIScript</a>, <a href="amber">Amber</a>, <a href="ante">Ante</a>, <a href="austral">Austral</a>, <a href="ballerina">Ballerina</a>, <a href="borgo">Borgo</a>, <a href="cadence">Cadence</a>, <a href="carp">Carp</a>, <a href="chelis">Chelis</a>, <a href="circle">Circle</a>, <a href="cobaltc">CobaltC</a>, <a href="cpl-cordell">CPL (Cordell)</a>, <a href="erg">Erg</a>, <a href="fe">Fe</a>, <a href="filament">Filament</a>, <a href="flix">Flix</a>, <a href="guppy">Guppy</a>, <a href="ink-contracts">ink!</a>, <a href="inko">Inko</a>, <a href="jock">Jock</a>, <a href="keel-lang">Keel (Horace Hoff)</a>, <a href="koto">Koto</a>, <a href="kodo">Kōdo</a>, <a href="leo">Leo</a>, <a href="lisette">Lisette</a>, <a href="loon">Loon</a>, <a href="mach">Mach</a>, <a href="modula-9">Modula-9</a>, <a href="moonbit">MoonBit</a>, <a href="neuro">Neuro</a>, <a href="noir">Noir</a>, <a href="rattle">Rattle</a>, <a href="rhai">Rhai</a>, <a href="rue">Rue</a>, <a href="rue-chia">Rue (Chia)</a>, <a href="rune">Rune</a>, <a href="sage">Sage</a>, <a href="spade">Spade</a>, <a href="sway">Sway</a>, <a href="thermite">Thermite</a>, <a href="toka">Toka</a>, <a href="tolk">Tolk</a>, <a href="tyrus">Tyrus</a>, <a href="verus">Verus</a>, <a href="veryl">Veryl</a>, <a href="vow">Vow</a>, <a href="wado">Wado</a>, <a href="whiley">Whiley</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>No data races</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Errors must be handled</b>: An ignored failure is a compile error</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught (partly)</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Crash isolation (partly)</b>: A failing task does not stop the others</li>
+        <li><b>Structured concurrency (partly)</b>: A task cannot outlive the scope that started it</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://doc.rust-lang.org/stable/releases.html">Rust Release Notes (rust-lang.org)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>Version 0.1 (2012-01-20)</q> First public release; version 1.0 followed in 2015.</dd><dt>Maturity today</dt><dd><q>Version 1.101.0 (2026-12-24)</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Rust_(programming_language)?oldid=1393141492">Rust (programming language) (Wikipedia)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>On January 20, 2012, Rust 0.1 became the first public release for Windows, Linux, and macOS.</q> </dd><dt>Creator</dt><dd><q>Software developer Graydon Hoare created Rust in 2006 while working at Mozilla</q> </dd><dt>Paradigm imperative</dt><dd><q>Multi-paradigm: concurrent functional generic imperative structured</q> </dd></dl></li>
+        <li><a href="https://www.technologyreview.com/2023/02/14/1067869/rust-worlds-fastest-growing-programming-language/">How Rust went from a side project to the world&#39;s most-loved programming language (MIT Technology Review, 2023)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>In 2006, Hoare was a 29-year-old computer programmer working for Mozilla ... In 2009, Mozilla decided to officially sponsor Rust.</q> </dd></dl></li>
+        <li><a href="https://rustfoundation.org/">Rust Foundation</a>, read 2026-12-27
+        <dl><dt>Website</dt><dd><q>The Rust Foundation is the nonprofit steward of the Rust programming language</q> </dd></dl></li>
+        <li><a href="https://www.rust-lang.org/">Rust Programming Language (rust-lang.org)</a>, read 2026-12-27
+        <dl><dt>Website</dt><dd><q>Rust is truly a community effort, and we welcome contribution from hobbyists and production users</q> </dd></dl></li>
+        <li><a href="https://doc.rust-lang.org/book/ch04-00-understanding-ownership.html">Understanding Ownership (The Rust Programming Language)</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>It enables Rust to make memory safety guarantees without needing a garbage collector</q> </dd><dt>Description</dt><dd><q>we’ll talk about ownership as well as several related features: borrowing</q> </dd></dl></li>
+        <li><a href="https://doc.rust-lang.org/book/ch13-00-functional-features.html">Functional Language Features (The Rust Programming Language)</a>, read 2026-12-27
+        <dl><dt>Paradigm functional</dt><dd><q>one significant influence is functional programming</q> </dd></dl></li>
+        <li><a href="https://doc.rust-lang.org/book/ch16-00-concurrency.html">Fearless Concurrency (The Rust Programming Language)</a>, read 2026-12-27
+        <dl><dt>Paradigm concurrent</dt><dd><q>Handling concurrent programming safely and efficiently is another of Rust&#39;s major goals.</q> </dd></dl></li>
+        <li><a href="https://doc.rust-lang.org/book/ch03-02-data-types.html">Data Types (The Rust Programming Language)</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Rust is a statically typed language</q> </dd><dt>Runtime overhead, Memory safe</dt><dd><q>If the index is greater than or equal to the length, Rust will panic. This check has to happen at runtime ... This is an example of Rust’s memory safety principles in action.</q> </dd><dt>Integer overflow caught</dt><dd><q>When you’re compiling in debug mode, Rust includes checks for integer overflow that cause your program to panic at runtime</q> Debug builds only by default; release builds wrap</dd></dl></li>
+        <li><a href="https://doc.rust-lang.org/reference/influences.html">Influences (The Rust Reference)</a>, read 2026-12-27
+        <dl><dt>Influenced by OCaml</dt><dd><q>SML, OCaml: algebraic data types, pattern matching, type inference</q> </dd><dt>Influenced by C++</dt><dd><q>C++: references, RAII, smart pointers, move semantics</q> </dd><dt>Influenced by Haskell</dt><dd><q>Haskell (GHC): typeclasses, type families</q> </dd></dl></li>
+        <li><a href="https://doc.rust-lang.org/book/ch01-02-hello-world.html">Hello, World! (The Rust Programming Language)</a>, read 2026-12-27
+        <dl><dt>File extension .rs</dt><dd><q>Rust files always end with the .rs extension.</q> </dd><dt>Runtime overhead</dt><dd><q>Rust is an ahead-of-time compiled language</q> </dd></dl></li>
+        <li><a href="https://doc.rust-lang.org/rustc/what-is-rustc.html">The rustc book</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>Compilers take your source code and produce binary code</q> </dd></dl></li>
+        <li><a href="https://doc.rust-lang.org/book/ch04-01-what-is-ownership.html">The Rust Book: What Is Ownership?</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>Rust uses a third approach: Memory is managed through a system of ownership with a set of rules that the compiler checks.</q> </dd></dl></li>
+        <li><a href="https://doc.rust-lang.org/book/ch20-01-unsafe-rust.html">The Rust Book: Unsafe Rust</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>All the code we’ve discussed so far has had Rust’s memory safety guarantees</q> Outside unsafe blocks</dd></dl></li>
+        <li><a href="https://doc.rust-lang.org/nomicon/races.html">The Rustonomicon: Data Races</a>, read 2026-12-27
+        <dl><dt>No data races</dt><dd><q>Safe Rust guarantees an absence of data races</q> </dd></dl></li>
+        <li><a href="https://doc.rust-lang.org/book/ch06-01-defining-an-enum.html">The Rust Book: Defining an Enum</a>, read 2026-12-27
+        <dl><dt>Null safe</dt><dd><q>Rust does not have nulls, but it does have an enum</q> </dd></dl></li>
+        <li><a href="https://doc.rust-lang.org/book/ch09-00-error-handling.html">The Rust Book: Error Handling</a>, read 2026-12-27
+        <dl><dt>Errors must be handled</dt><dd><q>Rust requires you to acknowledge the possibility of an error and take some action before your code will compile.</q> </dd></dl></li>
+        <li><a href="https://doc.rust-lang.org/book/ch06-02-match.html">The Rust Book: match</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>Matches in Rust are exhaustive</q> </dd></dl></li>
+        <li><a href="https://doc.rust-lang.org/book/ch03-01-variables-and-mutability.html">The Rust Book: Variables and Mutability</a>, read 2026-12-27
+        <dl><dt>Immutable by default</dt><dd><q>by default, variables are immutable</q> </dd></dl></li>
+        <li><a href="https://doc.rust-lang.org/std/thread/fn.scope.html">Rust standard library: thread::scope</a>, read 2026-12-27
+        <dl><dt>Structured concurrency</dt><dd><q>the scope guarantees all threads will be joined at the end of the scope</q> Opt-in with std::thread::scope</dd></dl></li>
+        <li><a href="https://doc.rust-lang.org/std/thread/index.html">Rust standard library: thread</a>, read 2026-12-27
+        <dl><dt>Crash isolation</dt><dd><q>If the panic is not caught the thread will exit, but the panic may optionally be detected from a different thread with join.</q> Contains thread panics when unwinding; threads share memory</dd></dl></li>
+        <li><a href="https://www.tiobe.com/tiobe-index/">TIOBE Index</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Rust has re-entered the top 10, reaching its highest position ever at number 9</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=rust">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

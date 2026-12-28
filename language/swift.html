@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Swift programming language (2014) – Nikaia</title>
+        <meta name="description" content="Multiplatform language from Apple with built-in support for asynchronous and parallel code. 2014, by Chris Lattner, Apple. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/swift">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Swift programming language (2014)">
+        <meta property="og:description" content="Multiplatform language from Apple with built-in support for asynchronous and parallel code.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/swift">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Swift</h1>
+        <p>Multiplatform language from Apple with built-in support for asynchronous and parallel code.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://www.swift.org">https://www.swift.org</a></dd><dt>Year</dt><dd>2014, first release</dd><dt>Created by</dt><dd>Chris Lattner, Apple</dd><dt>Maturity today</dt><dd>Established</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>imperative, object-oriented, functional, concurrent</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Medium, like Go</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>Swift compiler (swiftc, LLVM)</dd><dt>File extensions</dt><dd>.swift</dd><dt>Not to be confused</dt><dd>Not the parallel scripting language that is also called Swift.</dd><dt>Influenced by</dt><dd><a href="objective-c">Objective-C</a>, <a href="rust">Rust</a>, <a href="haskell">Haskell</a>, <a href="ruby">Ruby</a>, <a href="python">Python</a></dd><dt>Influence on</dt><dd><a href="mojo">Mojo</a>, <a href="v">V</a>, <a href="amber">Amber</a>, <a href="birch">Birch</a>, <a href="cadence">Cadence</a>, <a href="cangjie">Cangjie</a>, <a href="gravity">Gravity</a>, <a href="hylo">Hylo</a>, <a href="jock">Jock</a>, <a href="motoko">Motoko</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>No data races (partly)</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Errors must be handled</b>: An ignored failure is a compile error</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default (partly)</b>: A value changes only where marked</li>
+        <li><b>Structured concurrency (partly)</b>: A task cannot outlive the scope that started it</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://www.apple.com/newsroom/2014/06/02Apple-Releases-iOS-8-SDK-With-Over-4-000-New-APIs/">Apple Releases iOS 8 SDK With Over 4,000 New APIs, Apple Newsroom, 2014</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>June 2, 2014 ... A beta version of Swift is available immediately for iOS and OS X Developer Program members</q> </dd></dl></li>
+        <li><a href="https://nondot.org/sabre/">Chris Lattner&#39;s homepage</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>I started work on the Swift Programming Language (wikipedia) in July of 2010.</q> </dd><dt>Influenced by Objective-C, Influenced by Rust, Influenced by Haskell, Influenced by Ruby, Influenced by Python</dt><dd><q>drawing ideas from Objective-C, Rust, Haskell, Ruby, Python, C#, CLU, and far too many others to list</q> </dd></dl></li>
+        <li><a href="https://www.swift.org">Swift.org</a>, read 2026-12-27
+        <dl><dt>Paradigm object-oriented, Paradigm functional</dt><dd><q>Swift supports object-oriented, functional, and generic programming patterns</q> </dd><dt>Website, Description</dt><dd><q>Swift is the powerful, flexible, multiplatform programming language.</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Swift_(programming_language)?oldid=1389721434">Swift (programming language), Wikipedia</a>, read 2026-12-27
+        <dl><dt>Paradigm imperative</dt><dd><q>protocol-oriented, object-oriented, functional, imperative, block structured, declarative, concurrent</q> </dd><dt>Typing</dt><dd><q>Typing discipline | Static, strong, inferred</q> </dd><dt>Not to be confused, Description</dt><dd><q>This article is about the Apple programming language; not to be confused with Swift (parallel scripting language)</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/swiftlang/swift-book/main/TSPL.docc/LanguageGuide/Concurrency.md">Concurrency, The Swift Programming Language</a>, read 2026-12-27
+        <dl><dt>Paradigm concurrent, Description</dt><dd><q>Swift has built-in support for writing asynchronous and parallel code in a structured way.</q> </dd><dt>No data races</dt><dd><q>Swift detects and prevents data races, and most data races produce a compile-time error.</q> most at compile time, some only at run time; Swift 6</dd><dt>Structured concurrency</dt><dd><q>this approach is called *structured concurrency*. ... you can&#39;t forget to wait for its child tasks to complete.</q> task groups and async let; unstructured tasks also exist</dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Swift">languages.yml (Swift), GitHub Linguist</a>, read 2026-12-27
+        <dl><dt>File extension .swift</dt><dd><q>- &quot;.swift&quot;</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/swiftlang/swift-book/main/TSPL.docc/LanguageGuide/AutomaticReferenceCounting.md">The Swift Programming Language: Automatic Reference Counting</a>, read 2026-12-27
+        <dl><dt>Memory management, Runtime overhead</dt><dd><q>Swift uses *Automatic Reference Counting* (ARC) to track and manage your app&#39;s memory usage.</q> </dd></dl></li>
+        <li><a href="https://www.swift.org/documentation/swift-compiler/">Swift Compiler</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>LLVM can continue to optimize it and generate machine code.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/swiftlang/swift-book/main/TSPL.docc/LanguageGuide/MemorySafety.md">The Swift Programming Language: Memory Safety</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>Swift ensures that variables are initialized before they&#39;re used, memory isn&#39;t accessed after it&#39;s been deallocated, and array indices are checked for out-of-bounds errors.</q> </dd></dl></li>
+        <li><a href="https://www.swift.org/about/">About Swift</a>, read 2026-12-27
+        <dl><dt>Null safe</dt><dd><q>by default Swift objects can never be nil, and trying to make or use a nil object results in a compile-time error</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/swiftlang/swift-book/main/TSPL.docc/LanguageGuide/ErrorHandling.md">The Swift Programming Language: Error Handling</a>, read 2026-12-27
+        <dl><dt>Errors must be handled</dt><dd><q>any code that calls this method must either handle the errors</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/swiftlang/swift-book/main/TSPL.docc/LanguageGuide/ControlFlow.md">The Swift Programming Language: Control Flow</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>Every `switch` statement must be *exhaustive*.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/swiftlang/swift-book/main/TSPL.docc/LanguageGuide/AdvancedOperators.md">The Swift Programming Language: Advanced Operators</a>, read 2026-12-27
+        <dl><dt>Integer overflow caught</dt><dd><q>arithmetic operators in Swift don&#39;t overflow by default. Overflow behavior is trapped and reported as an error.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/swiftlang/swift-book/main/TSPL.docc/LanguageGuide/Functions.md">The Swift Programming Language: Functions</a>, read 2026-12-27
+        <dl><dt>Immutable by default</dt><dd><q>Function parameters are constants by default.</q> only parameters; variables choose let or var</dd></dl></li>
+        <li><a href="https://www.tiobe.com/tiobe-index/">TIOBE Index</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Swift | 0.97%</q> </dd></dl></li>
+        <li><a href="https://redmonk.com/sogrady/2025/06/18/language-rankings-1-25/">RedMonk language rankings</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>11 Swift</q> </dd></dl></li>
+        <li><a href="https://www.swift.org/blog/">Swift blog</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Swift 6.4 is now available.</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=swift">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

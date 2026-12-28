@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Jacquard programming language (2026) – Nikaia</title>
+        <meta name="description" content="Small language in which every function signature lists its outside effects; meant for programs written by models and reviewed by people. 2026, by FriendMachine. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/jacquard">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Jacquard programming language (2026)">
+        <meta property="og:description" content="Small language in which every function signature lists its outside effects; meant for programs written by models and reviewed by people.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/jacquard">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Jacquard</h1>
+        <p>Small language in which every function signature lists its outside effects; meant for programs written by models and reviewed by people.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://jacquardlang.org/">https://jacquardlang.org/</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>FriendMachine</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained, Research language, In development</dd><dt>Use of AI</dt><dd>Partly made with AI (16 % of commits)</dd><dt>Used for</dt><dd>For AI agents</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>static</dd><dt>Implementation described</dt><dd>Jacquard Core 0.4</dd><dt>File extensions</dt><dd>.jac, .jqd</dd><dt>Influenced by</dt><dd><a href="unison">Unison</a>, <a href="koka">Koka</a>, <a href="racket">Racket</a>, <a href="haskell">Haskell</a>, <a href="ocaml">OCaml</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        <li><b>Structured concurrency (partly)</b>: A task cannot outlive the scope that started it</li>
+        <li><b>Sandboxed (partly)</b>: No access to files or network unless granted</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://jacquardlang.org/">Jacquard website (FriendMachine)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>Installs Core 0.4.0 (18 December 2026)</q> Date of version 0.4.0; agentlanguages.dev lists the project from July 2026.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/FriendMachine/jacquard-lang/HEAD/README.md">Jacquard README</a>, read 2026-12-27
+        <dl><dt>Creator, Description, Website, Research language</dt><dd><q>Jacquard is a FriendMachine research project for running, reviewing, simulating, and trusting programs written by models and reviewed by people.</q> </dd><dt>Description, Effects in types</dt><dd><q>it is a small programming language where every function signature lists the outside-world effects the function may perform</q> </dd><dt>Typing, Exhaustive matching</dt><dd><q>type/effect inference, rows, manifests, exhaustiveness.</q> </dd><dt>Paradigm functional, Influenced by Unison, Influenced by Koka, Influenced by Racket, Influenced by Haskell, Influenced by OCaml</dt><dd><q>The design borrows deliberately from languages whose ASTs and semantics were studied during planning ... Unison: effects carried on function arrows ... Koka: effect rows, uncurried arrows ... Racket: scope-set hygiene for quoted code. ... Haskell: strict evaluation as the verdict on laziness ... OCaml: the host language</q> </dd><dt>File extension .jac, File extension .jqd</dt><dd><q>accepts public `.jac` or lower-level `.jqd` files and produces standalone native binaries by emitting C</q> </dd><dt>Sandboxed</dt><dd><q>the runtime refuses any effect you have not granted on the command line</q> runtime grants only; native code is not isolated</dd><dt>In development</dt><dd><q>is a research prototype, not a production language</q> </dd><dt>Maturity today</dt><dd><q>research prototype</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/FriendMachine/jacquard-lang/HEAD/docs/release/0.4/LIMITS.md">Jacquard 0.4 limits</a>, read 2026-12-27
+        <dl><dt>Structured concurrency</dt><dd><q>Structured concurrency is cooperatively scheduled in the interpreter</q> interpreter only, cooperative scheduling</dd></dl></li>
+        <li><a href="https://agentlanguages.dev/languages/jacquard.md">agentlanguages.dev: jacquard</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd><q>development as largely model-assisted</q> The catalogue reports the author&#39;s description; 16 % of the commits credit an AI.</dd></dl></li>
+        <li><a href="https://github.com/FriendMachine/jacquard-lang">Commit history of FriendMachine/jacquard-lang</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 64 of 391 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=jacquard">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

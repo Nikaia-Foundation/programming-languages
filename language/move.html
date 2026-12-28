@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Move programming language (2019) – Nikaia</title>
+        <meta name="description" content="Smart-contract language, first built for the Libra (Diem) blockchain, that represents digital assets as resources. 2019, by Sam Blackshear and others (Facebook). Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/move">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Move programming language (2019)">
+        <meta property="og:description" content="Smart-contract language, first built for the Libra (Diem) blockchain, that represents digital assets as resources.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/move">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Move</h1>
+        <p>Smart-contract language, first built for the Libra (Diem) blockchain, that represents digital assets as resources.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://move-language.github.io/move/">https://move-language.github.io/move/</a></dd><dt>Year</dt><dd>2019, first publication</dd><dt>Created by</dt><dd>Sam Blackshear and others (Facebook)</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Smart contracts</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>Move VM</dd><dt>File extensions</dt><dd>.move</dd><dt>Influenced by</dt><dd><a href="rust">Rust</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default (partly)</b>: A value changes only where marked</li>
+        <li><b>Contracts</b>: Preconditions, postconditions or invariants in the language</li>
+        <li><b>Compile-time proofs (partly)</b>: Contracts or refined types are proved before the program runs</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://diem-developers-components.netlify.app/papers/diem-move-a-language-with-programmable-resources/2019-06-18.pdf">Blackshear et al.: Move: A Language With Programmable Resources (2019)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>We present Move, a safe and flexible programming language for the Libra Blockchain</q> The date is in the file name of the paper: 2019-06-18.</dd><dt>Creator</dt><dd><q>Sam Blackshear, Evan Cheng, David L. Dill, Victor Gao, Ben Maurer</q> </dd><dt>Typing</dt><dd><q>These safety guarantees are enforced statically by Move’s type system.</q> </dd><dt>Paradigm imperative</dt><dd><q>Modules can invoke procedures declared by other modules</q> Procedural structure; the language also has assignment and while loops.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/move-language/move-on-aptos/main/README.md">Move on Aptos README</a>, read 2026-12-27
+        <dl><dt>Creator, Description</dt><dd><q>programming language for writing safe smart contracts originally developed at Facebook to power the Diem blockchain</q> </dd></dl></li>
+        <li><a href="https://move-language.github.io/move/">The Move Book (move-language project)</a>, read 2026-12-27
+        <dl><dt>Description, Influenced by Rust, Website</dt><dd><q>by using resource types with move (hence the name) semantics as an explicit representation of digital assets</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Move">Linguist languages.yml: Move (GitHub)</a>, read 2026-12-27
+        <dl><dt>File extension .move</dt><dd><q>.move</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/move-language/move/main/language/documentation/book/src/introduction.md">The Move Book source: Introduction (move-language/move)</a>, read 2026-12-27
+        <dl><dt>Influenced by Rust</dt><dd><q>Move takes its cue from [Rust](https://www.rust-lang.org/) by using resource types with move (hence the name) semantics</q> </dd></dl></li>
+        <li><a href="https://move-book.com/move-basics/ownership-and-scope/">The Move Book: Ownership and Scope</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>Every value has exactly one owner - the scope in which it is defined.</q> </dd></dl></li>
+        <li><a href="https://developers.diem.com/papers/diem-move-a-language-with-programmable-resources/2020-05-26.pdf">Move: A Language With Programmable Resources</a>, read 2026-12-27
+        <dl><dt>Runtime overhead, Memory safe</dt><dd><q>The bytecode is checked on-chain for resource, type, and memory safety by a bytecode verifier ... and then executed directly by a bytecode interpreter.</q> </dd></dl></li>
+        <li><a href="https://move-book.com/reference/primitive-types/integers/">The Move Reference: Integers</a>, read 2026-12-27
+        <dl><dt>Integer overflow caught</dt><dd><q>All arithmetic operations abort instead of behaving in a way that mathematical integers would not (e.g., overflow, underflow, divide-by-zero).</q> </dd></dl></li>
+        <li><a href="https://move-book.com/reference/control-flow/pattern-matching/">The Move Reference: Pattern Matching</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>If the series of match arms is not exhaustive, the compiler will raise an error.</q> Move 2024 edition (Sui)</dd></dl></li>
+        <li><a href="https://move-book.com/move-basics/option/">The Move Book: Option</a>, read 2026-12-27
+        <dl><dt>Null safe</dt><dd><q>The possibility of absence becomes part of the type</q> </dd></dl></li>
+        <li><a href="https://move-book.com/reference/variables">The Move Reference: Local Variables and Scope</a>, read 2026-12-27
+        <dl><dt>Immutable by default</dt><dd><q>To modify a local variable after it is assigned, or to borrow it mutably (&amp;mut), it must be declared as mut.</q> Move 2024 edition (Sui); not in every Move dialect</dd></dl></li>
+        <li><a href="https://arxiv.org/pdf/2110.08362">Fast and Reliable Formal Verification of Smart Contracts with the Move Prover</a>, read 2026-12-27
+        <dl><dt>Contracts</dt><dd><q>The language supports specifying pre-, post-, and aborts conditions of functions</q> </dd><dt>Compile-time proofs</dt><dd><q>The Move Prover (MVP) is a formal verifier for smart contracts written in the Move programming language.</q> proved by the separately run Move Prover</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/MystenLabs/sui/HEAD/README.md">Sui README</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>supports smart contracts written in the [Move programming language]</q> Production use on the Sui blockchain</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/aptos-labs/aptos-core/HEAD/README.md">Aptos README</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Built with Move to create a home for developers building next-gen applications.</q> Production use on the Aptos blockchain</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=move">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

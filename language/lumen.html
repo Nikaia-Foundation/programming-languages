@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Lumen programming language (2026) – Nikaia</title>
+        <meta name="description" content="Language for AI agent workflows whose source files can be Markdown documents with code blocks. 2026, by Lumen contributors. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/lumen">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Lumen programming language (2026)">
+        <meta property="og:description" content="Language for AI agent workflows whose source files can be Markdown documents with code blocks.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/lumen">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Lumen</h1>
+        <p>Language for AI agent workflows whose source files can be Markdown documents with code blocks.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://alliecatowo.github.io/lumen/">https://alliecatowo.github.io/lumen/</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Lumen contributors</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>Mostly made with AI</dd><dt>Used for</dt><dd>For AI agents</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Bytecode VM, like Java</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>Bytecode on a register machine, with JIT</dd><dt>File extensions</dt><dd>.lm, .lm.md, .lumen</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/alliecatowo/lumen/HEAD/CHANGELOG.md">Lumen changelog</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>## [0.1.0] - 2026-02-12</q> </dd><dt>Runtime overhead</dt><dd><q>JIT: only cells proven equivalent to the interpreter are compiled</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/alliecatowo/lumen/HEAD/LICENSE">Lumen licence</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Copyright (c) 2026 Lumen contributors</q> </dd></dl></li>
+        <li><a href="https://alliecatowo.github.io/lumen/">Lumen website (Lumen contributors)</a>, read 2026-12-27
+        <dl><dt>Website</dt><dd><q>Copyright 2026 Lumen contributors</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/alliecatowo/lumen/HEAD/SPEC.md">Lumen specification</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Lumen is a statically typed programming language for AI-native systems.</q> </dd><dt>Paradigm imperative</dt><dd><q>`let mut` allows reassignment.</q> </dd><dt>Exhaustive matching</dt><dd><q>The compiler checks that match on an enum covers all variants.</q> </dd><dt>Immutable by default</dt><dd><q>`let` introduces a binding. `let mut` allows reassignment.</q> </dd><dt>Effects in types</dt><dd><q>Cells declare which effects they may perform</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/alliecatowo/lumen/HEAD/README.md">Lumen README</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>Build deterministic agent workflows with static types, first-class AI primitives, and markdown-native source files.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/alliecatowo/lumen/HEAD/AGENTS.md">Lumen repository, AGENTS.md</a>, read 2026-12-27
+        <dl><dt>Description, File extension .lm, File extension .lm.md, File extension .lumen</dt><dd><q>Source files can be markdown (`.lm.md`) with fenced Lumen code blocks, raw source (`.lm`), or markdown-native (`.lumen`).</q> </dd><dt>Runtime overhead</dt><dd><q>The compiler produces LIR bytecode executed on a register-based VM.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/alliecatowo/lumen/HEAD/rust/lumen-runtime/src/vm/values.rs">Lumen virtual machine source</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>cheap cloning via reference counting.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/alliecatowo/lumen/HEAD/ROADMAP.md">Lumen roadmap</a>, read 2026-12-27
+        <dl><dt>In development, Maturity today</dt><dd><q>alpha; not yet production-ready</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/alliecatowo/lumen/HEAD/CONTRIBUTING.md">alliecatowo/lumen CONTRIBUTING.md</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd><q>Contributions should be produced through coding agents</q> </dd><dt>Use of AI</dt><dd><q>this project tracks how far agentic workflows can go without hand-tuned code</q> </dd></dl></li>
+        <li><a href="https://github.com/alliecatowo/lumen">Commit history of alliecatowo/lumen</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 153 of 462 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=lumen">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

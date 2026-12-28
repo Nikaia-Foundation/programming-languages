@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>ABC programming language (1987) – Nikaia</title>
+        <meta name="description" content="Interactive teaching language from CWI Amsterdam, meant to replace BASIC; Python took its indentation from it. 1987, by Leo Geurts, Lambert Meertens, Steven Pemberton (CWI). Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/abc">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="ABC programming language (1987)">
+        <meta property="og:description" content="Interactive teaching language from CWI Amsterdam, meant to replace BASIC; Python took its indentation from it.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/abc">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>ABC</h1>
+        <p>Interactive teaching language from CWI Amsterdam, meant to replace BASIC; Python took its indentation from it.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://homepages.cwi.nl/~steven/abc/">https://homepages.cwi.nl/~steven/abc/</a></dd><dt>Year</dt><dd>1987, first publication</dd><dt>Created by</dt><dd>Leo Geurts, Lambert Meertens, Steven Pemberton (CWI)</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained, Research language</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose, Teaching</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>ABC interpreter (CWI)</dd><dt>Not to be confused</dt><dd>Its earlier versions were called B, unrelated to the B that preceded C.</dd><dt>Influenced by</dt><dd><a href="algol-68">ALGOL 68</a></dd><dt>Influence on</dt><dd><a href="python">Python</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://homepages.cwi.nl/~steven/abc/publications.html">ABC publications list - CWI</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>This article is the first place to go if you want to know more about ABC. ... Software, Vol. 4, No. 1, January 1987, pp. 56-64</q> Pemberton, &quot;An Alternative Simple Language and Environment for PCs&quot;. Development began in the early 1980s; earlier versions were published under the name B.</dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/ABC_(programming_language)?oldid=1325980803">ABC (programming language) - Wikipedia</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>Designed by | Leo Geurts, Lambert Meertens, Steven Pemberton | Developer | Centrum Wiskunde &amp; Informatica (CWI) | First appeared | January 1987</q> </dd><dt>Influenced by ALGOL 68</dt><dd><q>Influenced by | SETL, ALGOL 68</q> </dd><dt>Research language</dt><dd><q>developed at Centrum Wiskunde &amp; Informatica (CWI), in Amsterdam, Netherlands by Leo Geurts, Lambert Meertens, and Steven Pemberton</q> CWI is the Dutch national research institute for mathematics and computer science.</dd><dt>Maturity today</dt><dd><q>ABC had a major influence on the design of the Python language</q> No longer maintained; of historic interest. The source repository had no commits in the last 12 months.</dd></dl></li>
+        <li><a href="https://homepages.cwi.nl/~steven/abc/language.html">The ABC language - CWI</a>, read 2026-12-27
+        <dl><dt>Paradigm imperative</dt><dd><q>ABC is an imperative language originally designed as a replacement for BASIC</q> </dd><dt>Not to be confused</dt><dd><q>The previous versions were called B (not to be confused with the predecessor of C).</q> </dd></dl></li>
+        <li><a href="https://homepages.cwi.nl/~steven/abc/">The ABC Programming Language: a short introduction - Steven Pemberton, CWI</a>, read 2026-12-27
+        <dl><dt>Website, Description</dt><dd><q>Steven Pemberton, CWI, Amsterdam</q> </dd><dt>Description</dt><dd><q>ABC is an interactive programming language and environment for personal computing, originally intended as a good replacement for BASIC.</q> </dd></dl></li>
+        <li><a href="https://python-history.blogspot.com/2009/02/early-language-design-and-development.html">Early Language Design and Development - Guido van Rossum, The History of Python</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>ABC was meant to be a teaching language, a replacement for BASIC ... Python&#39;s use of indentation comes directly from ABC</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/gvanrossum/abc-unix/master/btr/i1btr.c">CWI ABC source for Unix: btr/i1btr.c, release btree</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>if (Refcnt(pnode) &lt; Maxrefcnt &amp;&amp; --Refcnt(pnode) EQ 0) { ... freemem((ptr) pnode);</q> Values are reference-counted trees</dd></dl></li>
+        <li><a href="https://homepages.cwi.nl/~steven/abc/programmers/introduction.html">An Introduction to ABC for programmers (CWI)</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>The implementation of ABC is an interpreter, which means of course that programs run slower than the equivalent program written in a compiled language.</q> </dd><dt>Integer overflow caught</dt><dd><q>In ABC, numbers in general are unbounded in length and accuracy.</q> Unbounded numbers, so no overflow</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=abc">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

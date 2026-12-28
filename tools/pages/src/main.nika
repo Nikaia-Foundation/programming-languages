@@ -1,0 +1,358 @@
+// Writes one HTML page per language to language/<id>.html, from data/.
+//
+//     nikaia run --project tools/pages        in the top directory of the repository
+//
+// The same data always gives the same pages, so a commit shows what really changed.
+use html
+use json
+use std::collections
+use std::fs
+
+struct Language {
+	id: String,
+	name: String,
+	about: String,
+	by: String,
+	year: i64,
+	year_of: String,
+	maturity: i64,
+	ai: String,
+	ai_share: i64?,
+	status: Vec[String],
+	categories: Vec[String],
+	paradigms: Vec[String],
+	typing: String,
+	extensions: Vec[String],
+	aliases: Vec[String],
+	influences: Vec[String],
+	url: String,
+	official: bool,
+	distinct: String,
+	implementation: String,
+	overhead: i64?,
+	memory: String,
+	features: Vec[(String, String)],
+}
+
+struct Quote { claims: String, text: html::Raw, note: String }
+struct Source { link: html::Raw, read: String, quotes: Vec[Quote] }
+struct Guarantee { label: String, text: String }
+
+enum DataError { Url(String), Id(String), NoPage(i64) }
+impl Error for DataError {
+	fn message(self) -> String {
+		return match self {
+			DataError::Url(url) => f"not a web address: {url}",
+			DataError::Id(id) => f"an entry is missing for `{id}`",
+			DataError::NoPage(n) => f"{n} languages have no sources and so no page",
+		}
+	}
+}
+
+// --- reading the data ------------------------------------------------------
+
+fn get(v: json::Value, key: String) -> json::Value {
+	return match v {
+		json::Value::Object(members) => {
+			for m in members {
+				if m.key == key { return m.value.clone() }
+			}
+			json::Value::Null
+		}
+		else => json::Value::Null,
+	}
+}
+
+fn text_of(v: json::Value) -> String {
+	return match v {
+		json::Value::Str(s) => s.clone(),
+		else => "",
+	}
+}
+
+fn number_of(v: json::Value) -> i64? throws {
+	return match v {
+		json::Value::Number(_) => json::as_i64(v),
+		else => null,
+	}
+}
+
+fn list_of(v: json::Value) -> Vec[json::Value] {
+	return match v {
+		json::Value::Array(all) => all.clone(),
+		else => [],
+	}
+}
+
+fn members_of(v: json::Value) -> Vec[json::Member] {
+	return match v {
+		json::Value::Object(all) => all.clone(),
+		else => [],
+	}
+}
+
+fn texts_of(v: json::Value) -> Vec[String] {
+	return list_of(v).map fn(item) { text_of(item) }
+}
+
+fn is_true(v: json::Value) -> bool {
+	return match v {
+		json::Value::Bool(b) => b,
+		else => false,
+	}
+}
+
+fn language_of(v: json::Value) -> Language throws {
+	let mut features: Vec[(String, String)] = []
+	for m in members_of(get(v, "features")) {
+		features.push((m.key.clone(), text_of(m.value)))
+	}
+	let memory = text_of(get(v, "memory"))
+	if memory != "" && !memory.ends_with("collection") {
+		features.push(("noGcPauses", "yes"))
+	}
+	return Language {
+		id: text_of(get(v, "id")),
+		name: text_of(get(v, "name")),
+		about: text_of(get(v, "about")),
+		by: text_of(get(v, "by")),
+		year: number_of(get(v, "year")) ?? 0,
+		year_of: text_of(get(v, "yearOf")),
+		maturity: number_of(get(v, "maturity")) ?? 0,
+		ai: text_of(get(v, "ai")),
+		ai_share: number_of(get(v, "aiShare")),
+		status: texts_of(get(v, "status")),
+		categories: texts_of(get(v, "categories")),
+		paradigms: texts_of(get(v, "paradigms")),
+		typing: text_of(get(v, "typing")),
+		extensions: texts_of(get(v, "extensions")),
+		aliases: texts_of(get(v, "aliases")),
+		influences: texts_of(get(v, "influences")),
+		url: text_of(get(v, "url")),
+		official: is_true(get(v, "official")),
+		distinct: text_of(get(v, "distinct")),
+		implementation: text_of(get(v, "implementation")),
+		overhead: number_of(get(v, "overhead")),
+		memory: memory,
+		features: features,
+	}
+}
+
+// --- parts of a page -------------------------------------------------------
+
+// A template takes no address in `href`, because escaping does not make one safe: a
+// `javascript:` address would still run. So links are made here, and only to the web.
+fn link(url: String, label: String) -> html::Raw throws {
+	if !url.starts_with("https://") && !url.starts_with("http://") {
+		throw DataError::Url(url.clone())
+	}
+	return html::Raw(f"<a href=\"{html::escape(url)}\">{html::escape(label)}</a>")
+}
+
+// An id is made of lower case letters, digits and hyphens, so it needs no escaping.
+fn page_link(id: String, name: String) -> html::Raw {
+	return html::Raw(f"<a href=\"{html::escape(id)}\">{html::escape(name)}</a>")
+}
+
+fn fact(label: String, value: String) -> String {
+	if value == "" { return "" }
+	return dsl html { <dt>{label}</dt><dd>{value}</dd> } eod
+}
+
+fn fact_markup(label: String, value: html::Raw) -> String {
+	return dsl html { <dt>{label}</dt><dd>{value}</dd> } eod
+}
+
+fn joined(links: Vec[html::Raw]) -> html::Raw {
+	let all = links.iter().map(fn(l) { l.as_str() }).join(", ")
+	return html::Raw(all)
+}
+
+// "Rust programming language", "YAML language", "Wolfram Language".
+fn full_name(l: Language) -> String {
+	if l.name.to_lowercase().contains("language") { return l.name.clone() }
+	let formats = ["markup", "config", "data", "build", "creative", "hardware"]
+	if formats.contains(l.categories[0]) { return f"{l.name} language" }
+	return f"{l.name} programming language"
+}
+
+fn facts(
+	l: Language,
+	ids: collections::HashMap[String, String],
+	followers: Vec[html::Raw],
+) -> html::Raw throws {
+	let mut out = String()
+	let site = if l.official { "Official site" } else { "Reference, no official site" }
+	out.push_str(fact_markup(site, link(l.url, l.url)))
+	out.push_str(fact("Year", f"{l.year}, {l.year_of}"))
+	out.push_str(fact("Created by", if l.by == "Not stated" { "" } else { l.by.clone() }))
+	let mut state = [maturity_label(l.maturity)]
+	for s in l.status { state.push(status_label(s)) }
+	out.push_str(fact("Maturity today", state.join(", ")))
+	let share = match l.ai_share {
+		null => "",
+		0 => " (under 1 % of commits)",
+		n => f" ({n} % of commits)",
+	}
+	out.push_str(fact("Use of AI", f"{ai_label(l.ai)}{share}"))
+	let mut kinds: Vec[String] = []
+	for c in l.categories { kinds.push(category_label(c)) }
+	out.push_str(fact("Used for", kinds.join(", ")))
+	out.push_str(fact("Paradigms", l.paradigms.join(", ")))
+	out.push_str(fact("Typing", if l.typing == "none" { "" } else { l.typing.clone() }))
+	let class = l.overhead
+	if class != null { out.push_str(fact("Runtime overhead", overhead_label(class))) }
+	if l.memory != "" { out.push_str(fact("Memory management", memory_label(l.memory))) }
+	out.push_str(fact("Implementation described", l.implementation))
+	out.push_str(fact("File extensions", l.extensions.join(", ")))
+	out.push_str(fact("Also called", l.aliases.join(", ")))
+	out.push_str(fact("Not to be confused", l.distinct))
+	let mut influences: Vec[html::Raw] = []
+	for name in l.influences {
+		let id = ids[name]
+		influences.push(if id != null { page_link(id, name) } else { html::Raw::escaped(name) })
+	}
+	if influences.len() > 0 { out.push_str(fact_markup("Influenced by", joined(influences))) }
+	if followers.len() > 0 { out.push_str(fact_markup("Influence on", joined(followers))) }
+	return html::Raw(out)
+}
+
+fn guarantee_list(l: Language) -> html::Raw {
+	let mut rows: Vec[Guarantee] = []
+	for (id, label, text) in guarantees() {
+		for (feature, value) in l.features {
+			if feature == id {
+				rows.push(Guarantee {
+					label: if value == "yes" { label.clone() } else { f"{label} (partly)" },
+					text: text.clone(),
+				})
+			}
+		}
+	}
+	if rows.len() == 0 { return html::Raw("") }
+	return html::Raw(dsl html {
+        <h2>Guarantees</h2>
+        <ul>
+        <for g in :rows><li><b>{g.label}</b>: {g.text}</li>
+        </for></ul>
+    } eod)
+}
+
+fn source_of(v: json::Value) -> Source throws {
+	let mut quotes: Vec[Quote] = []
+	for q in list_of(get(v, "quotes")) {
+		let mut claims: Vec[String] = []
+		for field in texts_of(get(q, "for")) { claims.push(claim_label(field)) }
+		let quote = text_of(get(q, "quote"))
+		quotes.push(Quote {
+			claims: claims.join(", "),
+			text: if quote == "" { html::Raw("") } else {
+				html::Raw(f"<q>{html::escape(quote)}</q> ")
+			},
+			note: text_of(get(q, "note")),
+		})
+	}
+	return Source {
+		link: link(text_of(get(v, "url")), text_of(get(v, "title"))),
+		read: text_of(get(v, "read")),
+		quotes: quotes,
+	}
+}
+
+fn page(l: Language, facts: html::Raw, sources: Vec[Source]) -> String {
+	let title = f"{full_name(l)} ({l.year})"
+	let site = "https://languages.nikaia-lang.org"
+	let canonical = html::Raw(f"<link rel=\"canonical\" href=\"{site}/language/{html::escape(l.id)}\">")
+	let by = if l.by == "Not stated" { "" } else { f", by {l.by}" }
+	let summary = f"{l.about} {l.year}{by}. Facts with quoted sources."
+	let guarantees = guarantee_list(l)
+	let correct = html::Raw(f"<a href=\"https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language={html::escape(l.id)}\">Correct this entry</a>")
+	return dsl html {
+        <!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>{title} – Nikaia</title>
+        <meta name="description" content="{summary}">
+        {canonical}
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="{title}">
+        <meta property="og:description" content="{l.about}">
+        <meta property="og:url" content="{site}/language/{l.id}">
+        <meta property="og:image" content="{site}/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>{l.name}</h1>
+        <p>{l.about}</p>
+        <dl class="facts">{facts}</dl>
+        {guarantees}
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <for s in :sources><li>{s.link}, read {s.read}
+        <dl><for q in :s.quotes><dt>{q.claims}</dt><dd>{q.text}{q.note}</dd></for></dl></li>
+        </for></ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. {correct}</p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>
+    } eod
+}
+
+fn main() throws {
+	let data = fs::Root::Dir("data")
+	let out = fs::Root::Dir("language")
+
+	let mut languages: collections::HashMap[String, Language] = collections::HashMap()
+	let mut ids: collections::HashMap[String, String] = collections::HashMap()
+	let mut followers: collections::HashMap[String, Vec[html::Raw]] = collections::HashMap()
+	for v in list_of(json::parse(fs::read_to_string("languages.json", data))) {
+		let l = language_of(v)
+		ids[l.name.clone()] = l.id.clone()
+		for name in l.influences {
+			followers.entry(name.clone()).or_default().push(page_link(l.id, l.name))
+		}
+		let id = l.id.clone()
+		languages[id] = l
+	}
+
+	// Written anew, so that no page of a removed language stays.
+	let here = fs::Root::Dir(".")
+	if fs::exists("language", here) { fs::remove("language", here; recursive: true) }
+	fs::create_dir("language", here)
+
+	let mut written = 0
+	for file in fs::walk("evidence", data) {
+		for entry in members_of(json::parse(fs::read_to_string(
+			f"evidence/{file.to_text()}",
+			data,
+		))) {
+			let l = languages[entry.key] ?? { throw DataError::Id(entry.key.clone()) }
+			let mut sources: Vec[Source] = []
+			for s in list_of(entry.value) { sources.push(source_of(s)) }
+			let facts = facts(l, ids, followers[l.name]?.clone() ?? [])
+			fs::write(f"{l.id}.html", out, page(l, facts, sources))
+			written += 1
+		}
+	}
+	if written != languages.len() { throw DataError::NoPage(languages.len() - written) }
+	println(f"{written} pages")
+}

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>G# programming language (2026) – Nikaia</title>
+        <meta name="description" content="Statically typed .NET language that combines Kotlin- and Swift-style semantics with Go-like syntax, goroutines and channels. 2026, by David Obando. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/gsharp">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="G# programming language (2026)">
+        <meta property="og:description" content="Statically typed .NET language that combines Kotlin- and Swift-style semantics with Go-like syntax, goroutines and channels.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/gsharp">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>G#</h1>
+        <p>Statically typed .NET language that combines Kotlin- and Swift-style semantics with Go-like syntax, goroutines and channels.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://davidobando.github.io/gsharp/">https://davidobando.github.io/gsharp/</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>David Obando</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>Partly made with AI (20 % of commits)</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>object-oriented, concurrent</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Bytecode VM, like Java</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>Compiler to .NET assemblies</dd><dt>File extensions</dt><dd>.gs</dd><dt>Influenced by</dt><dd>go, kotlin, swift, python</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Structured concurrency (partly)</b>: A task cannot outlive the scope that started it</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://api.nuget.org/v3/registration5-gz-semver2/gsharp.net.sdk/index.json">NuGet: Gsharp.NET.Sdk</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>&quot;published&quot;:&quot;2026-05-29T22:54:39.913+00:00&quot;</q> First package of the SDK; the repository dates from 2019.</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/DavidObando/gsharp/HEAD/LICENSE">G# licence</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Copyright (c) 2019 David Obando</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/DavidObando/gsharp/HEAD/README.md">G# README</a>, read 2026-12-27
+        <dl><dt>Description, Influenced by python</dt><dd><q>Kotlin- and Swift-style semantics, Go- and Python-inspired syntax</q> </dd><dt>Typing, Paradigm object-oriented, Paradigm concurrent</dt><dd><q>data class` / `data struct` ... Go-style channels and goroutine-shaped tasks to .NET</q> Class fields and parameters have declared types, as in data class Point(X int32, Y int32).</dd><dt>File extension .gs</dt><dd><q>REPL and `.gs` file runner.</q> </dd><dt>Null safe</dt><dd><q>**Null safety by design.** `T?` is a distinct type.</q> </dd><dt>Structured concurrency</dt><dd><q>`scope { }` guarantees the goroutines it spawns finish</q> Only inside a scope block; goroutines can also be started outside one.</dd></dl></li>
+        <li><a href="https://davidobando.github.io/gsharp/">G#</a>, read 2026-12-27
+        <dl><dt>Influenced by go, Influenced by kotlin, Influenced by swift, Website</dt><dd><q>Ideas from Go, Kotlin, and Swift, shaped for .NET</q> </dd><dt>Runtime overhead</dt><dd><q>G# produces ordinary managed assemblies, not a separate platform.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/DavidObando/gsharp/HEAD/docs/adr/0016-slice-storage.md">ADR 0016 slice storage</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>Heap-allocated, GC-tracked</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/DavidObando/gsharp/HEAD/docs/compatibility-and-stability.md">G# compatibility and stability</a>, read 2026-12-27
+        <dl><dt>In development, Maturity today</dt><dd><q>G# is currently pre-1.0</q> </dd></dl></li>
+        <li><a href="https://github.com/DavidObando/gsharp">Commit history of DavidObando/gsharp</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 1,014 of 4,882 commits (last 12 months: 1,014 of 4,787) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=gsharp">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

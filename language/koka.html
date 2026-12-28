@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Koka programming language (2012) – Nikaia</title>
+        <meta name="description" content="Strongly typed, functional-style research language with effect types and effect handlers. 2012, by Daan Leijen, Microsoft Research. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/koka">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Koka programming language (2012)">
+        <meta property="og:description" content="Strongly typed, functional-style research language with effect types and effect handlers.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/koka">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Koka</h1>
+        <p>Strongly typed, functional-style research language with effect types and effect handlers.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://koka-lang.github.io">https://koka-lang.github.io</a></dd><dt>Year</dt><dd>2012, announcement</dd><dt>Created by</dt><dd>Daan Leijen, Microsoft Research</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, Research language, In development</dd><dt>Use of AI</dt><dd>Small part made with AI (1 % of commits)</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Small, like Koka</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>koka compiler (to C)</dd><dt>File extensions</dt><dd>.kk</dd><dt>Influenced by</dt><dd><a href="haskell">Haskell</a></dd><dt>Influence on</dt><dd><a href="ailang">AILANG</a>, <a href="clank">Clank</a>, <a href="edict">Edict</a>, <a href="jacquard">Jacquard</a>, <a href="pyfun">Pyfun</a>, <a href="vera">Vera</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Termination checked (partly)</b>: The compiler shows that functions end</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://www.microsoft.com/en-us/research/project/koka/">Koka project – Microsoft Research</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>Established: April 13, 2012</q> Start date of the public Microsoft Research project page; the technical report followed in August 2013.</dd><dt>Creator</dt><dd><q>Koka - Microsoft Research</q> </dd><dt>Typing</dt><dd><q>Koka is a strongly typed functional-style language with effect types and handlers.</q> </dd></dl></li>
+        <li><a href="https://microsoft.com/en-us/research/wp-content/uploads/2016/02/koka-effects-2013.pdf">Koka: Programming with Row-Polymorphic Effect Types – Daan Leijen (Microsoft Research, 2013)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Daan Leijen</q> </dd><dt>Typing</dt><dd><q>program will be statically rejected</q> On programs that do not type-check.</dd><dt>Influenced by Haskell</dt><dd><q>This hierarchy is clearly inspired by Haskell’s standard monads</q> Refers to the hierarchy of effect aliases.</dd></dl></li>
+        <li><a href="https://koka-lang.github.io/koka/doc/index.html">The Koka Programming Language – Koka documentation</a>, read 2026-12-27
+        <dl><dt>Paradigm functional</dt><dd><q>a strongly typed functional-style language with effect types and handlers</q> </dd><dt>Website</dt><dd><q>Welcome to Koka</q> </dd><dt>Description</dt><dd><q>with effect types and handlers</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Koka">GitHub Linguist languages.yml: Koka</a>, read 2026-12-27
+        <dl><dt>File extension .kk</dt><dd><q>.kk</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/koka-lang/koka/master/readme.md">Koka README – koka-lang/koka</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>Koka v3 is a research language</q> </dd><dt>Research language, In development, Maturity today</dt><dd><q>Koka v3 is a research language that is currently under development and not quite ready for production use</q> </dd></dl></li>
+        <li><a href="https://koka-lang.github.io/koka/doc/book.html">The Koka Programming Language</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>Perceus is the compiler optimized reference counting technique that Koka</q> </dd><dt>Runtime overhead</dt><dd><q>enables Koka to compile directly to plain C code without needing a garbage collector or runtime system.</q> </dd><dt>Effects in types</dt><dd><q>fun divide : (int,int) -&gt; exn int // exn: may raise an exception (partial)</q> </dd><dt>Immutable by default</dt><dd><q>By default, all structs (and other data types) are immutable.</q> </dd><dt>Termination checked</dt><dd><q>potentially non-terminating functions as div</q> Possible non-termination is shown in the type, not forbidden.</dd></dl></li>
+        <li><a href="https://koka-lang.github.io/koka/doc/std_core_types.html">Koka: std/core/types</a>, read 2026-12-27
+        <dl><dt>Integer overflow caught</dt><dd><q>An arbitrary precision signed integer.</q> The default int is unbounded, so it cannot overflow.</dd></dl></li>
+        <li><a href="https://github.com/koka-lang/koka">Commit history of koka-lang/koka</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 66 of 5,356 commits (last 12 months: 66 of 324) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=koka">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

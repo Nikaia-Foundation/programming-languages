@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Cairo programming language (2020) – Nikaia</title>
+        <meta name="description" content="Language for programs whose execution can be proved with STARKs; the smart-contract language of Starknet. 2020, by StarkWare. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/cairo">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Cairo programming language (2020)">
+        <meta property="og:description" content="Language for programs whose execution can be proved with STARKs; the smart-contract language of Starknet.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/cairo">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Cairo</h1>
+        <p>Language for programs whose execution can be proved with STARKs; the smart-contract language of Starknet.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://www.cairo-lang.org">https://www.cairo-lang.org</a></dd><dt>Year</dt><dd>2020, first release</dd><dt>Created by</dt><dd>StarkWare</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>Small part made with AI (1 % of commits)</dd><dt>Used for</dt><dd>Smart contracts</dd><dt>Paradigms</dt><dd>imperative, functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Implementation described</dt><dd>Cairo 1+ (Sierra, CASM, Cairo VM)</dd><dt>File extensions</dt><dd>.cairo</dd><dt>Not to be confused</dt><dd>Not the cairo graphics library.</dd><dt>Influenced by</dt><dd><a href="rust">Rust</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>No data races</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://starkware.co/resource/cairo-1-0/">Cairo 1.0 (StarkWare)</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>In 2020 we released Cairo, a Turing-complete programming language</q> &quot;We&quot; is StarkWare. The redesigned Cairo 1.0 followed later.</dd></dl></li>
+        <li><a href="https://starkware.co/?p=2674">Cairo (StarkWare)</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>Cairo is a programming language for writing programs whose execution can be proved with STARKs. It is also the smart-contract language of Starknet.</q> </dd><dt>Creator</dt><dd><q>StarkWare develops the Cairo language</q> </dd></dl></li>
+        <li><a href="https://www.cairo-lang.org">Cairo language website</a>, read 2026-12-27
+        <dl><dt>Website, Influenced by Rust</dt><dd><q>The Rust-inspired language that makes it easy to build scalable dApps</q> </dd></dl></li>
+        <li><a href="https://book.cairo-lang.org/ch02-02-data-types.html">The Cairo Programming Language: Data Types</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Cairo is a statically typed language</q> </dd><dt>Integer overflow caught</dt><dd><q>the integer types come with added security features that provide extra protection against potential vulnerabilities in the code, such as overflow and underflow checks</q> Integer types; felt252 is modular field arithmetic by definition</dd></dl></li>
+        <li><a href="https://book.cairo-lang.org/ch11-00-functional-features.html">The Cairo Programming Language: Functional Language Features</a>, read 2026-12-27
+        <dl><dt>Paradigm functional</dt><dd><q>Functional Language Features: Iterators and Closures</q> </dd></dl></li>
+        <li><a href="https://book.cairo-lang.org/ch02-05-control-flow.html">The Cairo Programming Language: Control Flow</a>, read 2026-12-27
+        <dl><dt>Paradigm imperative</dt><dd><q>of execution of Cairo code are if expressions and loops.</q> Loops and mutable variables are imperative constructs; the book does not use the word itself.</dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Cairo">Linguist languages.yml: Cairo (GitHub)</a>, read 2026-12-27
+        <dl><dt>File extension .cairo</dt><dd><q>.cairo</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Cairo_(graphics)?oldid=1392857127">Cairo (graphics) - Wikipedia</a>, read 2026-12-27
+        <dl><dt>Not to be confused</dt><dd><q>is an open-source graphics library</q> </dd></dl></li>
+        <li><a href="https://book.cairo-lang.org/ch200-introduction.html">The Cairo Book: Cairo VM introduction</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>The Cairo VM interprets the provided CASM and generates a trace of the program execution.</q> Cairo Native (JIT and AOT) is a separate ongoing project</dd></dl></li>
+        <li><a href="https://book.cairo-lang.org/ch12-02-smart-pointers.html">The Cairo Book: Smart Pointers</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>smart pointers ensure that memory is not addressed in an unsafe way that could cause a program to be unprovable, by providing a safe way to access memory through strict type checking and ownership rules</q> </dd></dl></li>
+        <li><a href="https://book.cairo-lang.org/ch03-01-arrays.html">The Cairo Book: Arrays</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>If the index is out of bounds, a panic error occurs.</q> </dd></dl></li>
+        <li><a href="https://book.cairo-lang.org/ch04-01-what-is-ownership.html">The Cairo Book: Ownership</a>, read 2026-12-27
+        <dl><dt>No data races</dt><dd><q>the Rust ownership model exists (in part) to avoid data races and concurrent mutable access to a memory value. This is obviously impossible in Cairo since the memory is immutable.</q> By design: memory is write-once</dd></dl></li>
+        <li><a href="https://book.cairo-lang.org/ch06-02-the-match-control-flow-construct.html">The Cairo Book: match</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>Matches in Cairo are exhaustive: we must exhaust every last possibility in order for the code to be valid.</q> </dd></dl></li>
+        <li><a href="https://book.cairo-lang.org/ch02-01-variables-and-mutability.html">The Cairo Book: Variables and Mutability</a>, read 2026-12-27
+        <dl><dt>Immutable by default</dt><dd><q>To reflect this immutable memory model, variables in Cairo are immutable by default</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/starkware-libs/cairo/HEAD/Cargo.toml">Cairo Cargo.toml</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>version = &quot;2.22.0&quot;</q> </dd></dl></li>
+        <li><a href="https://www.starknet.io/">Starknet</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Cairo, Starknet&#39;s native smart contract language</q> </dd></dl></li>
+        <li><a href="https://github.com/starkware-libs/cairo">Commit history of starkware-libs/cairo</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 121 of 8,542 commits (last 12 months: 121 of 873) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=cairo">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

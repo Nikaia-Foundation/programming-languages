@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Carbon programming language (2022) – Nikaia</title>
+        <meta name="description" content="Experimental successor to C++ that aims for seamless interoperability with C++ in both directions. 2022, by Google. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/carbon">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Carbon programming language (2022)">
+        <meta property="og:description" content="Experimental successor to C++ that aims for seamless interoperability with C++ in both directions.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/carbon">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Carbon</h1>
+        <p>Experimental successor to C++ that aims for seamless interoperability with C++ in both directions.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/carbon-language/carbon-lang">https://github.com/carbon-language/carbon-lang</a></dd><dt>Year</dt><dd>2022, announcement</dd><dt>Created by</dt><dd>Google</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained, In development</dd><dt>Use of AI</dt><dd>Small part made with AI (7 % of commits)</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>object-oriented</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Implementation described</dt><dd>Carbon toolchain (LLVM), experimental</dd><dt>File extensions</dt><dd>.carbon</dd><dt>Influenced by</dt><dd><a href="cpp">C++</a>, <a href="rust">Rust</a>, <a href="zig">Zig</a>, <a href="haskell">Haskell</a>, <a href="kotlin">Kotlin</a></dd><dt>Influence on</dt><dd><a href="circle">Circle</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Integer overflow caught (partly)</b>: Checked, or impossible with big integers</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://en.wikipedia.org/wiki/Carbon_(programming_language)?oldid=1391101459">Wikipedia: Carbon (programming language)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>Google&#39;s engineer Chandler Carruth first introduced Carbon at the CppNorth conference in Toronto in July 2022.</q> </dd><dt>Creator</dt><dd><q>The project is from Google, and is open-source.</q> </dd><dt>Website</dt><dd><q>Website | github.com/carbon-language</q> </dd><dt>Typing</dt><dd><q>Typing discipline | Static, nominative, partly inferred</q> </dd><dt>Paradigm object-oriented</dt><dd><q>Object-oriented programming languages</q> Article category; the language design covers classes, inheritance and virtual methods.</dd><dt>Influenced by C++, Influenced by Rust, Influenced by Zig, Influenced by Haskell, Influenced by Kotlin</dt><dd><q>Influenced by | C++, Rust, Zig, Haskell, Kotlin, Swift</q> </dd></dl></li>
+        <li><a href="https://docs.carbon-lang.dev/">Carbon Language documentation</a>, read 2026-12-27
+        <dl><dt>Website</dt><dd><q>Carbon Language documentation</q> </dd><dt>In development</dt><dd><q>Note that Carbon is not ready for use.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/carbon-language/carbon-lang/trunk/README.md">Carbon Language repository: README</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>An experimental successor to C++</q> </dd><dt>Description</dt><dd><q>Seamless, bidirectional interoperability with C++</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Carbon">GitHub Linguist, languages.yml: Carbon</a>, read 2026-12-27
+        <dl><dt>File extension .carbon</dt><dd><q>Carbon:...&quot;.carbon&quot;</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/carbon-language/carbon-lang/trunk/toolchain/docs/README.md">Carbon toolchain documentation</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>Transform the LLVM Module into an Object File.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/carbon-language/carbon-lang/trunk/docs/design/README.md">Carbon language design</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>Any path to safety must preserve performance of C++ today. This rules out garbage collection</q> </dd><dt>Null safe</dt><dd><q>To represent a pointer that may not refer to a valid object, use the type `Optional(T*)`.</q> as designed; the language is experimental</dd><dt>Integer overflow caught</dt><dd><q>In a development build, overflow will be caught immediately when it happens at runtime.</q> signed integers, development builds only, as designed</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/carbon-language/carbon-lang/trunk/docs/design/safety/README.md">Carbon design: Safety</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>bounds checking is enabled in the release build</q> as designed; the language is experimental</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/carbon-language/carbon-lang/HEAD/README.md">Carbon README</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Carbon Language is currently an experimental project.</q> Very active, but by its own statement not ready for use</dd></dl></li>
+        <li><a href="https://github.com/carbon-language/carbon-lang">Commit history of carbon-language/carbon-lang</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 445 of 6,102 commits (last 12 months: 441 of 1,369) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=carbon">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

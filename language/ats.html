@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>ATS programming language (2005) – Nikaia</title>
+        <meta name="description" content="Language with dependent and linear types that combines programming with writing proofs about programs. 2005, by Hongwei Xi, Boston University. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/ats">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="ATS programming language (2005)">
+        <meta property="og:description" content="Language with dependent and linear types that combines programming with writing proofs about programs.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/ats">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>ATS</h1>
+        <p>Language with dependent and linear types that combines programming with writing proofs about programs.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="http://www.ats-lang.org/">http://www.ats-lang.org/</a></dd><dt>Year</dt><dd>2005, first publication</dd><dt>Created by</dt><dd>Hongwei Xi, Boston University</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Assembly &amp; IR, Proof &amp; verification</dd><dt>Paradigms</dt><dd>functional, imperative, concurrent</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Zero, like C</dd><dt>Memory management</dt><dd>Manual</dd><dt>Implementation described</dt><dd>compiles to C</dd><dt>File extensions</dt><dd>.dats, .hats, .sats</dd><dt>Influenced by</dt><dd><a href="ml">ML</a>, <a href="ocaml">OCaml</a>, <a href="cpp">C++</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Exhaustive matching (partly)</b>: Every case of a type has to be covered</li>
+        <li><b>Compile-time proofs</b>: Contracts or refined types are proved before the program runs</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://www.cs.bu.edu/~hwxi/atslangweb/MYDATA/CPwTP-icfp05.pdf">Combining Programming with Theorem Proving (Chen, Xi, ICFP 2005)</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>ICFP’05 September 26–28, 2005, Tallinn, Estonia</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/ATS_(programming_language)?oldid=1389632137">ATS (programming language), Wikipedia</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Boston University</q> </dd><dt>Creator</dt><dd><q>Hongwei Xi</q> </dd><dt>Influenced by OCaml, Influenced by C++</dt><dd><q>Dependent ML, ML, OCaml, C++</q> </dd><dt>Memory management, Runtime overhead</dt><dd><q>Garbage collection is not used unless explicitly stated with</q> </dd><dt>Runtime overhead</dt><dd><q>Compiling should work with various back end C compilers</q> </dd><dt>Exhaustive matching</dt><dd><q>with suffix &#39;+&#39; the compiler issues an error in case of non exhaustive alternatives without suffix the compiler issues a warning</q> error with case+, otherwise only a warning</dd></dl></li>
+        <li><a href="http://www.ats-lang.org/">The ATS Programming Language</a>, read 2026-12-27
+        <dl><dt>Description, Typing, Website</dt><dd><q>ATS is a statically typed programming language that unifies implementation with formal specification.</q> </dd><dt>Description</dt><dd><q>both dependent types and linear types are available in ATS.</q> </dd><dt>Paradigm functional, Influenced by ML</dt><dd><q>The core of ATS is a call-by-value functional language inspired by ML.</q> </dd><dt>Paradigm imperative</dt><dd><q>Imperative programming</q> </dd><dt>Paradigm concurrent</dt><dd><q>ATS can support multithreaded programming through safe use of pthreads.</q> </dd><dt>Compile-time proofs, Description</dt><dd><q>ATS contains a subsystem ATS/LF that supports a form of (interactive) theorem-proving, where proofs are constructed as total functions</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#ATS">GitHub Linguist, languages.yml</a>, read 2026-12-27
+        <dl><dt>File extension .dats, File extension .hats, File extension .sats</dt><dd><q>.dats</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/githwxi/ATS-Xanadu/master/README.md">ATS3 (ATS-Xanadu): README</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>ATS3 is an attempt to greatly improve upon ATS2.</q> In doubt the lower level: ATS2 had its last release in 2021, while its successor ATS3 is being developed.</dd><dt>Maturity today</dt><dd><q>CI checks the default branch daily</q> </dd></dl></li>
+        <li><a href="https://sourceforge.net/projects/ats2-lang/files/ats2-lang/">ATS2 downloads (SourceForge)</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>| 2021-06-01</q> Last ATS2 release.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=ats">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

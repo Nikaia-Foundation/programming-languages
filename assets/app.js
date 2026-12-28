@@ -175,7 +175,8 @@ function row(l, terms) {
       ${having("yes") ? `<p class="meta has">Guaranteed: ${escapeHtml(having("yes"))}</p>` : ""}
       ${having("partial") ? `<p class="meta">Partly: ${escapeHtml(having("partial"))}</p>` : ""}
       ${influences.length ? `<p class="meta">Influenced by ${influences.join(", ")}</p>` : ""}
-      <details><summary>${l.sources} ${l.sources === 1 ? "source" : "sources"}</summary><div></div></details></div>
+      <details><summary>${l.sources} ${l.sources === 1 ? "source" : "sources"}</summary><div></div></details>
+      <p class="meta"><a href="language/${escapeHtml(l.id)}">Page about ${escapeHtml(l.name)}</a></p></div>
   </article>`;
 }
 

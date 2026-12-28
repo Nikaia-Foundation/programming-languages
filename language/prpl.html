@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>PRPL programming language (2026) – Nikaia</title>
+        <meta name="description" content="A language for tools, services and data processing that reads like a script and compiles to one native program without a garbage collector. 2026, by Radoslav Sandov. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/prpl">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="PRPL programming language (2026)">
+        <meta property="og:description" content="A language for tools, services and data processing that reads like a script and compiles to one native program without a garbage collector.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/prpl">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>PRPL</h1>
+        <p>A language for tools, services and data processing that reads like a script and compiles to one native program without a garbage collector.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://prpl.sndv.xyz">https://prpl.sndv.xyz</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Radoslav Sandov</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained, In development</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Implementation described</dt><dd>prpl compiler</dd><dt>File extensions</dt><dd>.prpl</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Errors must be handled (partly)</b>: An ignored failure is a compile error</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Compile-time proofs (partly)</b>: Contracts or refined types are proved before the program runs</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/thecharge/prpl-lang/HEAD/LICENSE">PRPL licence</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>Copyright (c) 2026 Radoslav Sandov</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/thecharge/prpl-lang/HEAD/README.md">PRPL README</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>PRPL is a typed programming language for tools, services and data processing.</q> </dd><dt>File extension .prpl</dt><dd><q>docs/readme_doc_test.prpl</q> </dd></dl></li>
+        <li><a href="https://prpl.sndv.xyz/">PRPL</a>, read 2026-12-27
+        <dl><dt>Description, Website</dt><dd><q>PRPL reads like a scripting language and compiles to a single native binary.</q> </dd><dt>Description, Runtime overhead</dt><dd><q>Fast, safe software without a garbage collector.</q> </dd><dt>In development</dt><dd><q>PRPL v1.0.0-alpha.8.5</q> </dd><dt>Maturity today</dt><dd><q>PRPL v1.0.0-alpha.8.5</q> Alpha version; the public repository is two weeks old, lower level taken</dd></dl></li>
+        <li><a href="https://prpl.sndv.xyz/guides/diagnostics.html">Diagnostics, PRPL documentation</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>Index fell outside valid list or array bounds.</q> A check at run time</dd></dl></li>
+        <li><a href="https://prpl.sndv.xyz/PRPL-Syntax.html">PRPL syntax</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>PRPL enforces static types at compile time and validates external data at runtime.</q> </dd><dt>Integer overflow caught</dt><dd><q>Checked integer arithmetic reports F002 on overflow.</q> </dd></dl></li>
+        <li><a href="https://prpl.sndv.xyz/language/02-bindings-and-math.html">Variables and checked math, PRPL documentation</a>, read 2026-12-27
+        <dl><dt>Paradigm imperative, Immutable by default</dt><dd><q>Add mut (let mut x = 0) only when a variable must change.</q> </dd></dl></li>
+        <li><a href="https://prpl.sndv.xyz/language/06-errors-enums-and-is.html">Explicit errors, PRPL documentation</a>, read 2026-12-27
+        <dl><dt>Null safe, Errors must be handled</dt><dd><q>PRPL has no hidden exceptions and no silent null crashes. Handle fallible values directly at the call site with or.</q> Whether ignoring an error is rejected is not stated</dd></dl></li>
+        <li><a href="https://prpl.sndv.xyz/language/11-proofs-and-targets.html">Testing and proofs, PRPL documentation</a>, read 2026-12-27
+        <dl><dt>Compile-time proofs</dt><dd><q>Formal SMT proof over all inputs (vendored Z3)</q> Separate prove blocks, checked on request</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=prpl">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

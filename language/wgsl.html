@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>WGSL programming language (2021) – Nikaia</title>
+        <meta name="description" content="Shader language of the WebGPU API for the web. 2021, by W3C GPU for the Web Working Group. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/wgsl">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="WGSL programming language (2021)">
+        <meta property="og:description" content="Shader language of the WebGPU API for the web.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/wgsl">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>WGSL</h1>
+        <p>Shader language of the WebGPU API for the web.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://www.w3.org/TR/WGSL/">https://www.w3.org/TR/WGSL/</a></dd><dt>Year</dt><dd>2021, first publication</dd><dt>Created by</dt><dd>W3C GPU for the Web Working Group</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>GPU &amp; shaders, Web</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Memory management</dt><dd>No heap</dd><dt>Implementation described</dt><dd>WebGPU implementations in browsers</dd><dt>File extensions</dt><dd>.wgsl</dd><dt>Influenced by</dt><dd><a href="rust">Rust</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe (partly)</b>: No access out of bounds or after free</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://www.w3.org/TR/2021/WD-WGSL-20210518/">WebGPU Shading Language, First Public Working Draft (W3C, 2021)</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>W3C First Public Working Draft, 18 May 2021</q> </dd></dl></li>
+        <li><a href="https://www.w3.org/TR/WGSL/">WebGPU Shading Language (W3C)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>This document was published by the GPU for the Web Working Group</q> </dd><dt>Website</dt><dd><q>This document was published by the GPU for the Web Working Group as a Candidate Recommendation Draft</q> </dd><dt>Description</dt><dd><q>WebGPU Shading Language (WGSL) is the shader language for [WebGPU].</q> </dd><dt>Paradigm imperative</dt><dd><q>WGSL is an imperative language: behavior is specified as a sequence of statements to execute.</q> </dd><dt>Typing</dt><dd><q>WGSL is statically typed</q> </dd><dt>Memory management, Memory safe</dt><dd><q>In WGSL there is no way to allocate new memory from a &quot;heap&quot;.</q> No heap, so no use after free.</dd><dt>Memory safe</dt><dd><q>an implementation will not perform the access as written. Executing an out-of-bounds access generates a dynamic error.</q> A bad access may be redirected to other data in the same buffer.</dd><dt>Maturity today</dt><dd><q>W3C Candidate Recommendation Draft</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/WebGPU_Shading_Language?oldid=1344039943">WebGPU Shading Language (Wikipedia)</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>the normative shader language for the WebGPU API on the web</q> </dd><dt>Influenced by Rust</dt><dd><q>WGSL&#39;s syntax is influenced by Rust</q> </dd></dl></li>
+        <li><a href="https://developer.mozilla.org/en-US/docs/Web/API/WebGPU_API">WebGPU API (MDN Web Docs)</a>, read 2026-12-27
+        <dl><dt>Influenced by Rust</dt><dd><q>WebGPU shaders are written in a low-level Rust-like language called WebGPU Shading Language (WGSL).</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#WGSL">Linguist languages.yml: WGSL (GitHub)</a>, read 2026-12-27
+        <dl><dt>File extension .wgsl</dt><dd><q>- &quot;.wgsl&quot;</q> </dd></dl></li>
+        <li><a href="https://web.dev/blog/webgpu-supported-major-browsers">WebGPU is supported in major browsers</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>is officially supported across Chrome, Edge, Firefox, and Safari</q> WGSL is the shader language of WebGPU. Level 4 is arguable, but no source for wide use was found</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=wgsl">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

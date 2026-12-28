@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Chapel programming language (2008) – Nikaia</title>
+        <meta name="description" content="Parallel programming language for machines from laptops to supercomputers. 2008, by Cray. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/chapel">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Chapel programming language (2008)">
+        <meta property="og:description" content="Parallel programming language for machines from laptops to supercomputers.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/chapel">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Chapel</h1>
+        <p>Parallel programming language for machines from laptops to supercomputers.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://chapel-lang.org">https://chapel-lang.org</a></dd><dt>Year</dt><dd>2008, first release</dd><dt>Created by</dt><dd>Cray</dd><dt>Maturity today</dt><dd>Production-ready, Research language</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Science &amp; arrays</dd><dt>Paradigms</dt><dd>imperative, object-oriented, concurrent</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>chpl compiler</dd><dt>File extensions</dt><dd>.chpl</dd><dt>Influenced by</dt><dd><a href="zpl">ZPL</a>, HPF, <a href="cpp">C++</a>, <a href="csharp">C#</a>, <a href="fortran">Fortran</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe (partly)</b>: No access out of bounds or after free</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Errors must be handled (partly)</b>: An ignored failure is a compile error</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Structured concurrency (partly)</b>: A task cannot outlive the scope that started it</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/chapel-lang/chapel/main/CHANGES.md">Chapel project, CHANGES.md</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>First public release of Chapel compiler, November 14, 2008</q> Wikipedia gives 2009.</dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Chapel_(programming_language)?oldid=1370642764">Wikipedia, &quot;Chapel (programming language)&quot;</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>is a parallel programming language created by Cray</q> </dd><dt>Paradigm concurrent</dt><dd><q>supporting abstractions for data parallelism, task parallelism, and nested parallelism</q> </dd></dl></li>
+        <li><a href="https://chapel-lang.org">The Chapel Programming Language (chapel-lang.org)</a>, read 2026-12-27
+        <dl><dt>Website, Description</dt><dd><q>Chapel enables application performance at any scale, from laptops to clusters, the cloud, and the largest supercomputers in the world.</q> </dd></dl></li>
+        <li><a href="https://chapel-lang.org/publications/PMfPC-Chapel.pdf">B. L. Chamberlain, &quot;Chapel&quot;, in Programming Models for Parallel Computing, MIT Press (2015)</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>Chapel&#39;s type inference is implemented in the compiler, resulting in a fixed static type for each variable</q> </dd><dt>Paradigm imperative</dt><dd><q>write more traditional block-structured imperative code</q> </dd><dt>Research language</dt><dd><q>improve Chapel from the research prototype that was developed under HPCS to a production-grade implementation</q> Origin only: HPCS was a DARPA research programme.</dd></dl></li>
+        <li><a href="https://chapel-lang.org/docs/language/spec/language-overview.html">Chapel Language Specification: Language Overview</a>, read 2026-12-27
+        <dl><dt>Paradigm object-oriented</dt><dd><q>A third principle in Chapel is support for object-oriented programming.</q> </dd><dt>Description</dt><dd><q>Chapel is an emerging parallel programming language</q> </dd></dl></li>
+        <li><a href="https://chapel-lang.org/docs/language/spec/acknowledgements.html">Chapel Language Specification: Acknowledgments</a>, read 2026-12-27
+        <dl><dt>Influenced by HPF, Influenced by ZPL, Influenced by C#, Influenced by C++, Influenced by Fortran</dt><dd><q>especially the MTA extensions of C, HPF, and ZPL. Chapel also takes many serial programming ideas from many other programming languages, especially C#, C++, Java, Fortran, and Ada.</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Chapel">GitHub Linguist, languages.yml</a>, read 2026-12-27
+        <dl><dt>File extension .chpl</dt><dd><q>- &quot;.chpl&quot;</q> </dd></dl></li>
+        <li><a href="https://chapel-lang.org/docs/language/spec/classes.html">Chapel Language Specification: Classes</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>the compiler automatically calls delete on these instances to reclaim their memory. ... When a new expression does not specify a memory management strategy, then the management will default to owned.</q> </dd><dt>Null safe</dt><dd><q>Variables of class type cannot store nil unless the class type is nilable</q> </dd></dl></li>
+        <li><a href="https://chapel-lang.org/">The Chapel Programming Language</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>Chapel is a compiled language, generating efficient machine code</q> </dd><dt>Maturity today</dt><dd><q>Announcing Chapel 2.11, our 20th anniversary release!</q> </dd><dt>Maturity today</dt><dd><q>Chapel in Production</q> </dd></dl></li>
+        <li><a href="https://chapel-lang.org/docs/usingchapel/man.html">chpl man page</a>, read 2026-12-27
+        <dl><dt>Runtime overhead, Memory safe</dt><dd><q>Enable [disable] run-time bounds checking, e.g. during slicing and array indexing.</q> Bounds checks on by default, but the lifetime checker is incomplete.</dd></dl></li>
+        <li><a href="https://chapel-lang.org/docs/technotes/lifetimeChecking.html">Chapel: Lifetime Checking</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>Note that the Chapel lifetime checker is not complete - that is, there are programs with memory errors that it will not detect.</q> </dd></dl></li>
+        <li><a href="https://chapel-lang.org/docs/technotes/errorHandling.html">Chapel: Error Handling</a>, read 2026-12-27
+        <dl><dt>Errors must be handled</dt><dd><q>In non-prototype explicit modules, it is necessary to handle errors if the calling function does not throw.</q> Only in explicit non-prototype modules; elsewhere unhandled errors halt.</dd></dl></li>
+        <li><a href="https://chapel-lang.org/docs/language/spec/task-parallelism-and-synchronization.html">Chapel Language Specification: Task Parallelism</a>, read 2026-12-27
+        <dl><dt>Structured concurrency</dt><dd><q>to introduce concurrency in a more structured way. These constructs create multiple tasks but do not continue until these tasks have completed.</q> cobegin and coforall wait for their tasks; begin does not.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=chapel">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

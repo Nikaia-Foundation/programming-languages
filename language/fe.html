@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Fe programming language (2020) – Nikaia</title>
+        <meta name="description" content="Statically typed smart contract language with explicit effects for the Ethereum virtual machine. 2020, by Christoph Burgdorf, Ethereum Foundation. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/fe">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Fe programming language (2020)">
+        <meta property="og:description" content="Statically typed smart contract language with explicit effects for the Ethereum virtual machine.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/fe">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Fe</h1>
+        <p>Statically typed smart contract language with explicit effects for the Ethereum virtual machine.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://fe-lang.org">https://fe-lang.org</a></dd><dt>Year</dt><dd>2020, announcement</dd><dt>Created by</dt><dd>Christoph Burgdorf, Ethereum Foundation</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Smart contracts</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Implementation described</dt><dd>fe (Ethereum VM)</dd><dt>File extensions</dt><dd>.fe</dd><dt>Influenced by</dt><dd><a href="rust">Rust</a>, <a href="python">Python</a>, <a href="vyper">Vyper</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://fe-lang.org/foundations/control-flow/">Fe documentation: Control flow</a>, read 2026-12-27
+        <dl><dt>Paradigm imperative</dt><dd><q>Conditionals (if/else), pattern matching (match), and loops (for/while)</q> </dd></dl></li>
+        <li><a href="https://snakecharmers.ethereum.org/fe-a-new-language-for-the-ethereum-ecosystem/">Snake Charmers: Fe, a new language for the Ethereum ecosystem</a>, read 2026-12-27
+        <dl><dt>Year, Influenced by Vyper</dt><dd><q>Posted on 2020-10-14 ... We are excited to announce a new smart contract language for the Ethereum ecosystem named Fe ... This project inherits a number of things from Vyper</q> </dd><dt>Influenced by Python, Influenced by Rust</dt><dd><q>the syntax of Fe is largely inspired by Python. ... Fe borrows a few syntactic properties from Rust.</q> </dd></dl></li>
+        <li><a href="https://decrypt.co/44961/ethereum-blockchain-gets-new-language-called-fe">Decrypt: Ethereum Blockchain Gets New Language Called &#39;Fe&#39;</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Ethereum developer Christoph Burgdorf has announced a novel smart contract language focused on safety, called Fe.</q> </dd></dl></li>
+        <li><a href="https://www.theblock.co/linked/80842/ethereum-new-smart-contract-language-fe">The Block: Ethereum Foundation introduces &#39;Fe&#39;</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>The Ethereum Foundation has introduced a new smart contract language called</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/argotorg/fe/HEAD/README.md">README.md, argotorg/fe (GitHub)</a>, read 2026-12-27
+        <dl><dt>Typing, Description, Website</dt><dd><q>Fe is a Rust-like, statically typed language for the Ethereum Virtual Machine (EVM), with explicit effects</q> </dd><dt>Maturity today</dt><dd><q>Fe 26.x is **not production-ready**</q> </dd></dl></li>
+        <li><a href="https://fe-lang.org/ingots/project-structure/">Fe documentation: Project structure</a>, read 2026-12-27
+        <dl><dt>File extension .fe</dt><dd><q>The Entrypoint: src/lib.fe</q> </dd></dl></li>
+        <li><a href="https://fe-lang.org/">Fe</a>, read 2026-12-27
+        <dl><dt>Effects in types</dt><dd><q>The uses clause declares all capabilities a function requires</q> </dd></dl></li>
+        <li><a href="https://fe-lang.org/foundations/variables/">Fe documentation: Variables</a>, read 2026-12-27
+        <dl><dt>Immutable by default</dt><dd><q>In Fe, variables are immutable by default.</q> </dd></dl></li>
+        <li><a href="https://fe-lang.org/getting-started/what-is-fe/">Fe documentation: What is Fe?</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>The compiler ensures all cases are handled, preventing bugs from unhandled conditions.</q> </dd><dt>Null safe</dt><dd><q>Fe avoids null with explicit optional types.</q> </dd><dt>In development</dt><dd><q>This guide targets Fe 26.6. Fe is not production-ready.</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=fe">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

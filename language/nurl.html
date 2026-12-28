@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>NURL programming language (2026) – Nikaia</title>
+        <meta name="description" content="Systems language with prefix grammar and single-owner memory, designed as a target for LLM code generation. 2026, by The NURL Project Developers. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/nurl">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="NURL programming language (2026)">
+        <meta property="og:description" content="Systems language with prefix grammar and single-owner memory, designed as a target for LLM code generation.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/nurl">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>NURL</h1>
+        <p>Systems language with prefix grammar and single-owner memory, designed as a target for LLM code generation.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://nurl-lang.org/">https://nurl-lang.org/</a></dd><dt>Year</dt><dd>2026, first publication</dd><dt>Created by</dt><dd>The NURL Project Developers</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>Mostly made with AI (78 % of commits)</dd><dt>Used for</dt><dd>AI &amp; machine learning, Assembly &amp; IR</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>LLVM</dd><dt>File extensions</dt><dd>.nu</dd><dt>Also called</dt><dd>Neural Unified Representation Language</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe (partly)</b>: No access out of bounds or after free</li>
+        <li><b>No data races (partly)</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://raw.githubusercontent.com/nurl-lang/nurl/HEAD/README.md">NURL README</a>, read 2026-12-27
+        <dl><dt>Description, Memory management</dt><dd><q>A systems language with a fixed-arity prefix grammar, single-owner memory</q> </dd><dt>Year, Creator</dt><dd><q>Copyright (c) 2026 The NURL Project Developers.</q> </dd><dt>Also Neural Unified Representation Language</dt><dd><q>NURL — Neural Unified Representation Language</q> </dd><dt>Typing</dt><dd><q>The type system is static, inferred and algebraic</q> </dd><dt>Memory management</dt><dd><q>Values are dropped automatically at scope exit; owned values move, reads borrow.</q> </dd><dt>Immutable by default</dt><dd><q>Bindings are immutable unless declared with `: ~`.</q> </dd><dt>Runtime overhead</dt><dd><q>**LLVM code generation.** One pipeline targets Linux, Windows, macOS</q> </dd></dl></li>
+        <li><a href="https://nurl-lang.org/">NURL website</a>, read 2026-12-27
+        <dl><dt>Description, Website</dt><dd><q>designed as a target for LLM code generation</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/nurl-lang/nurl/HEAD/docs/spec.md">NURL specification</a>, read 2026-12-27
+        <dl><dt>File extension .nu</dt><dd><q>The file extension is `.nu`.</q> </dd><dt>Exhaustive matching</dt><dd><q>Exhaustiveness is checked at compile time: every variant MUST be covered</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/nurl-lang/nurl/HEAD/docs/LIMITATIONS.md">NURL limitations</a>, read 2026-12-27
+        <dl><dt>Memory safe, No data races</dt><dd><q>**Fourteen soundness holes are known open**</q> Intended for safe code; soundness holes are documented</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/nurl-lang/nurl/HEAD/docs/MEMORY.md">NURL memory model</a>, read 2026-12-27
+        <dl><dt>Memory safe, No data races</dt><dd><q>no out-of-bounds access, no data race</q> Intended for safe code; soundness holes are documented</dd><dt>Runtime overhead</dt><dd><q>There is no garbage collector.</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/nurl-lang/nurl/HEAD/ROADMAP.md">NURL roadmap</a>, read 2026-12-27
+        <dl><dt>In development, Maturity today</dt><dd><q>Open work, toward 1.0 and after.</q> </dd></dl></li>
+        <li><a href="https://github.com/nurl-lang/nurl">Commit history of nurl-lang/nurl</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 3,312 of 4,219 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=nurl">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

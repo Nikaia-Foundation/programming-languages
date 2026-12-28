@@ -1,0 +1,144 @@
+// The words the pages use for the ids in data/languages.json. The search page has the same
+// words in assets/app.js. An id without a word stops the program.
+struct UnknownId { kind: String, id: String }
+impl Error for UnknownId {
+	fn message(self) -> String {
+		return f"no label for the {self.kind} `{self.id}`"
+	}
+}
+
+fn category_label(id: String) -> String throws {
+	return match id {
+		"general" => "General purpose",
+		"agents" => "For AI agents",
+		"ai" => "AI & machine learning",
+		"data" => "Data & queries",
+		"science" => "Science & arrays",
+		"web" => "Web",
+		"markup" => "Markup & documents",
+		"shell" => "Shell & scripting",
+		"config" => "Configuration & formats",
+		"build" => "Build tools",
+		"gpu" => "GPU & shaders",
+		"lowlevel" => "Assembly & IR",
+		"hardware" => "Hardware & automation",
+		"quantum" => "Quantum",
+		"proof" => "Proof & verification",
+		"blockchain" => "Smart contracts",
+		"edu" => "Teaching",
+		"creative" => "Creative & diagrams",
+		"esoteric" => "Esoteric",
+		else => throw UnknownId { kind: "category", id: id.clone() },
+	}
+}
+
+// The guarantees in the order of the pages: id, label, explanation.
+fn guarantees() -> Vec[(String, String, String)] {
+	return [
+		("memorySafe", "Memory safe", "No access out of bounds or after free"),
+		("dataRaceFree", "No data races", "Tasks cannot change the same value at the same time"),
+		("nullSafe", "Null safe", "A missing value is a case the compiler makes you handle"),
+		("checkedErrors", "Errors must be handled", "An ignored failure is a compile error"),
+		("noGcPauses", "No GC pauses", "No tracing garbage collector stops the program"),
+		("overflowChecked", "Integer overflow caught", "Checked, or impossible with big integers"),
+		("exhaustive", "Exhaustive matching", "Every case of a type has to be covered"),
+		("immutableDefault", "Immutable by default", "A value changes only where marked"),
+		("contracts", "Contracts", "Preconditions, postconditions or invariants in the language"),
+		(
+			"provenContracts",
+			"Compile-time proofs",
+			"Contracts or refined types are proved before the program runs",
+		),
+		("termination", "Termination checked", "The compiler shows that functions end"),
+		("effects", "Effects in types", "A signature shows side effects"),
+		("taskIsolation", "Crash isolation", "A failing task does not stop the others"),
+		(
+			"structuredConcurrency",
+			"Structured concurrency",
+			"A task cannot outlive the scope that started it",
+		),
+		("deadlockFree", "No deadlocks", "Ruled out by the design of the language"),
+		("taint", "Outside data tracked", "Input has to be checked before sensitive use"),
+		("sandbox", "Sandboxed", "No access to files or network unless granted"),
+	]
+}
+
+fn overhead_label(class: i64) -> String throws {
+	return match class {
+		1 => "Zero, like C",
+		2 => "Very small, like Rust",
+		3 => "Small, like Koka",
+		4 => "Medium, like Go",
+		5 => "Bytecode VM, like Java",
+		6 => "High, like JavaScript",
+		7 => "Very high, like Python",
+		else => throw UnknownId { kind: "overhead", id: f"{class}" },
+	}
+}
+
+fn memory_label(id: String) -> String throws {
+	return match id {
+		"manual" => "Manual",
+		"ownership" => "Decided by the compiler",
+		"reference counting" => "Reference counting",
+		"reference counting with cycle collection" => "Reference counting with cycle collection",
+		"garbage collection" => "Garbage collection",
+		"none" => "No heap",
+		else => throw UnknownId { kind: "memory", id: id.clone() },
+	}
+}
+
+fn status_label(id: String) -> String throws {
+	return match id {
+		"research" => "Research language",
+		"in development" => "In development",
+		"inactive" => "Inactive",
+		else => throw UnknownId { kind: "status", id: id.clone() },
+	}
+}
+
+fn maturity_label(level: i64) -> String throws {
+	return match level {
+		1 => "Experiment or no longer maintained",
+		2 => "Early, not yet production-ready",
+		3 => "Production-ready",
+		4 => "Established",
+		else => throw UnknownId { kind: "maturity", id: f"{level}" },
+	}
+}
+
+fn ai_label(id: String) -> String throws {
+	return match id {
+		"made" => "Mostly made with AI",
+		"assisted" => "Partly made with AI",
+		"little" => "Small part made with AI",
+		"" => "No AI use known",
+		else => throw UnknownId { kind: "ai", id: id.clone() },
+	}
+}
+
+// What a quote supports: "paradigm:functional" -> "Paradigm functional".
+fn claim_label(field: String) -> String throws {
+	let (kind, value) = field.split_once(":") ?? (field.clone(), "")
+	for (id, label, _) in guarantees() {
+		if id == kind { return label }
+	}
+	return match kind {
+		"maturity" => "Maturity today",
+		"ai" => "Use of AI",
+		"year" => "Year",
+		"by" => "Creator",
+		"typing" => "Typing",
+		"official" => "Website",
+		"about" => "Description",
+		"distinct" => "Not to be confused",
+		"overhead" => "Runtime overhead",
+		"memory" => "Memory management",
+		"status" => status_label(value),
+		"paradigm" => f"Paradigm {value}",
+		"influence" => f"Influenced by {value}",
+		"extension" => f"File extension {value}",
+		"alias" => f"Also {value}",
+		else => throw UnknownId { kind: "claim", id: field.clone() },
+	}
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Lobster programming language (2013) – Nikaia</title>
+        <meta name="description" content="A statically typed language with Python-like syntax; its implementation leans towards games and graphics. 2013, by Wouter van Oortmerssen. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/lobster">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Lobster programming language (2013)">
+        <meta property="og:description" content="A statically typed language with Python-like syntax; its implementation leans towards games and graphics.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/lobster">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Lobster</h1>
+        <p>A statically typed language with Python-like syntax; its implementation leans towards games and graphics.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://strlen.com/lobster/">https://strlen.com/lobster/</a></dd><dt>Year</dt><dd>2013, first release</dd><dt>Created by</dt><dd>Wouter van Oortmerssen</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose, Creative &amp; diagrams</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Small, like Koka</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>Lobster (JIT or C++ output)</dd><dt>File extensions</dt><dd>.lobster</dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>No data races</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://siliconangle.com/2013/06/20/lobster-a-new-open-source-cross-platform-game-programming-language">Lobster: A New Open Source Cross Platform Game Programming Language, SiliconANGLE</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>Lobster is designed and implemented by developer Wouter van Oortmerssen</q> Article of 20 June 2013; it calls the open source version a beta release</dd></dl></li>
+        <li><a href="http://strlen.com/lobster/">The Lobster Programming Language</a>, read 2026-12-27
+        <dl><dt>Website, Creator</dt><dd><q>The Lobster Programming Language — Wouter van Oortmerssen</q> </dd><dt>Description</dt><dd><q>its current implementation is biased towards games and other graphical things</q> </dd><dt>Memory management, Runtime overhead</dt><dd><q>Reference Counting with cycle detection at exit, 95% of reference count ops removed at compile time thanks to lifetime analysis.</q> The percentage is the project&#39;s own figure</dd><dt>Runtime overhead</dt><dd><q>Choose between running directly using the convenient JITs, or AOT compilation to C++ for extra speed.</q> </dd><dt>No data races</dt><dd><q>GIL-less, race-less distributed memory model multi-threading.</q> Threads do not share memory</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/aardappel/lobster/HEAD/README.md">Lobster README</a>, read 2026-12-27
+        <dl><dt>Description, Typing</dt><dd><q>Lobster is a statically typed programming language with a Python-esque syntax</q> </dd></dl></li>
+        <li><a href="https://aardappel.github.io/lobster/philosophy.html">Lobster philosophy</a>, read 2026-12-27
+        <dl><dt>Paradigm functional</dt><dd><q>A language inspired more by functional programming than by object</q> </dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Lobster">Linguist languages.yml</a>, read 2026-12-27
+        <dl><dt>File extension .lobster</dt><dd><q>- &quot;.lobster&quot;</q> </dd></dl></li>
+        <li><a href="https://aardappel.github.io/lobster/type_checker.html">The Lobster type checker</a>, read 2026-12-27
+        <dl><dt>Null safe</dt><dd><q>you will never see a nil related run-time error</q> </dd></dl></li>
+        <li><a href="https://aardappel.github.io/lobster/language_reference.html">Lobster language reference</a>, read 2026-12-27
+        <dl><dt>Exhaustive matching</dt><dd><q>switch on a type like this you&#39;ll get errors if not all</q> </dd></dl></li>
+        <li><a href="https://strlen.com/lobster/">Lobster</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>While it is a general purpose language, its current implementation is biased towards games</q> Actively maintained; no statement on stability or production use by others found, so the lower level.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=lobster">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

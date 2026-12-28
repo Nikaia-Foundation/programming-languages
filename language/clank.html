@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Clank programming language (2026) – Nikaia</title>
+        <meta name="description" content="Strongly typed functional language for AI agent authors, with effect rows, refinement types and affine resources. 2026, by The Clank Authors. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/clank">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Clank programming language (2026)">
+        <meta property="og:description" content="Strongly typed functional language for AI agent authors, with effect rows, refinement types and affine resources.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/clank">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Clank</h1>
+        <p>Strongly typed functional language for AI agent authors, with effect rows, refinement types and affine resources.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/dalurness/clank">https://github.com/dalurness/clank</a></dd><dt>Year</dt><dd>2026, first publication</dd><dt>Created by</dt><dd>The Clank Authors</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>Mostly made with AI (70 % of commits)</dd><dt>Used for</dt><dd>For AI agents, General purpose</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>clank</dd><dt>File extensions</dt><dd>.clk</dd><dt>Influenced by</dt><dd><a href="koka">Koka</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Compile-time proofs (partly)</b>: Contracts or refined types are proved before the program runs</li>
+        <li><b>Effects in types</b>: A signature shows side effects</li>
+        <li><b>Structured concurrency (partly)</b>: A task cannot outlive the scope that started it</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://agentlanguages.dev/languages/clank.md">agentlanguages.dev: clank</a>, read 2026-12-27
+        <dl><dt>Year</dt><dd><q>**First seen:** March 2026</q> No date in the repository files; licence year 2026</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/dalurness/clank/HEAD/LICENSE">LICENSE, dalurness/clank (GitHub)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Copyright (c) 2026 The Clank Authors</q> </dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/dalurness/clank/HEAD/README.md">README.md, dalurness/clank (GitHub)</a>, read 2026-12-27
+        <dl><dt>Description, Website</dt><dd><q>Clank is a strongly-typed programming language designed for AI agent authorship.</q> </dd><dt>Description</dt><dd><q>GC + affine types (memory is free, resources are tracked)</q> </dd><dt>Paradigm functional</dt><dd><q>Algebraic data types, pattern matching, recursion, closures, pipelines</q> </dd><dt>File extension .clk</dt><dd><q>clank run test/examples/01-factorial.clk</q> </dd><dt>Runtime overhead</dt><dd><q>bytecode compiler + stack VM.</q> No JIT is documented</dd><dt>Maturity today</dt><dd><q>The Go implementation is the sole active codebase.</q> Latest tagged release is 0.2.1</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/dalurness/clank/HEAD/SPEC.md">SPEC.md, dalurness/clank (GitHub)</a>, read 2026-12-27
+        <dl><dt>Typing, Effects in types</dt><dd><q>Effect rows are **inferred and enforced**, not decorative.</q> An under-declared effect row is a compile error</dd><dt>Typing</dt><dd><q>Hindley-Milner with:</q> </dd><dt>Integer overflow caught</dt><dd><q>(64-bit signed, overflow traps)</q> </dd><dt>Exhaustive matching</dt><dd><q>**Matches must be exhaustive.**</q> </dd><dt>Compile-time proofs</dt><dd><q>Predicates on numeric types verified at compile time (QF_LIA micro-solver)</q> refinement predicates on numeric types only</dd><dt>Structured concurrency</dt><dd><q>Structured concurrency (cancels children on failure)</q> task groups; plain spawn exists too</dd></dl></li>
+        <li><a href="https://raw.githubusercontent.com/dalurness/clank/HEAD/RATIONALE.md">RATIONALE.md, dalurness/clank (GitHub)</a>, read 2026-12-27
+        <dl><dt>Influenced by Koka</dt><dd><q>The Koka-inspired design uses row polymorphism for effect variables</q> </dd><dt>Memory management</dt><dd><q>Clank uses mark-sweep tracing GC for memory management, not Rust-style ownership/borrowing.</q> </dd></dl></li>
+        <li><a href="https://github.com/dalurness/clank">Commit history of dalurness/clank</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 76 of 108 commits name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=clank">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

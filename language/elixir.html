@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Elixir programming language (2011) – Nikaia</title>
+        <meta name="description" content="Functional language on the Erlang VM for building scalable and maintainable applications. 2011, by José Valim. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/elixir">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Elixir programming language (2011)">
+        <meta property="og:description" content="Functional language on the Erlang VM for building scalable and maintainable applications.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/elixir">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Elixir</h1>
+        <p>Functional language on the Erlang VM for building scalable and maintainable applications.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://elixir-lang.org">https://elixir-lang.org</a></dd><dt>Year</dt><dd>2011, first release</dd><dt>Created by</dt><dd>José Valim</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>Small part made with AI (under 1 % of commits)</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>functional, concurrent</dd><dt>Typing</dt><dd>gradual</dd><dt>Runtime overhead</dt><dd>Bytecode VM, like Java</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>Erlang/OTP virtual machine (BEAM)</dd><dt>File extensions</dt><dd>.ex, .exs</dd><dt>Influenced by</dt><dd><a href="erlang">Erlang</a>, <a href="ruby">Ruby</a>, <a href="clojure">Clojure</a></dd><dt>Influence on</dt><dd><a href="civet">Civet</a>, <a href="pel">Pel</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>No data races</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Crash isolation</b>: A failing task does not stop the others</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://elixir-lang.org/blog/2012/05/25/elixir-v0-5-0-released/">José Valim: Elixir v0.5.0 released (2012)</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>by José Valim ... I have started working in Elixir at the beginning of 2011. Around April that year, I had released the version v0.3.0</q> v0.5.0 (May 2012) was the first release after a rewrite; Wikipedia and others therefore give 2012.</dd></dl></li>
+        <li><a href="https://elixir-lang.org/blog/2026/06/03/elixir-v1-20-0-released/">Elixir v1.20 released (2026)</a>, read 2026-12-27
+        <dl><dt>Typing</dt><dd><q>now a gradually typed language</q> Dynamically typed before v1.20.</dd></dl></li>
+        <li><a href="https://elixir-lang.org">Elixir website</a>, read 2026-12-27
+        <dl><dt>Description, Paradigm functional, Website</dt><dd><q>Elixir is a dynamic, functional language designed for building scalable and maintainable applications.</q> </dd><dt>Description</dt><dd><q>running on the battle-tested Erlang VM</q> </dd></dl></li>
+        <li><a href="https://hexdocs.pm/elixir/processes.html">Elixir documentation: Processes</a>, read 2026-12-27
+        <dl><dt>Paradigm concurrent</dt><dd><q>Processes are isolated from each other, run concurrent to one another and communicate via message passing.</q> </dd><dt>No data races, Crash isolation</dt><dd><q>Elixir processes are isolated and don&#39;t share anything by default. Therefore, a failure in a process will never crash or corrupt the state of another process.</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Elixir_(programming_language)?oldid=1393412426">Wikipedia: Elixir</a>, read 2026-12-27
+        <dl><dt>Influenced by Erlang, Influenced by Ruby, Influenced by Clojure</dt><dd><q>Influenced by | Clojure, Erlang, Ruby</q> </dd></dl></li>
+        <li><a href="https://hexdocs.pm/elixir/modules-and-functions.html">Elixir documentation: Modules and functions</a>, read 2026-12-27
+        <dl><dt>File extension .ex, File extension .exs</dt><dd><q>Elixir has two file extensions .ex (Elixir) and .exs (Elixir scripts).</q> </dd></dl></li>
+        <li><a href="https://hexdocs.pm/elixir/Code.html">Elixir documentation: Code</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>modules compiled to bytecode, which have the .beam extension</q> </dd></dl></li>
+        <li><a href="https://www.erlang.org/doc/apps/erts/beamasm.html">Erlang/OTP: BeamAsm, the Erlang JIT</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>BeamAsm provides load-time conversion of Erlang BEAM instructions into native code on x86-64 and aarch64.</q> </dd></dl></li>
+        <li><a href="https://www.erlang.org/doc/apps/erts/garbagecollection.html">Erlang/OTP: Erlang Garbage Collector</a>, read 2026-12-27
+        <dl><dt>Memory management, Memory safe</dt><dd><q>Erlang manages dynamic memory with a tracing garbage collector.</q> </dd></dl></li>
+        <li><a href="https://hexdocs.pm/elixir/Kernel.html">Elixir documentation: Kernel</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>It raises ArgumentError when index is negative or it is out of range of the tuple elements.</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Erlang_(programming_language)?oldid=1386305821">Wikipedia: Erlang</a>, read 2026-12-27
+        <dl><dt>Integer overflow caught</dt><dd><q>Integer arithmetic is exact and only limited by available memory on the machine.</q> Integers are Erlang integers of arbitrary size, so they cannot overflow</dd></dl></li>
+        <li><a href="https://hexdocs.pm/elixir/lists-and-tuples.html">Elixir documentation: Lists and tuples</a>, read 2026-12-27
+        <dl><dt>Immutable by default</dt><dd><q>We say that Elixir data structures are immutable.</q> Data is immutable; variable names can be rebound</dd></dl></li>
+        <li><a href="https://elixir-lang.org/">Elixir</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Elixir v1.20 released</q> </dd><dt>Maturity today</dt><dd><q>Elixir is used by solopreneurs and Fortune 500 companies alike</q> In doubt between 3 and 4 the lower level: only in places 51-100 of the TIOBE index.</dd></dl></li>
+        <li><a href="https://github.com/elixir-lang/elixir">Commit history of elixir-lang/elixir</a>, read 2026-12-27
+        <dl><dt>Use of AI</dt><dd>Our own count: 194 of 21,099 commits (last 12 months: 194 of 1,372) name an AI tool as author or co-author.</dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=elixir">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>

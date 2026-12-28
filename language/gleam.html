@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+        <html lang="en">
+        <head>
+        <meta charset="utf-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Gleam programming language (2019) – Nikaia</title>
+        <meta name="description" content="Statically typed functional language that runs on the Erlang and JavaScript virtual machines. 2019, by Louis Pilfold. Facts with quoted sources.">
+        <link rel="canonical" href="https://languages.nikaia-lang.org/language/gleam">
+        <meta property="og:type" content="article">
+        <meta property="og:site_name" content="Nikaia">
+        <meta property="og:title" content="Gleam programming language (2019)">
+        <meta property="og:description" content="Statically typed functional language that runs on the Erlang and JavaScript virtual machines.">
+        <meta property="og:url" content="https://languages.nikaia-lang.org/language/gleam">
+        <meta property="og:image" content="https://languages.nikaia-lang.org/assets/share.png">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="color-scheme" content="light dark">
+        <link rel="icon" href="../favicon.ico" sizes="16x16 32x32 48x48">
+        <link rel="stylesheet" href="../assets/style.css">
+        </head>
+        <body>
+        <header class="top">
+          <nav class="wrap bar" aria-label="Site">
+            <a class="brand" href="../"><img src="../assets/logo.png" alt="" width="28" height="28"> Programming languages</a>
+            <div><a href="../all">A–Z</a></div>
+          </nav>
+        </header>
+        <main class="wrap text">
+        <h1>Gleam</h1>
+        <p>Statically typed functional language that runs on the Erlang and JavaScript virtual machines.</p>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://gleam.run">https://gleam.run</a></dd><dt>Year</dt><dd>2019, first release</dd><dt>Created by</dt><dd>Louis Pilfold</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>functional, concurrent</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Bytecode VM, like Java</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>Gleam compiler, Erlang target (BEAM)</dd><dt>File extensions</dt><dd>.gleam</dd><dt>Influenced by</dt><dd><a href="elm">Elm</a>, <a href="erlang">Erlang</a>, <a href="rust">Rust</a></dd><dt>Influence on</dt><dd><a href="gent">GENT</a>, <a href="pel">Pel</a></dd></dl>
+        <h2>Guarantees</h2>
+        <ul>
+        <li><b>Memory safe</b>: No access out of bounds or after free</li>
+        <li><b>No data races</b>: Tasks cannot change the same value at the same time</li>
+        <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
+        <li><b>Errors must be handled</b>: An ignored failure is a compile error</li>
+        <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
+        <li><b>Exhaustive matching</b>: Every case of a type has to be covered</li>
+        <li><b>Immutable by default</b>: A value changes only where marked</li>
+        <li><b>Crash isolation (partly)</b>: A failing task does not stop the others</li>
+        </ul>
+        <h2>Sources</h2>
+        <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <ol class="sources">
+        <li><a href="https://gleam.run/news/hello-gleam/">Hello, Gleam! (gleam.run, 2019)</a>, read 2026-12-27
+        <dl><dt>Year, Creator</dt><dd><q>15 April, 2019 by Louis Pilfold ... Gleam has reached v0.1! Happy first release-day Gleam!</q> Created in 2016 for a talk according to Wikipedia; v0.1 was the first release.</dd><dt>Paradigm functional, Paradigm concurrent</dt><dd><q>Gleam is a functional programming language for writing maintainable and scalable concurrent systems.</q> </dd></dl></li>
+        <li><a href="https://en.wikipedia.org/wiki/Gleam_(programming_language)?oldid=1391482582">Gleam (programming language) (Wikipedia)</a>, read 2026-12-27
+        <dl><dt>Creator</dt><dd><q>Gleam was originally created in 2016 by Louis Pilfold for a conference talk</q> </dd><dt>Description</dt><dd><q>statically-typed</q> </dd><dt>Influenced by Elm, Influenced by Erlang, Influenced by Rust</dt><dd><q>Influenced by | Alpaca Elm Erlang Elixir Go JavaScript OCaml Rust</q> </dd></dl></li>
+        <li><a href="https://gleam.run/">Gleam programming language (gleam.run)</a>, read 2026-12-27
+        <dl><dt>Website</dt><dd><q>Gleam is a friendly language for building type-safe systems that scale!</q> </dd></dl></li>
+        <li><a href="https://gleam.run/frequently-asked-questions/">Frequently asked questions (gleam.run)</a>, read 2026-12-27
+        <dl><dt>Description</dt><dd><q>It runs on Erlang and JavaScript virtual machines.</q> </dd><dt>Description</dt><dd><q>Gleam is a high-level immutable functional language</q> </dd><dt>Typing</dt><dd><q>Both languages have strong static type systems</q> &quot;Both languages&quot; are Gleam and Rust, which this answer compares.</dd><dt>Runtime overhead</dt><dd><q>Erlang abstract forms, an intermediate representation of the Erlang compiler</q> Erlang target; Gleam can also compile to JavaScript.</dd></dl></li>
+        <li><a href="https://github.com/github-linguist/linguist/blob/main/lib/linguist/languages.yml#Gleam">Linguist languages.yml: Gleam (GitHub)</a>, read 2026-12-27
+        <dl><dt>File extension .gleam</dt><dd><q>- &quot;.gleam&quot;</q> </dd></dl></li>
+        <li><a href="https://www.erlang.org/doc/apps/erts/beamasm.html">Erlang/OTP: BeamAsm</a>, read 2026-12-27
+        <dl><dt>Runtime overhead</dt><dd><q>BeamAsm provides load-time conversion of Erlang BEAM instructions into native code on x86-64 and aarch64.</q> </dd></dl></li>
+        <li><a href="https://www.erlang.org/doc/apps/erts/garbagecollection.html">Erlang/OTP: Garbage collector</a>, read 2026-12-27
+        <dl><dt>Memory management</dt><dd><q>Erlang manages dynamic memory with a tracing garbage collector.</q> </dd><dt>Memory safe</dt><dd><q>Erlang manages dynamic memory with a tracing garbage collector.</q> On the Erlang target: checked access and automatic memory management</dd></dl></li>
+        <li><a href="https://www.erlang.org/doc/system/conc_prog.html">Erlang/OTP: Concurrent Programming</a>, read 2026-12-27
+        <dl><dt>No data races</dt><dd><q>Threads of execution in Erlang share no data, that is why they are called processes</q> Erlang target.</dd></dl></li>
+        <li><a href="https://tour.gleam.run/everything/">The Gleam Language Tour</a>, read 2026-12-27
+        <dl><dt>Null safe</dt><dd><q>Gleam has no null, no implicit conversions, no exceptions, and always performs full type checking.</q> </dd><dt>Errors must be handled</dt><dd><q>you can immediately see what if any errors a function can return, and the compiler will ensure they are handled.</q> </dd><dt>Exhaustive matching</dt><dd><q>Gleam performs exhaustiveness checking to ensure that the patterns in a case expression cover all possible values.</q> </dd><dt>Integer overflow caught</dt><dd><q>When running on the Erlang virtual machine ints have no maximum and minimum size.</q> Big integers on the Erlang target, not on JavaScript.</dd><dt>Immutable by default</dt><dd><q>Gleam is an immutable language</q> </dd></dl></li>
+        <li><a href="https://hexdocs.pm/gleam_erlang/gleam/erlang/process.html">gleam_erlang: gleam/erlang/process</a>, read 2026-12-27
+        <dl><dt>Crash isolation</dt><dd><q>The child process is linked to the creator process. ... If you want an unlinked process use the spawn_unlinked function.</q> Processes are linked by default; isolation needs spawn_unlinked or exit trapping.</dd></dl></li>
+        <li><a href="https://www.erlang.org/doc/apps/erts/erlang.html">Erlang: erlang module</a>, read 2026-12-27
+        <dl><dt>Memory safe</dt><dd><q>*** argument 2: out of range</q> A read outside a tuple or binary raises an error</dd></dl></li>
+        <li><a href="https://gleam.run/news/gleam-version-1/">Gleam version 1</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Version 1 is a statement about Gleam&#39;s stability and readiness to be used in production systems.</q> </dd></dl></li>
+        <li><a href="https://gleam.run/news/">Gleam news</a>, read 2026-12-27
+        <dl><dt>Maturity today</dt><dd><q>Gleam v1.19.0 released!</q> </dd></dl></li>
+        </ol>
+        </main>
+        <footer>
+          <div class="wrap">
+            <p>Generated by AI, without any guarantee of correctness. <a href="https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language=gleam">Correct this entry</a></p>
+            <p><a href="../">Directory</a> <a href="../all">All languages A–Z</a> <a href="../impressum">Impressum</a> <a href="https://nikaia-lang.org/datenschutz.html">Datenschutz</a></p>
+          </div>
+        </footer>
+        </body>
+        </html>
