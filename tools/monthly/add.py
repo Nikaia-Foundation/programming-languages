@@ -124,6 +124,7 @@ def main():
     waiting, rejected = lib.load("candidates.json"), lib.load("rejected.json")
     ids, names = {x["id"] for x in langs}, {x["name"].lower() for x in langs}
     places = {(r.get("repo") or "").lower(): i for i, r in repos.items()}
+    heads = {r["head"]: i for i, r in repos.items() if r.get("head")}
     bad, new, out = 0, [], []
     for p in packages:
         M = dict(enumerate(json.loads((collect.WORK / f"{p}.json").read_text("utf8")), 1))  # by number in the text
@@ -153,6 +154,9 @@ def main():
                 continue
             if m["repo"].lower() in places:
                 wrong("repository belongs to the entry " + places[m["repo"].lower()])
+                continue
+            if m["head"] in heads:
+                wrong("the same history as the entry " + heads[m["head"]])
                 continue
             done = entry(x, m, wrong)
             if not done:

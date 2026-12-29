@@ -92,12 +92,15 @@ def main():
     else:
         packages = {a[0]: a[1:]}
     ev = json.dumps(lib.evidence()).lower()
+    heads = {r["head"]: i for i, r in lib.load("repos.json").items() if r.get("head")}
     WORK.mkdir(exist_ok=True)
     with concurrent.futures.ThreadPoolExecutor(12) as pool:
         for p, repos in packages.items():
             text, numbers = [], []
             for n, (repo, (o, t)) in enumerate(zip(repos, pool.map(collect, repos)), 1):
                 same = known(repo.split("/")[1], langs, rejected)
+                if o and o["head"] in heads:
+                    same.insert(0, "THE SAME HISTORY AS " + heads[o["head"]] + ": moved or copied")
                 if f"/{repo.lower()}/" in ev or f'/{repo.lower()}"' in ev:
                     same.insert(0, "THIS REPOSITORY IS CITED IN THE DIRECTORY")
                 text.append(f"######## {n} {repo}\nabout: {waiting.get(repo, {}).get('about', '')}\n" + "".join(f"SAME NAME {s}\n" for s in same) + (t if o else "NOT READ: " + t))
