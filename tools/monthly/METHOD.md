@@ -11,8 +11,10 @@ Actions page. It
 4. writes the pages again, makes sure that nothing but the numbers changed (`verify.py`) and publishes,
 5. opens an issue with everything that needs a person.
 
-**No language is ever added by a script.** The run changes only `ai`, `aiShare`, `sources` and the
-evidence for them.
+**No language is ever added by a script.** The run changes only `ai`, `aiShare`, `sources`, the state
+`inactive` of small projects, and the evidence for them. An entry of maturity 1 becomes `inactive` after six
+months without a commit, and loses it with the next one, unless a source says that the project has ended.
+From maturity 2 on the report only names the quiet ones: a finished language is not a dead one.
 
 On the third day of each month a scheduled session of Claude reads the report and the submissions, checks
 the newest candidates by the rules below and opens a pull request. New languages go online when a person

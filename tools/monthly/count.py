@@ -101,6 +101,45 @@ def apply(x, sources, repo, o):
     return before, label
 
 
+LAST = "Last commit on the main branch: "
+ORDER = "id name aliases year yearOf maturity ai status".split()
+
+
+def activity(x, sources, repo, o):
+    """'inactive' from the date of the last commit, only for maturity 1: larger languages can be finished
+    without being given up. Whatever a source says about the end of a project is left alone."""
+    status, own = x.get("status", []), lambda q: (q.get("note") or "").startswith(LAST) and not q["quote"]
+    quiet = o["last"] < HALF
+    ours = any("status:inactive" in q["for"] and own(q) for s in sources for q in s["quotes"])
+    said = any("status:inactive" in q["for"] and not own(q) for s in sources for q in s["quotes"])
+    if x["maturity"] != 1 or said or quiet == ("inactive" in status) or (not quiet and not ours):
+        return None
+    drop = "status:in development" if quiet else "status:inactive"
+    for s in sources:
+        for q in s["quotes"]:
+            q["for"] = [f for f in q["for"] if f != drop]
+            if not quiet and (q.get("note") or "").startswith("No longer maintained: last commit"):
+                q["note"] = f"Our rating: a small project without a source for releases that others use (last commit {o['last']})."
+        s["quotes"] = [q for q in s["quotes"] if q["for"]]
+    sources[:] = [s for s in sources if s["quotes"]]
+    status = [k for k in status if k not in ("in development", "inactive")] + ["inactive"] * quiet
+    if quiet:
+        title = "Commit history of " + re.sub("^https?://", "", repo).removesuffix(".git")
+        s = next((s for s in sources if s["title"].lower() == title.lower()), None)
+        if not s:
+            s = {"url": url_of(repo).removesuffix(".git"), "title": title, "read": str(lib.TODAY), "quotes": []}
+            sources.append(s)
+        s["quotes"].append({"for": ["status:inactive"], "quote": "", "note": f"{LAST}{o['last']}."})
+    x["sources"] = len(sources)
+    rest = {k: v for k, v in x.items() if k != "status"}
+    x.clear()
+    x.update({k: rest[k] for k in ORDER if k in rest})
+    if status:
+        x["status"] = status
+    x.update({k: v for k, v in rest.items() if k not in x})
+    return "inactive" if quiet else "active again"
+
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     langs, ev, repos = lib.languages(), lib.evidence(), lib.load("repos.json")
@@ -124,6 +163,11 @@ def main():
                 if a != b:
                     changed.append((i, a, b, entry[i].get("aiShare")))
                 repos[i] = {"repo": old["repo"], **o}
+    turned = []
+    odd_ids = {i for i, *_ in odd}
+    for i, _, _ in jobs:
+        if repos[i].get("last") and i not in odd_ids and (now := activity(entry[i], ev[i], repos[i]["repo"], repos[i])):
+            turned.append((i, now, repos[i]["last"]))
     if "--dry" not in sys.argv:
         lib.save(langs, ev)
         lib.save_lines(lib.HERE / "repos.json", repos)
@@ -138,6 +182,7 @@ def main():
 
     part("Label for AI in the commits changed", [f"`{i}`: {a or 'nothing found'} → {b or 'nothing found'} ({s if s is not None else '–'} %)" for i, a, b, s in changed])
     part("Please look: history does not match the last count, numbers not updated", [f"`{i}` {o['repo']}: first commit {o['first']} → {n['first']}, commits {o['n']:,} → {n['n']:,}" for i, o, n in odd])
+    part("State changed by the date of the last commit", [f"`{i}`: {now}, last commit {d}" for i, now, d in turned])
     part("No commit for six months, not marked as inactive", [f"`{i}`: last commit {d}" for i, d in sorted(quiet, key=lambda r: r[1])])
     part("Marked as inactive, but there are new commits", [f"`{i}`: last commit {d}" for i, d in awake])
     part("Not reachable", [f"`{i}` {r}" for i, r, _ in gone])

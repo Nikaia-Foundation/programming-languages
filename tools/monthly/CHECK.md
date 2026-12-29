@@ -44,7 +44,7 @@ Leave out whatever the texts do not say. Required: `n id name about tag categori
 - `categories` (no evidence needed): general agents ai data science web markup shell config build gpu lowlevel
   hardware quantum proof blockchain edu creative esoteric
 - `paradigms`: imperative functional object-oriented logic concurrent array declarative stack-based
-  probabilistic dataflow. `typing`: static dynamic gradual. `ext`: [".foo"]. `aliases`: ["Foo"].
+  probabilistic dataflow. `typing`, one word: static dynamic gradual. `ext`: [".foo"]. `aliases`: ["Foo"].
 - `site`: the project's own website if the README names it; never a raw file.
 - `by`: only if a text names the author; otherwise the owner of the repository is filled in.
 - `year` with `yearOf` (first release, first publication, announcement, first implementation, design,
