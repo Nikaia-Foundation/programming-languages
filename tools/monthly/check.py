@@ -23,7 +23,7 @@ class Text(HTMLParser):
         self.hidden += tag in self.HIDDEN
         a = dict(attrs)
         if tag == "meta" and a.get("content"):
-            self.out.append(a["content"] + "\n")
+            self.out.append(f"\n{a.get('name')}: {a['content']}\n")
 
     def handle_endtag(self, tag):
         if tag in self.HIDDEN:
@@ -34,12 +34,15 @@ class Text(HTMLParser):
             self.out.append(data)
 
 
-def norm(s):
-    """compares letters, digits and signs, not spaces, quotation marks, dashes, markup or case"""
+def norm(s, links=False):
+    """compares letters, digits and signs, not spaces, quotation marks, dashes, markup or case;
+    links in Markdown lose their address, or keep it if links is set"""
     s = re.sub(r"\[\s*\d+\s*\]|\[edit\]", "", html.unescape(s))
-    s = re.sub(r"!?\[([^\]]*)\]\([^)]*\)", r"\1", s)  # links in Markdown
+    if not links:
+        for _ in "ab":  # an image may stand inside a link
+            s = re.sub(r"!?\[([^\[\]]*)\]\([^()]*\)", r"\1", s)
     s = re.sub("[‐‑−–—]", "-", s)
-    return re.sub(r"[\s|*_`#>\\“”„\"‘’´'\u200b\ufeff]+", "", s).lower()
+    return re.sub(r"[\s|*_`#<>()\[\]\\“”„\"‘’´'\u200b\ufeff]+", "", s).lower()
 
 
 def read(url):
@@ -65,13 +68,13 @@ def read(url):
         if not shutil.which("pdftotext"):
             return None, "no answer"
         text = subprocess.run(["pdftotext", "-layout", "-", "-"], input=body, capture_output=True).stdout.decode("utf8", "replace")
-        return [norm(re.sub(r"(\w)-\n\s*(\w)", r"\1\2", text)), norm(text)], None
+        return [re.sub(r"(\w)-\n\s*(\w)", r"\1\2", text), text], None
     text = body.decode("utf8", "replace")
     if "html" in kind or text.lstrip()[:1] == "<":
         p = Text()
         p.feed(text)
-        return [norm("".join(p.out)), norm(text)], None
-    return [norm(text)], None
+        return ["".join(p.out), text], None
+    return [text], None
 
 
 locks = collections.defaultdict(threading.Lock)
@@ -88,9 +91,9 @@ def check(job):
             texts, wrong = None, "no answer"
         time.sleep(1)
     gone = []
+    both = [(links, norm(t, links)) for t in texts or [] for links in (False, True)]
     for i, q in quotes if texts else []:
-        parts = [norm(p) for p in re.split(r"\s*(?:\.\.\.|…)\s*", q)]
-        if any(p and not any(p in t for t in texts) for p in parts):
+        if not all(any(norm(p, links) in t for links, t in both) for p in re.split(r"\s*(?:\.\.\.|…)\s*", q)):
             gone.append((i, q))
     return url, wrong, gone
 
@@ -121,10 +124,10 @@ def main():
     clean = lambda u: re.sub(r"[^!-_a-z~]", "", u)[:200]
     for head, rows in (
         ("Links that no longer work", [f"{who(u)}: `{clean(u)}` ({w})" for u, w in sorted(dead)]),
-        ("Quotes that no longer stand on their page", [f"`{i}`: “{lib.plain(q)}” on `{clean(u)}`" for i, u, q in sorted(gone)]),
+        ("Quotes that no longer stand on their page", [f"`{i}`: “{lib.plain(re.sub('https?://', '', q))}” on `{clean(u)}`" for i, u, q in sorted(gone)]),
     ):
         if rows:
-            t.append(f"### {head} ({len(rows)})\n\n" + "\n".join("- " + r for r in rows[:80]) + (f"\n- … and {len(rows) - 80} more" if len(rows) > 80 else ""))
+            t.append(f"### {head} ({len(rows)})\n\n" + "\n".join("- " + r for r in rows[:60]) + (f"\n- … and {len(rows) - 60} more" if len(rows) > 60 else ""))
     lib.report("3-links", "\n\n".join(t))
 
 
