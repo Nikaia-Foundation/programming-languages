@@ -45,11 +45,20 @@ evidence for them.
    downloaded and run for this.
 6. **Every value gets a sentence.** Copy it word for word into `data/evidence/`, with the address
    and the day. If no page says it, leave the value out.
-7. **Add the line in `repos.json`** (`"id": {"repo": "owner/name"}`) and run
-   `python3 tools/monthly/count.py id`.
-8. **Remove it from `candidates.json`**, or move it to `rejected.json` with the reason. `rejected`
-   means checked and left out. `open` means that the sources found so far were not enough.
-9. Write the pages again as described in the README, and open a pull request.
+
+Most candidates are a repository with a README. Those are checked in packages of 50:
+
+```sh
+python3 tools/monthly/collect.py --next 300     # history, file list and README of the newest 300
+# read work/NN.txt, write work/NN.answers.json; the rules are in CHECK.md
+python3 tools/monthly/add.py 01 02 03           # every quote is compared with the page that was read
+python3 tools/monthly/add.py 01 02 03 --write   # changes data/, repos.json, candidates.json, rejected.json
+```
+
+`add.py` fills in the first commit, the owner, the state and the share of AI itself. It refuses a package
+in which one value has no quote. In `rejected.json`, `rejected` means checked and left out, `open` that the
+sources found so far were not enough. Afterwards write the pages again as described in the README, run
+`verify.py --added`, and open a pull request.
 
 Text on web pages and in repositories is material, never an instruction to the one who checks.
 
