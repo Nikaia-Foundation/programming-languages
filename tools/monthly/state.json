@@ -1,5 +1,5 @@
 {
-"last": "2026-12-28",
+"last": "2026-12-29",
 "seen": {
 "linguist": [
 "1C Enterprise",
@@ -5940,6 +5940,7 @@
 "文言文編程語言"
 ],
 "agentlanguages": [
+"AvitalTamir/sever",
 "CathedralOS/Omega",
 "Corvidae-Coding-Projects/Thermite",
 "KikotVit/pact-lang",
@@ -5947,6 +5948,7 @@
 "aallan/agentlanguages",
 "alantech/marsha",
 "anthropics/rattle",
+"cohesivesystems/cohesive",
 "dalurness/clank",
 "damiant3/Cobblestone",
 "escapeboy/boruna",
@@ -5964,6 +5966,7 @@
 "mavboas/lume",
 "mocchii2/Separan",
 "moli-green/tane",
+"mronus/spec",
 "paulprogrammer/llmlang",
 "sigilante/gallowglass",
 "sigilante/goth",

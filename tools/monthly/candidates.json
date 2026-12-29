@@ -602,6 +602,8 @@
 "kyouko-taiga/Cocodol": {"since": "2021-03", "found": "2026-12", "about": "A simplistic compiler for a simplistic language"},
 "lpapailiou/fac": {"since": "2021-03", "found": "2026-12", "about": "A toy programming language including jflex scanner, cup parser and semantic validation. Executably by console and by…"},
 "LeilaMoussa/interpreted-pl-env": {"since": "2021-03", "found": "2026-12", "about": "An end-to-end programming language environment, from high level language to machine language-like code and execution.…"},
+"Hypercubed/f-flat-minor": {"since": "2021-03", "found": "2026-12", "about": ""},
+"cluesurf/fate": {"since": "2021-03", "found": "2026-12", "about": "A reactive modeling language Ψ"},
 "ashn-dot-dev/sunder": {"since": "2021-02", "found": "2026-12", "about": "A modest systems programming language for Unix-like platforms"},
 "cotowali/cotowali": {"since": "2021-02", "found": "2026-12", "about": "A statically typed scripting language that transpile into POSIX sh"},
 "iamgio/pikt": {"since": "2021-02", "found": "2026-12", "about": ":art: Image-based poetic programming language."},
