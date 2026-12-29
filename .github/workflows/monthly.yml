@@ -1,0 +1,86 @@
+# Counts the commits again, looks for new languages, checks links and quotes, publishes the new
+# numbers and reports the rest in an issue. The rules are in tools/monthly/METHOD.md.
+name: Monthly update
+
+on:
+  schedule:
+    - cron: "37 3 2 * *"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency: monthly
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    permissions:
+      contents: write
+      issues: write
+    env:
+      NIKAIA: 1392ff376f780c3a0171017397f7f8fe31fb5480
+      PLAYWRIGHT: 1.63.0
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Count commits
+        run: python3 tools/monthly/count.py
+
+      - name: Look for new languages
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 tools/monthly/find.py
+
+      - name: Check links and quotes
+        run: |
+          sudo apt-get install -y -q poppler-utils
+          python3 tools/monthly/check.py
+
+      - name: Build the Nikaia compiler
+        run: |
+          git init -q "$RUNNER_TEMP/nikaia"
+          cd "$RUNNER_TEMP/nikaia"
+          git fetch -q --depth 1 https://github.com/Nikaia-Foundation/Nikaia "$NIKAIA"
+          git checkout -q FETCH_HEAD
+          cargo build --release
+
+      - name: Write the pages again
+        run: |
+          "$RUNNER_TEMP/nikaia/target/release/nikaia" run --project tools/pages
+          npm install --no-save --no-package-lock "playwright@$PLAYWRIGHT"
+          npx playwright install --with-deps chromium
+          node tools/build.js
+
+      - name: Check that the data is whole
+        run: python3 tools/monthly/verify.py
+
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          gh auth setup-git
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Monthly update: commit counts and candidates"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
+
+      - name: Report
+        if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          RESULT: ${{ job.status }}
+        run: |
+          {
+            if [ "$RESULT" = success ]; then echo "The new commit counts are published. Everything below waits for a person."
+            else echo "**The run stopped with an error, nothing was published.** The numbers below are not on the site."; fi
+            echo; echo "How to go on: [METHOD.md](https://github.com/$GITHUB_REPOSITORY/blob/main/tools/monthly/METHOD.md). [Log of this run]($RUN)."; echo
+            cat tools/monthly/report/*.md 2>/dev/null || true
+          } | head -c 60000 > "$RUNNER_TEMP/issue.md"
+          gh issue create --title "Monthly update $(date +%Y-%m)" --body-file "$RUNNER_TEMP/issue.md"
