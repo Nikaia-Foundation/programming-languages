@@ -62,8 +62,19 @@ python3 tools/monthly/add.py 01 02 03           # every quote is compared with t
 python3 tools/monthly/add.py 01 02 03 --write   # changes data/, repos.json, candidates.json, rejected.json
 ```
 
-If a listed project has moved, correct `url`, the owner, the evidence and `repos.json` by hand, after
-comparing the histories: the same last commit, or the same first commit and author.
+`add.py` also finds a project that is in two of the packages, but only by the same repository or the same
+last commit. An older copy at another address shows up as "look again, same name": keep the repository
+in which the work goes on. Two different languages of one name each keep their own `id`.
+
+The monthly report names listed projects whose repository has moved. After a look at the new page
+
+```sh
+python3 tools/monthly/move.py noira Nolygon/Noira
+```
+
+corrects the address, the owner, the evidence and `repos.json`, if both addresses have the same last commit.
+If the language itself has a new name, change `name`, keep the old one in `aliases` with a sentence that
+proves it, and leave the `id` as it is, so that old links go on working.
 
 `add.py` fills in the first commit, the owner, the state and the share of AI itself. It refuses a package
 in which one value has no quote. In `rejected.json`, `rejected` means checked and left out, `open` that the

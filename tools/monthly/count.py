@@ -13,7 +13,8 @@ NOTE = "Our own count:"
 RANK = ["little", "assisted", "made"]
 YEAR_AGO = str(lib.TODAY - datetime.timedelta(days=366))
 HALF = str(lib.TODAY - datetime.timedelta(days=183))
-ENV = {**os.environ, "GIT_TERMINAL_PROMPT": "0"}
+MOVED = {}  # id: new address, filled while counting
+ENV = {**os.environ, "GIT_TERMINAL_PROMPT": "0", "LC_ALL": "C"}
 
 
 def git(*a, timeout=900):
@@ -49,6 +50,8 @@ def count(job):
     try:
         r = git("ls-remote", "--", url, "HEAD", timeout=60)
         head = r.stdout.decode().split("\t")[0]
+        if to := redirect(r.stderr.decode("utf8", "replace"), old["repo"]):
+            MOVED[i] = to
         if r.returncode or not head:
             return i, "unreachable"
         if head == old.get("head") and not always:
@@ -61,6 +64,12 @@ def count(job):
     except subprocess.TimeoutExpired:
         return i, "unreachable"
     return i, {**new, "head": head} if new["n"] else "empty"
+
+
+def redirect(said, repo):
+    """the new OWNER/NAME if git was sent on to another repository on GitHub, else None"""
+    m = re.search(r"redirecting to https://github\.com/([\w.-]+/[\w.-]+?)(?:\.git)?/?\s", said + "\n")
+    return m[1] if m and m[1].lower() != repo.lower() else None
 
 
 def suspicious(old, new):
@@ -182,6 +191,7 @@ def main():
 
     part("Label for AI in the commits changed", [f"`{i}`: {a or 'nothing found'} → {b or 'nothing found'} ({s if s is not None else '–'} %)" for i, a, b, s in changed])
     part("Please look: history does not match the last count, numbers not updated", [f"`{i}` {o['repo']}: first commit {o['first']} → {n['first']}, commits {o['n']:,} → {n['n']:,}" for i, o, n in odd])
+    part("Moved: `python3 tools/monthly/move.py ID NEW-ADDRESS` corrects them", [f"`{i}` {repos[i]['repo']} → {to}" for i, to in sorted(MOVED.items())])
     part("State changed by the date of the last commit", [f"`{i}`: {now}, last commit {d}" for i, now, d in turned])
     part("No commit for six months, not marked as inactive", [f"`{i}`: last commit {d}" for i, d in sorted(quiet, key=lambda r: r[1])])
     part("Marked as inactive, but there are new commits", [f"`{i}`: last commit {d}" for i, d in awake])

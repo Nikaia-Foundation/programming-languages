@@ -13,7 +13,7 @@ HALF, YEAR = count.HALF, count.YEAR_AGO
 CATEGORIES = set("general agents ai data science web markup shell config build gpu lowlevel hardware quantum proof blockchain edu creative esoteric".split())
 PARADIGMS = set("imperative functional object-oriented logic concurrent array declarative stack-based probabilistic dataflow".split())
 EVENTS = {"first release", "first publication", "announcement", "first implementation", "design", "standard"}
-SHIPPED = re.compile(r"(?i)releas|instal|download|packag|registry|npm|pip|cargo|brew|docker|marketplace|binar|version|\bv?\d+\.\d+")
+SHIPPED = re.compile(r"(?i)releas|instal|download|packag|registry|npm|pip|cargo|brew|docker|marketplace|binar|\bdub\b|version|\bv?\d+\.\d+")
 KEYS = set("n id name about tag categories paradigms typing by ext aliases site year yearOf m ai status ev distinct repo".split())
 ORDER = "id name aliases year yearOf maturity ai status categories paradigms typing by extensions url official influences about distinct sources aiShare".split()
 
@@ -38,6 +38,11 @@ def entry(x, m, wrong):
             return wrong("missing " + k)
     if not re.fullmatch("[a-z0-9]+(-[a-z0-9]+)*", x["id"]):
         wrong("id")
+    for k in ("categories", "paradigms", "ext", "aliases", "status", "ev"):
+        if not isinstance(x.get(k, []), list):
+            return wrong(k + " must be a list")
+    if any(not isinstance(v, list) or len(v) < 3 or not all(isinstance(q, str) for q in v[1:3]) for v in x.get("ev", [])):
+        return wrong("each piece of evidence needs [field, page, quote]")
     if len(x["about"]) > 150:
         wrong(f"about too long: {len(x['about'])}")
     status, paradigms, m_ = list(x.get("status", [])), x.get("paradigms", []), x.get("m", 1)
