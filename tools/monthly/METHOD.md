@@ -14,6 +14,10 @@ Actions page. It
 **No language is ever added by a script.** The run changes only `ai`, `aiShare`, `sources` and the
 evidence for them.
 
+On the third day of each month a scheduled session of Claude reads the report and the submissions, checks
+the newest candidates by the rules below and opens a pull request. New languages go online when a person
+has merged it.
+
 | File | Content |
 | --- | --- |
 | `repos.json` | the repository that is counted for each entry, and the last count. `"repo": null` with `why`: the address is not the language's own repository |
