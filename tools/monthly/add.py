@@ -3,6 +3,7 @@
     python3 tools/monthly/add.py NN ...           only check work/NN.answers.json
     python3 tools/monthly/add.py NN ... --write   check, then change data/, repos.json, candidates.json, rejected.json
 
+Entries of the same name are shown; whether it is the same language has to be judged by a person or agent.
 Nothing is written if one value has no quote, or one quote does not stand on its page. The rules
 for the answers are in CHECK.md."""
 import collections, json, re, sys
@@ -157,6 +158,9 @@ def main():
             if not done:
                 continue
             e, sources = done
+            for n in [e["name"], *e["aliases"]]:
+                for same in collect.known(n, langs + new, []):
+                    print(f"{p}/{x['n']} {e['name']} ({m['repo']}), look again, same name: {same}")
             tag = re.sub("[^a-z0-9]+", "-", x["tag"].lower()).strip("-")
             for i in (e["id"], f"{e['id']}-{tag}", f"{e['id']}-{tag}-{e['year']}"):
                 if i not in ids:

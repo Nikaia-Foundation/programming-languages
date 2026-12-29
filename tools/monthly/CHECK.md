@@ -73,5 +73,6 @@ quote it with its address. At most a minute per candidate.
 
 ## Then
 
-`python3 tools/monthly/add.py NN` must end with 0 mistakes. `--write` puts the package into the data; do
+`python3 tools/monthly/add.py NN` must end with 0 mistakes. It also lists entries of the same name:
+look at each once more, the same language must not stand in the directory twice. `--write` puts the package into the data; do
 that only for all packages together, then write the pages again.
