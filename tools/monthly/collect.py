@@ -67,7 +67,7 @@ def collect(repo):
             t = re.sub(r"[ \t]+", " ", re.sub(r"\s*\n\s*", "\n", texts[0]))
             late = [l[:220] for l in t[2600:].split("\n") if re.search(r"(?i)\b(static(ally)?|dynamic(ally)?)[- ]typed|not (yet )?production|experimental|\balpha\b|claude|codex|chatgpt|written (by|with) (an? )?(ai|llm)|vibe|created by|author|fork(ed)? of|https://[\w.-]+\.(dev|org|io|com)/?\)|v?1\.\d+\.\d", l)][:6]
             text.append(f"--- S1 {u} ({len(t)} characters)\n{t[:2600]}" + "".join("\n[later line] " + l for l in late))
-    o.update(S=sources, tags=len(tags))
+    o.update(S=sources, tags=len(tags), ext={k: n for k, n in kinds.items() if k and n > 2})
     return o, "\n".join(text)
 
 

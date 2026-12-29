@@ -91,11 +91,15 @@ def entry(x, m, wrong):
             note(url, title_of(url), got["read"], {"for": fields, "quote": quote, **({"note": extra} if extra else {})})
     if m_ > 1 and not any("maturity" in v[0] and SHIPPED.search(f"{v[1]} {v[2]}") for v in x.get("ev", [])):
         wrong("m above 1 needs a quote on releases, installation or a package; otherwise leave m out")
+    git = lambda field, text: note("https://github.com/" + m["repo"], "Commit history of " + m["repo"], str(lib.TODAY), {"for": [field], "quote": "", "note": text})
+    for k in sorted(need - have):  # an own count, as with the commits
+        if k.startswith("extension:") and m.get("ext", {}).get(k[10:], 0) > 2:
+            git(k, f"{m['ext'][k[10:]]} files with this ending in the repository.")
+            have.add(k)
     if need - have:
         wrong("no evidence for " + ", ".join(sorted(need - have)))
     if have - need - {"maturity"}:
         wrong("evidence for a value that is not given: " + ", ".join(sorted(have - need)))
-    git = lambda field, text: note("https://github.com/" + m["repo"], "Commit history of " + m["repo"], str(lib.TODAY), {"for": [field], "quote": "", "note": text})
     if "year" not in x:
         git("year", f"First commit on the main branch: {m['first']}.")
     if "by" not in x:
