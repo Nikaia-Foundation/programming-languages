@@ -25,7 +25,8 @@ Skip, with the reason in a few words:
 - a course or tutorial language without anything of its own (Lox, Monkey, Kaleidoscope, "my toy language"
   that has no name or no description).
 - a language without a name of its own: `open`, unless the texts call it by the name of the repository.
-- a repository that has moved: `open`, with the new address in the reason.
+- a repository that has moved: `open`, with the new address in the reason. `THE SAME HISTORY AS` names an entry
+  whose repository has the same last commit: `already listed as <id>`, and say in the report that it has moved.
 - a plan or specification without an implementation; an empty README without examples.
 - a fork or copy. Look at the first author, the first commit and the README.
 - already in the directory. `SAME NAME` is only a match of names: compare author, site and repository, also
@@ -48,8 +49,9 @@ Leave out whatever the texts do not say. Required: `n id name about tag categori
 - `by`: only if a text names the author; otherwise the owner of the repository is filled in.
 - `year` with `yearOf` (first release, first publication, announcement, first implementation, design,
   standard): only if a text states another year than the first commit, or if the history was taken over from
-  another project (then the first commit is not theirs). Otherwise it is filled in.
-- `status`: "research" for a paper, thesis or university project; "in development" if the text says
+  another project (then the first commit is not theirs). Otherwise it is filled in. If the whole history is a
+  few days old but the texts speak of older versions, the repository was uploaded again: look for a dated source.
+- `status`, a list: "research" for a paper, thesis or university project; "in development" if the text says
   experimental, alpha, beta, work in progress or not for production; "inactive" only if the text says so. Missing
   commits are handled by the script.
 - `m`: leave out for 1. 2: maintained and usable by others, with releases or packages and documentation.
@@ -57,7 +59,7 @@ Leave out whatever the texts do not say. Required: `n id name about tag categori
   Tags alone are no evidence: quote the sentence on releases, installation or the package.
   Without a commit for six months it becomes 1 anyway.
 - `ai`: "made" or "assisted", only if the authors say so. Commits are counted by the script. "Made for AI"
-  is not "made with AI".
+  is not "made with AI". If the authors mention only small help from AI, leave it out: there is no value for that.
 - `distinct`: a sentence that tells it apart from another entry of the same name, if that helps.
 
 ## The evidence

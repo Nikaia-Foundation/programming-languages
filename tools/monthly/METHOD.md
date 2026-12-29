@@ -55,6 +55,9 @@ python3 tools/monthly/add.py 01 02 03           # every quote is compared with t
 python3 tools/monthly/add.py 01 02 03 --write   # changes data/, repos.json, candidates.json, rejected.json
 ```
 
+If a listed project has moved, correct `url`, the owner, the evidence and `repos.json` by hand, after
+comparing the histories: the same last commit, or the same first commit and author.
+
 `add.py` fills in the first commit, the owner, the state and the share of AI itself. It refuses a package
 in which one value has no quote. In `rejected.json`, `rejected` means checked and left out, `open` that the
 sources found so far were not enough. Afterwards write the pages again as described in the README, run
