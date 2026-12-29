@@ -24,6 +24,8 @@ Skip, with the reason in a few words:
   language. A named dialect with features of its own is an entry.
 - a course or tutorial language without anything of its own (Lox, Monkey, Kaleidoscope, "my toy language"
   that has no name or no description).
+- a language without a name of its own: `open`, unless the texts call it by the name of the repository.
+- a repository that has moved: `open`, with the new address in the reason.
 - a plan or specification without an implementation; an empty README without examples.
 - a fork or copy. Look at the first author, the first commit and the README.
 - already in the directory. `SAME NAME` is only a match of names: compare author, site and repository, also
@@ -36,7 +38,7 @@ Leave out whatever the texts do not say. Required: `n id name about tag categori
 
 - `id`: lower case, digits, hyphens. `name`: as the authors write it, not the name of the repository.
 - `tag`: one to three words that tell it apart from a namesake ("shader language", "Smith").
-- `about`: English, at most 140 characters: what kind of language and what is special. Sober, no
+- `about`: English, at most 150 characters: what kind of language and what is special. Sober, no
   superlatives, no "a programming language that".
 - `categories` (no evidence needed): general agents ai data science web markup shell config build gpu lowlevel
   hardware quantum proof blockchain edu creative esoteric
@@ -45,12 +47,14 @@ Leave out whatever the texts do not say. Required: `n id name about tag categori
 - `site`: the project's own website if the README names it; never a raw file.
 - `by`: only if a text names the author; otherwise the owner of the repository is filled in.
 - `year` with `yearOf` (first release, first publication, announcement, first implementation, design,
-  standard): only if a text states an earlier year than the first commit. Otherwise it is filled in.
+  standard): only if a text states another year than the first commit, or if the history was taken over from
+  another project (then the first commit is not theirs). Otherwise it is filled in.
 - `status`: "research" for a paper, thesis or university project; "in development" if the text says
-  experimental, alpha, work in progress or not for production; "inactive" only if the text says so. Missing
+  experimental, alpha, beta, work in progress or not for production; "inactive" only if the text says so. Missing
   commits are handled by the script.
 - `m`: leave out for 1. 2: maintained and usable by others, with releases or packages and documentation.
   3: stable release from 1.0 and use by others that a source shows. 4: widely used. In doubt the lower.
+  Tags alone are no evidence: quote the sentence on releases, installation or the package.
   Without a commit for six months it becomes 1 anyway.
 - `ai`: "made" or "assisted", only if the authors say so. Commits are counted by the script. "Made for AI"
   is not "made with AI".
@@ -63,7 +67,7 @@ Leave out whatever the texts do not say. Required: `n id name about tag categori
 Fields: `about` (always), `official` (for `site`), `by`, `year`, `typing`, `maturity`, `ai`, `distinct`,
 `paradigm:functional`, `extension:.foo`, `alias:Foo`, `status:research`.
 
-A quote is copied exactly, 8 to 200 characters; `...` may join two parts of one page. It must state the
+A quote is copied exactly, 8 to 320 characters, better under 200; `...` may join two parts of one page. It must state the
 value, about this language. For another page: `python3 tools/monthly/collect.py --get URL [regex]`, then
 quote it with its address. At most a minute per candidate.
 

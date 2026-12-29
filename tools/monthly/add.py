@@ -12,6 +12,7 @@ HALF, YEAR = count.HALF, count.YEAR_AGO
 CATEGORIES = set("general agents ai data science web markup shell config build gpu lowlevel hardware quantum proof blockchain edu creative esoteric".split())
 PARADIGMS = set("imperative functional object-oriented logic concurrent array declarative stack-based probabilistic dataflow".split())
 EVENTS = {"first release", "first publication", "announcement", "first implementation", "design", "standard"}
+SHIPPED = re.compile(r"(?i)releas|instal|download|packag|registry|npm|pip|cargo|brew|docker|marketplace|binar|version|\bv?\d+\.\d+")
 KEYS = set("n id name about tag categories paradigms typing by ext aliases site year yearOf m ai status ev distinct repo".split())
 ORDER = "id name aliases year yearOf maturity ai status categories paradigms typing by extensions url official influences about distinct sources aiShare".split()
 
@@ -87,6 +88,8 @@ def entry(x, m, wrong):
             fields = [k for k in fields if k != "status:in development" and (k != "maturity" or (m_ > 2 and m["last"] >= YEAR))]
         if fields:
             note(url, title_of(url), got["read"], {"for": fields, "quote": quote, **({"note": extra} if extra else {})})
+    if m_ > 1 and not any("maturity" in v[0] and SHIPPED.search(f"{v[1]} {v[2]}") for v in x.get("ev", [])):
+        wrong("m above 1 needs a quote on releases, installation or a package; otherwise leave m out")
     if need - have:
         wrong("no evidence for " + ", ".join(sorted(need - have)))
     if have - need - {"maturity"}:

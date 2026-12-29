@@ -1,7 +1,7 @@
 """Collects what is needed to check candidates, in packages of 50, into tools/monthly/work/ (not committed).
 
     python3 tools/monthly/collect.py PACKAGE owner/name ...   these repositories, as package PACKAGE
-    python3 tools/monthly/collect.py --next 300               the newest 300 of candidates.json
+    python3 tools/monthly/collect.py --next 300               the newest 300 of candidates.json that no package holds yet
     python3 tools/monthly/collect.py --get URL [regex]        one more page, to quote from it
     python3 tools/monthly/collect.py --known NAME             entries and rejected names like this one
 
@@ -86,7 +86,8 @@ def main():
         return print("\n".join(known(" ".join(a[1:]), langs, rejected)) or "nothing")
     if a[0] == "--next":
         done = max([int(p.stem) for p in WORK.glob("*.json") if p.stem.isdigit()] or [0])
-        repos = list(waiting)[: int(a[1])]
+        begun = {x["repo"] for f in WORK.glob("*.json") if ".answers" not in f.name for x in json.loads(f.read_text("utf8"))}
+        repos = [r for r in waiting if r not in begun][: int(a[1])]
         packages = {f"{done + 1 + k // SIZE:02d}": repos[k : k + SIZE] for k in range(0, len(repos), SIZE)}
     else:
         packages = {a[0]: a[1:]}
