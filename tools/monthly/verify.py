@@ -35,7 +35,7 @@ bad += [f"repos.json, numbers do not add up: {i}" for i, r in repos.items() if r
 if (lib.ROOT / "language").is_dir():
     pages = {p.stem for p in (lib.ROOT / "language").glob("*.html")}
     bad += [f"no page: {i}" for i in set(ids) - pages]
-for name in ("rejected.json", "candidates.json", "state.json"):
+for name in ("rejected.json", "candidates.json", "state.json", "unread.json"):
     if re.search(r"[\w.+-]+@[\w-]+\.\w+", (lib.HERE / name).read_text("utf8")):
         bad.append(f"e-mail address in {name}")
 print("\n".join(bad[:50]) or f"ok: {len(langs):,} entries, {moved} labels changed, {turned} states changed")

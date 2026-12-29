@@ -25,6 +25,7 @@ has merged it.
 | `repos.json` | the repository that is counted for each entry, and the last count. `"repo": null` with `why`: the address is not the language's own repository |
 | `candidates.json` | repositories that look like a language and wait for a check, newest first |
 | `rejected.json` | names that were checked and left out, with the reason; `find.py` does not report them again |
+| `unread.json` | repositories the last search found but could not read, because the host asked for a pause for too long. The next search reads them again |
 | `state.json` | the day of the last search and the names already seen on other lists. Names on PLDB and GitHub Linguist on 2026-12-29 count as seen, also those that are not in the directory |
 | `aicommits.py` | the rule that tells whether a commit names an AI tool |
 

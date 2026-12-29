@@ -95,19 +95,37 @@ def judge(repo, text):
         return "says it is not finished"
 
 
-stop = threading.Event()
+PATIENCE = 90 * 60  # seconds for reading in one run; what is left is kept in unread.json for the next one
+begun = time.time()
+lock = threading.Lock()
+pause = [0.0, 60]  # until when to wait, and how long the next pause is
+
+
+def get(url):
+    """status and text; waits when the host asks for a pause, None once the time is used up"""
+    while True:
+        time.sleep(max(0, pause[0] - time.time()))
+        if time.time() - begun > PATIENCE:
+            return None
+        asked = time.time()
+        code, _, body = lib.fetch(url, 400_000, timeout=20)
+        if code not in (429, 403, 503):
+            return code, body.decode("utf8", "replace")
+        with lock:  # the threads run into the same limit together: one pause for all of them
+            if asked > pause[0]:
+                pause[0] = time.time() + pause[1]
+                print(f"the host asks for a pause, waiting {pause[1]} seconds", flush=True)
+                pause[1] = min(pause[1] * 2, 900)
 
 
 def readme(name):
     for f in ("README.md", "readme.md", "README", "README.rst", "Readme.md", "README.adoc", "README.org", "README.txt"):
-        if stop.is_set():
+        answer = get(f"https://raw.githubusercontent.com/{name}/HEAD/{f}")
+        if answer is None or answer[0] in (0, 500, 502, 504):
             return None
-        code, _, body = lib.fetch(f"https://raw.githubusercontent.com/{name}/HEAD/{f}", 400_000, timeout=20)
-        if code in (429, 403, 503):
-            stop.set()  # the host asks for a pause; what is left comes next month
-            return None
-        if code == 200:
-            return body.decode("utf8", "replace")
+        if answer[0] == 200:
+            pause[1] = 60
+            return answer[1]
     return ""
 
 
@@ -164,10 +182,14 @@ def main():
 
     found = github(since, quick)
     new = [r for k, r in found.items() if k not in known and not r["fork"] and r["size"] and not COURSE.search(r["description"] or "")]
-    good, why = [], {}
+    new += [{"full_name": n, **r} for n, r in lib.load("unread.json").items() if n.lower() not in known and n.lower() not in found]
+    good, why, unread = [], {}, {}
     with concurrent.futures.ThreadPoolExecutor(8) as pool:
         for r, text in zip(new, pool.map(lambda r: readme(r["full_name"]), new)):
-            w = "not read, the host asked for a pause" if text is None else judge(r, text)
+            if text is None:
+                unread[r["full_name"]] = {"description": lib.plain(r["description"], 300), "created_at": r["created_at"], "language": r["language"]}
+                continue
+            w = judge(r, text)
             if w:
                 why[w] = why.get(w, 0) + 1
             else:
@@ -187,6 +209,8 @@ def main():
     t.append(f"### New candidates on GitHub ({len(rows)})\n\n{len(found):,} repositories found, {len(new):,} of them new. {len(waiting):,} candidates now wait in `tools/monthly/candidates.json`.")
     if why:
         t[-1] += " Left out: " + ", ".join(f"{n} {w}" for w, n in sorted(why.items(), key=lambda a: -a[1])) + "."
+    if unread:
+        t[-1] += f" Not read this time, kept for the next run: {len(unread):,}."
     if rows:
         t.append("\n".join(rows[:SHOWN]) + (f"\n- … and {len(rows) - SHOWN} more in the file" if len(rows) > SHOWN else ""))
 
@@ -224,6 +248,7 @@ def main():
         state["last"] = str(lib.TODAY)
     if not dry:
         lib.save_lines(lib.HERE / "candidates.json", dict(sorted(waiting.items(), key=lambda a: a[1]["since"], reverse=True)))
+        lib.save_lines(lib.HERE / "unread.json", dict(sorted(unread.items())))
         (lib.HERE / "state.json").write_text(json.dumps(state, ensure_ascii=False, indent=0) + "\n", "utf8")
     lib.report("2-new", "\n\n".join(t))
 
