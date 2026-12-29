@@ -27,7 +27,7 @@
         <main class="wrap text">
         <h1>Odin</h1>
         <p>General-purpose language with distinct typing, built for high performance, modern systems and data-oriented programming.</p>
-        <dl class="facts"><dt>Official site</dt><dd><a href="https://odin-lang.org">https://odin-lang.org</a></dd><dt>Year</dt><dd>2016, first implementation</dd><dt>Created by</dt><dd>Ginger Bill (Bill Hall)</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose, Assembly &amp; IR</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Manual</dd><dt>Implementation described</dt><dd>Odin compiler (LLVM)</dd><dt>File extensions</dt><dd>.odin</dd><dt>Influenced by</dt><dd><a href="pascal">Pascal</a>, <a href="c">C</a>, <a href="go">Go</a></dd><dt>Influence on</dt><dd><a href="onyx">Onyx</a></dd></dl>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://odin-lang.org">https://odin-lang.org</a></dd><dt>Year</dt><dd>2016, first implementation</dd><dt>Created by</dt><dd>Ginger Bill (Bill Hall)</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>Small part made with AI (under 1 % of commits)</dd><dt>Used for</dt><dd>General purpose, Assembly &amp; IR</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Manual</dd><dt>Implementation described</dt><dd>Odin compiler (LLVM)</dd><dt>File extensions</dt><dd>.odin</dd><dt>Influenced by</dt><dd><a href="pascal">Pascal</a>, <a href="c">C</a>, <a href="go">Go</a></dd><dt>Influence on</dt><dd><a href="onyx">Onyx</a></dd></dl>
         <h2>Guarantees</h2>
         <ul>
         <li><b>Memory safe (partly)</b>: No access out of bounds or after free</li>
@@ -36,6 +36,7 @@
         </ul>
         <h2>Sources</h2>
         <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <p>A commit counts as AI if it names an AI tool as author or co-author, or carries a note such as “Generated with Claude Code”. The percentage is the share of all commits on the main branch, without merges and dependency bots.</p>
         <ol class="sources">
         <li><a href="https://odin-lang.org/docs/faq/">Frequently Asked Questions (odin-lang.org)</a>, read 2026-12-27
         <dl><dt>Year, Creator</dt><dd><q>The project started one evening in late July 2016 when Ginger Bill was annoyed with programming in C++.</q> </dd><dt>Paradigm imperative</dt><dd><q>Odin is an imperative procedural language by design</q> </dd><dt>Influenced by Pascal, Influenced by C, Influenced by Go</dt><dd><q>The language borrows heavily from (in order of philosophy and impact): Pascal, C, Go</q> </dd><dt>Runtime overhead</dt><dd><q>LLVM is used to translate code to platform specific code</q> </dd><dt>In development</dt><dd><q>Odin is not currently self hosted nor will be until after version 1.0</q> Shows that version 1.0 is still ahead.</dd><dt>Maturity today</dt><dd><q>Odin is not currently self hosted nor will be until after version 1.0</q> Before 1.0, although products such as EmberGen are built with it.</dd></dl></li>
@@ -49,6 +50,8 @@
         <dl><dt>File extension .odin</dt><dd><q>.odin</q> </dd></dl></li>
         <li><a href="https://odin-lang.org/docs/overview/">Odin Overview</a>, read 2026-12-27
         <dl><dt>Runtime overhead</dt><dd><q>The run command compiles the .odin file to an executable</q> </dd><dt>Runtime overhead, Memory safe</dt><dd><q>Array access is bounds checked by default, both at compile-time (with constant indices) and at runtime.</q> Bounds checks only; memory is freed manually</dd><dt>Memory management</dt><dd><q>Odin is a manual memory management based language.</q> </dd><dt>Exhaustive matching</dt><dd><q>When switching on an enum, the compiler checks that every named member has an explicit case.</q> Opt out with #partial</dd></dl></li>
+        <li><a href="https://github.com/odin-lang/Odin">Commit history of odin-lang/Odin</a>, read 2026-12-29
+        <dl><dt>Use of AI</dt><dd>Our own count: 97 of 17,168 commits (last 12 months: 97 of 4,089) name an AI tool as author or co-author.</dd></dl></li>
         </ol>
         </main>
         <footer>

@@ -27,7 +27,7 @@
         <main class="wrap text">
         <h1>Pomar</h1>
         <p>A small systems language with owned values that must be released explicitly, marks for mutation at the call site, and a fast compiler.</p>
-        <dl class="facts"><dt>Official site</dt><dd><a href="https://bbodi.github.io/pomarlang/">https://bbodi.github.io/pomarlang/</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>BB (bbodi)</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose, Assembly &amp; IR</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Manual</dd><dt>Implementation described</dt><dd>pomar</dd><dt>File extensions</dt><dd>.pmr</dd></dl>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://bbodi.github.io/pomarlang/">https://bbodi.github.io/pomarlang/</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>BB (bbodi)</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>No AI found in its commits</dd><dt>Used for</dt><dd>General purpose, Assembly &amp; IR</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Manual</dd><dt>Implementation described</dt><dd>pomar</dd><dt>File extensions</dt><dd>.pmr</dd></dl>
         <h2>Guarantees</h2>
         <ul>
         <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
@@ -36,6 +36,7 @@
         </ul>
         <h2>Sources</h2>
         <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <p>A commit counts as AI if it names an AI tool as author or co-author, or carries a note such as “Generated with Claude Code”. The percentage is the share of all commits on the main branch, without merges and dependency bots.</p>
         <ol class="sources">
         <li><a href="https://raw.githubusercontent.com/bbodi/pomarlang/HEAD/LICENSE">Pomar licence</a>, read 2026-12-27
         <dl><dt>Year, Creator</dt><dd><q>Copyright (c) 2026 BB</q> In development since 2023 according to its site</dd></dl></li>
@@ -43,6 +44,8 @@
         <dl><dt>Description</dt><dd><q>A small systems language with linear `own` types, call-site mutation marks,</q> </dd><dt>Paradigm imperative</dt><dd><q>A small systems language</q> </dd><dt>File extension .pmr</dt><dd><q>pomar run file.pmr -- args</q> </dd><dt>In development</dt><dd><q>Expect occasional breaking changes to `std/` APIs before `1.0`</q> </dd><dt>Creator</dt><dd><q>bbodi/tinygen</q> </dd><dt>Maturity today</dt><dd><q>`v0.1.3` — early public release.</q> </dd></dl></li>
         <li><a href="https://bbodi.github.io/pomarlang/">Pomar</a>, read 2026-12-27
         <dl><dt>Description, Website</dt><dd><q>Every write, allocation and hand-over is marked at the call site.</q> </dd><dt>Typing</dt><dd><q>The checker walks every path and rejects any that forgets the handle or closes it twice.</q> Types are checked by the compiler</dd><dt>Memory management</dt><dd><q>With own, cleanup is a normal call on the line where you write it.</q> The compiler rejects a forgotten or repeated release</dd><dt>Runtime overhead</dt><dd><q>Pomar compiles to native code and WebAssembly</q> No collector; bounds and overflow checks stay in release builds</dd><dt>Integer overflow caught</dt><dd><q>keeps overflow, bounds and conversion checks on in --release.</q> </dd><dt>Immutable by default</dt><dd><q>Every binding and parameter is deeply read-only unless marked mut.</q> </dd></dl></li>
+        <li><a href="https://github.com/bbodi/pomarlang">Commit history of bbodi/pomarlang</a>, read 2026-12-29
+        <dl><dt>Use of AI</dt><dd>Our own count: 0 of 4 commits name an AI tool as author or co-author.</dd></dl></li>
         </ol>
         </main>
         <footer>

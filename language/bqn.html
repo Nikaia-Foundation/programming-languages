@@ -27,13 +27,14 @@
         <main class="wrap text">
         <h1>BQN</h1>
         <p>Array language that removes irregular aspects of the APL tradition and uses new symbols for its built-ins.</p>
-        <dl class="facts"><dt>Official site</dt><dd><a href="https://mlochbaum.github.io/BQN/">https://mlochbaum.github.io/BQN/</a></dd><dt>Year</dt><dd>2020, design</dd><dt>Created by</dt><dd>Marshall Lochbaum</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Science &amp; arrays</dd><dt>Paradigms</dt><dd>array, functional</dd><dt>Typing</dt><dd>dynamic</dd><dt>Runtime overhead</dt><dd>High, like JavaScript</dd><dt>Memory management</dt><dd>Reference counting with cycle collection</dd><dt>Implementation described</dt><dd>CBQN</dd><dt>File extensions</dt><dd>.bqn</dd><dt>Influenced by</dt><dd><a href="apl">APL</a>, <a href="j">J</a></dd><dt>Influence on</dt><dd><a href="uiua">Uiua</a></dd></dl>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://mlochbaum.github.io/BQN/">https://mlochbaum.github.io/BQN/</a></dd><dt>Year</dt><dd>2020, design</dd><dt>Created by</dt><dd>Marshall Lochbaum</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>No AI found in its commits</dd><dt>Used for</dt><dd>Science &amp; arrays</dd><dt>Paradigms</dt><dd>array, functional</dd><dt>Typing</dt><dd>dynamic</dd><dt>Runtime overhead</dt><dd>High, like JavaScript</dd><dt>Memory management</dt><dd>Reference counting with cycle collection</dd><dt>Implementation described</dt><dd>CBQN</dd><dt>File extensions</dt><dd>.bqn</dd><dt>Influenced by</dt><dd><a href="apl">APL</a>, <a href="j">J</a></dd><dt>Influence on</dt><dd><a href="uiua">Uiua</a></dd></dl>
         <h2>Guarantees</h2>
         <ul>
         <li><b>Memory safe</b>: No access out of bounds or after free</li>
         </ul>
         <h2>Sources</h2>
         <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <p>A commit counts as AI if it names an AI tool as author or co-author, or carries a note such as “Generated with Claude Code”. The percentage is the share of all commits on the main branch, without merges and dependency bots.</p>
         <ol class="sources">
         <li><a href="https://mlochbaum.github.io/BQN/commentary/history.html">Marshall Lochbaum: BQN&#39;s development history</a>, read 2026-12-27
         <dl><dt>Year, Creator, Influenced by APL</dt><dd><q>I (Marshall Lochbaum) began designing BQN as a &quot;fixed APL&quot; in collaboration with my colleagues at Dyalog, and decided to take it on as a personal project when I chose to leave the company several months later in early 2020.</q> </dd><dt>Influenced by J</dt><dd><q>influenced by J&#39;s Prefix, Suffix, and Infix operators</q> </dd></dl></li>
@@ -51,6 +52,8 @@
         <dl><dt>Memory safe</dt><dd><q>Indexing out-of-bounds</q> Out-of-range indexing is an error; memory is managed automatically.</dd></dl></li>
         <li><a href="https://raw.githubusercontent.com/dzaima/CBQN/master/README.md">CBQN README</a>, read 2026-12-27
         <dl><dt>Memory management</dt><dd><q>the garbage collector has no way to scan for objects on the C stack, and thus checks for objects with an incorrect reference count</q> A collector runs in addition to the reference counts</dd></dl></li>
+        <li><a href="https://github.com/dzaima/CBQN">Commit history of dzaima/CBQN</a>, read 2026-12-29
+        <dl><dt>Use of AI</dt><dd>Our own count: 0 of 4,023 commits name an AI tool as author or co-author.</dd></dl></li>
         </ol>
         </main>
         <footer>

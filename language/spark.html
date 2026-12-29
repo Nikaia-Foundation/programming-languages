@@ -27,7 +27,7 @@
         <main class="wrap text">
         <h1>SPARK</h1>
         <p>Dialect of Ada with formal specification and deductive verification for high-integrity software.</p>
-        <dl class="facts"><dt>Official site</dt><dd><a href="https://www.adacore.com/languages/spark">https://www.adacore.com/languages/spark</a></dd><dt>Year</dt><dd>1988, first publication</dd><dt>Created by</dt><dd>Bernard Carré and Trevor Jennings, University of Southampton; AdaCore</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Proof &amp; verification</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Manual</dd><dt>Implementation described</dt><dd>GNAT and GNATprove</dd><dt>File extensions</dt><dd>.adb, .ads</dd><dt>Not to be confused</dt><dd>Not Apache Spark, the engine for data processing.</dd><dt>Influenced by</dt><dd><a href="ada">Ada</a></dd></dl>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://www.adacore.com/languages/spark">https://www.adacore.com/languages/spark</a></dd><dt>Year</dt><dd>1988, first publication</dd><dt>Created by</dt><dd>Bernard Carré and Trevor Jennings, University of Southampton; AdaCore</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>Small part made with AI (under 1 % of commits)</dd><dt>Used for</dt><dd>Proof &amp; verification</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Manual</dd><dt>Implementation described</dt><dd>GNAT and GNATprove</dd><dt>File extensions</dt><dd>.adb, .ads</dd><dt>Not to be confused</dt><dd>Not Apache Spark, the engine for data processing.</dd><dt>Influenced by</dt><dd><a href="ada">Ada</a></dd></dl>
         <h2>Guarantees</h2>
         <ul>
         <li><b>Memory safe</b>: No access out of bounds or after free</li>
@@ -45,6 +45,7 @@
         </ul>
         <h2>Sources</h2>
         <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <p>A commit counts as AI if it names an AI tool as author or co-author, or carries a note such as “Generated with Claude Code”. The percentage is the share of all commits on the main branch, without merges and dependency bots.</p>
         <ol class="sources">
         <li><a href="https://docs.adacore.com/sparkdocs-docs/SPARK_LRM.htm">SPARK 95: The SPADE Ada 95 Kernel, language reference (Altran Praxis, 2011)</a>, read 2026-12-27
         <dl><dt>Year</dt><dd><q>Crown Copyright, HMSO London 1988</q> Earliest copyright date of the language definition; Wikipedia dates the start of the work to 1987.</dd><dt>Creator</dt><dd><q>The first version of SPARK (based on Ada 83) was produced at the University of Southampton (with MoD sponsorship) by Bernard Carr</q> </dd></dl></li>
@@ -64,6 +65,8 @@
         <dl><dt>No data races</dt><dd><q>tasks can only share synchronized objects, that is, objects that are protected against concurrent accesses.</q> </dd><dt>No deadlocks</dt><dd><q>To ensure absence of deadlocks on a single core, Ravenscar requires the use of the Priority Ceiling Protocol.</q> Single core, Ravenscar profile.</dd></dl></li>
         <li><a href="http://www.ada-auth.org/standards/22rm/html/RM-5-4.html">Ada 2022 Reference Manual: Case Statements</a>, read 2026-12-27
         <dl><dt>Exhaustive matching</dt><dd><q>shall be covered by some discrete_choice</q> SPARK is a subset of Ada.</dd></dl></li>
+        <li><a href="https://github.com/AdaCore/spark2014">Commit history of AdaCore/spark2014</a>, read 2026-12-29
+        <dl><dt>Use of AI</dt><dd>Our own count: 1 of 27,863 commits (last 12 months: 1 of 1,233) name an AI tool as author or co-author.</dd></dl></li>
         </ol>
         </main>
         <footer>

@@ -27,7 +27,7 @@
         <main class="wrap text">
         <h1>Kujo</h1>
         <p>Scripting language for local automation and programs that use AI models; its runtime is written in Rust.</p>
-        <dl class="facts"><dt>Official site</dt><dd><a href="https://kujolang.ai">https://kujolang.ai</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Kujolang</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>For AI agents, General purpose</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>gradual</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>Bytecode virtual machine in Rust</dd><dt>File extensions</dt><dd>.kujo</dd></dl>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://kujolang.ai">https://kujolang.ai</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Kujolang</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>Small part made with AI (under 1 % of commits)</dd><dt>Used for</dt><dd>For AI agents, General purpose</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>gradual</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>Bytecode virtual machine in Rust</dd><dt>File extensions</dt><dd>.kujo</dd></dl>
         <h2>Guarantees</h2>
         <ul>
         <li><b>No GC pauses</b>: No tracing garbage collector stops the program</li>
@@ -36,6 +36,7 @@
         </ul>
         <h2>Sources</h2>
         <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <p>A commit counts as AI if it names an AI tool as author or co-author, or carries a note such as “Generated with Claude Code”. The percentage is the share of all commits on the main branch, without merges and dependency bots.</p>
         <ol class="sources">
         <li><a href="https://raw.githubusercontent.com/kujolang/kujo/HEAD/CHANGELOG.md">Kujo changelog</a>, read 2026-12-27
         <dl><dt>Year</dt><dd><q>## [1.0.0] - 2026-08-08</q> </dd><dt>Maturity today</dt><dd><q>## [1.0.0] - 2026-08-08</q> Version 1.0 or later, but a project of a few months; no documented use by others found, so rated early.</dd></dl></li>
@@ -53,6 +54,8 @@
         <dl><dt>Paradigm imperative</dt><dd><q>`let`, `mut`, `const`, `if`, `else`, `for`, `while`, `loop`, `return`, `break`, `continue`</q> </dd><dt>Integer overflow caught</dt><dd><q>overflow is a runtime error</q> </dd><dt>Immutable by default</dt><dd><q>`let` introduces immutable bindings.</q> </dd></dl></li>
         <li><a href="https://raw.githubusercontent.com/kujolang/kujo/HEAD/docs/CONCURRENCY.md">Kujo documentation: concurrency</a>, read 2026-12-27
         <dl><dt>Memory management</dt><dd><q>(Atomic Reference Counting) for safe cross-thread ownership:</q> </dd></dl></li>
+        <li><a href="https://github.com/kujolang/kujo">Commit history of kujolang/kujo</a>, read 2026-12-29
+        <dl><dt>Use of AI</dt><dd>Our own count: 1 of 3,618 commits name an AI tool as author or co-author.</dd></dl></li>
         </ol>
         </main>
         <footer>

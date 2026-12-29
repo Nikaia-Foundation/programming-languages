@@ -78,9 +78,10 @@ const SIZE = [2, 3, 4, 6];
 const atLeast = (l, level) => !level || (level === 1 ? l.maturity === 1 : l.maturity >= level);
 const PAGE = 100; // rows added to the list at a time
 
-// How much of the language itself was made with AI. "" = no sign of it is known.
-const AI = { made: "Mostly made with AI", assisted: "Partly made with AI", little: "Small part made with AI", "": "No AI use known" };
-const AI_ORDER = ["", "little", "assisted", "made"];
+// How much of the language itself was made with AI. "" = commits counted, no AI tool named in any of them.
+// uncounted = there is no public commit history of the language that we could read.
+const AI = { made: "Mostly made with AI", assisted: "Partly made with AI", little: "Small part made with AI", "": "No AI found in its commits", uncounted: "Not countable, no public commits" };
+const AI_ORDER = ["", "little", "assisted", "made", "uncounted"];
 
 const $ = (id) => document.getElementById(id);
 const SELECTS = ["maturity", "ai", "status", "overhead", "memory", "paradigm", "typing", "sort"];
@@ -104,12 +105,12 @@ function prepare(l) {
   l.exts = l.extensions.map(fold);
   l.features ??= {};
   l.status ??= [];
-  l.ai ??= "";
+  l.ai ??= l.aiShare === undefined ? "uncounted" : "";
   if (l.memory && !/collection$/.test(l.memory)) l.features.noGcPauses = "yes";
   l.text = fold([
     l.name, ...l.aliases, ...l.extensions, l.year, l.by, l.about, l.typing,
     ...l.paradigms, ...l.categories.map((c) => CATEGORIES[c]), ...l.status.map((s) => STATUS[s]),
-    MATURITY[l.maturity - 1], l.ai && AI[l.ai],
+    MATURITY[l.maturity - 1], AI[l.ai],
   ].join(" "));
   return l;
 }
@@ -157,7 +158,7 @@ function row(l, terms) {
     l.overhead && `${OVERHEAD[l.overhead - 1][0]} runtime overhead`,
     l.memory && `memory: ${MEMORY[l.memory].toLowerCase()}`,
   ].filter(Boolean).join(", ");
-  const status = [MATURITY[l.maturity - 1], ...l.status.filter((s) => s === "research").map((s) => STATUS[s]), l.ai && AI[l.ai] + (l.aiShare === undefined ? "" : ` (${l.aiShare || "under 1"} % of commits)`)].filter(Boolean);
+  const status = [MATURITY[l.maturity - 1], ...l.status.filter((s) => s === "research").map((s) => STATUS[s]), AI[l.ai] + (!l.ai || l.aiShare === undefined ? "" : ` (${l.aiShare || "under 1"} % of commits)`)].filter(Boolean);
   const influences = l.influences.map((name) => {
     const other = languages.find((o) => o.name === name);
     return other ? `<a href="#${other.id}">${escapeHtml(name)}</a>` : escapeHtml(name);

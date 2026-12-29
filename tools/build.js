@@ -114,6 +114,7 @@ async function drawImage() {
       .image i.little { background: var(--little); }
       .image i.assisted { background: var(--assisted); }
       .image i.made { background: var(--made); }
+      .image i.uncounted { background: var(--uncounted); }
       .image #timeline { position: absolute; inset: 24px 24px 0; height: auto; margin: 0; }
       .image #timeline span { font-size: 19px; line-height: 24px; bottom: 14px; }
       .image #timeline a { transition: none; }

@@ -27,7 +27,7 @@
         <main class="wrap text">
         <h1>Céu</h1>
         <p>Synchronous reactive language for embedded systems with deterministic concurrency and no garbage collector.</p>
-        <dl class="facts"><dt>Official site</dt><dd><a href="https://ceu-lang.org/">https://ceu-lang.org/</a></dd><dt>Year</dt><dd>2013, first publication</dd><dt>Created by</dt><dd>Francisco Sant&#39;Anna et al.</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Assembly &amp; IR</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>Céu 0.30</dd><dt>Also called</dt><dd>Ceu</dd></dl>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://ceu-lang.org/">https://ceu-lang.org/</a></dd><dt>Year</dt><dd>2013, first publication</dd><dt>Created by</dt><dd>Francisco Sant&#39;Anna et al.</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained</dd><dt>Use of AI</dt><dd>No AI found in its commits</dd><dt>Used for</dt><dd>Assembly &amp; IR</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>Céu 0.30</dd><dt>Also called</dt><dd>Ceu</dd></dl>
         <h2>Guarantees</h2>
         <ul>
         <li><b>No data races (partly)</b>: Tasks cannot change the same value at the same time</li>
@@ -37,6 +37,7 @@
         </ul>
         <h2>Sources</h2>
         <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <p>A commit counts as AI if it names an AI tool as author or co-author, or carries a note such as “Generated with Claude Code”. The percentage is the share of all commits on the main branch, without merges and dependency bots.</p>
         <ol class="sources">
         <li><a href="http://ceu-lang.org/chico/ceu_sensys13_pre.pdf">Safe System-level Concurrency on Resource-Constrained Nodes (SenSys 2013)</a>, read 2026-12-27
         <dl><dt>Year, Creator</dt><dd><q>Accepted paper in SenSys’13 (preprint version) Francisco Sant’Anna</q> Published at SenSys 2013.</dd><dt>Paradigm imperative, Description</dt><dd><q>standard imperative primitives, such as sequences</q> </dd><dt>Creator</dt><dd><q>Francisco Sant’Anna</q> </dd></dl></li>
@@ -46,6 +47,8 @@
         <dl><dt>Description, Structured concurrency</dt><dd><q>Céu provides Structured Synchronous Reactive Programming ... Structured: code uses structured control-flow mechanisms, such as spawn and await</q> </dd><dt>Description, No data races</dt><dd><q>accesses to shared variables among trails are deterministic and do not require synchronization primitives</q> synchronous core only, not the asynchronous threads</dd><dt>Memory management, Description</dt><dd><q>Céu provides static memory management based on lexical scope and does not require a garbage collector.</q> </dd><dt>Termination checked</dt><dd><q>Reaction chains must run in bounded time</q> only reactions to events are bounded</dd><dt>Maturity today</dt><dd><q>Céu v0.30 - Reference Manual</q> No longer maintained: last commit in July 2019.</dd></dl></li>
         <li><a href="https://ceu-lang.github.io/ceu/out/manual/v0.30/types/">Céu v0.30 reference manual: types</a>, read 2026-12-27
         <dl><dt>Typing</dt><dd><q>Céu is statically typed, requiring all variables, events, and other storage entities to be declared</q> </dd></dl></li>
+        <li><a href="https://github.com/ceu-lang/ceu">Commit history of ceu-lang/ceu</a>, read 2026-12-29
+        <dl><dt>Use of AI</dt><dd>Our own count: 0 of 3,316 commits name an AI tool as author or co-author.</dd></dl></li>
         </ol>
         </main>
         <footer>

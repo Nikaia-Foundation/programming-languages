@@ -27,7 +27,7 @@
         <main class="wrap text">
         <h1>Starlark</h1>
         <p>Deterministic dialect of Python used by the build systems Bazel and Buck2.</p>
-        <dl class="facts"><dt>Official site</dt><dd><a href="https://starlark-lang.org">https://starlark-lang.org</a></dd><dt>Year</dt><dd>2015, first release</dd><dt>Created by</dt><dd>Google</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Build tools, Configuration &amp; formats</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>dynamic</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>starlark-go; Bazel has its own Java interpreter</dd><dt>File extensions</dt><dd>.bzl, .star</dd><dt>Also called</dt><dd>bazel, skylark</dd><dt>Influenced by</dt><dd><a href="python">Python</a></dd></dl>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://starlark-lang.org">https://starlark-lang.org</a></dd><dt>Year</dt><dd>2015, first release</dd><dt>Created by</dt><dd>Google</dd><dt>Maturity today</dt><dd>Production-ready</dd><dt>Use of AI</dt><dd>No AI found in its commits</dd><dt>Used for</dt><dd>Build tools, Configuration &amp; formats</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>dynamic</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>starlark-go; Bazel has its own Java interpreter</dd><dt>File extensions</dt><dd>.bzl, .star</dd><dt>Also called</dt><dd>bazel, skylark</dd><dt>Influenced by</dt><dd><a href="python">Python</a></dd></dl>
         <h2>Guarantees</h2>
         <ul>
         <li><b>Memory safe</b>: No access out of bounds or after free</li>
@@ -38,6 +38,7 @@
         </ul>
         <h2>Sources</h2>
         <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <p>A commit counts as AI if it names an AI tool as author or co-author, or carries a note such as “Generated with Claude Code”. The percentage is the share of all commits on the main branch, without merges and dependency bots.</p>
         <ol class="sources">
         <li><a href="https://en.wikipedia.org/wiki/Starlark?oldid=1383569925">Starlark (Wikipedia)</a>, read 2026-12-27
         <dl><dt>Year</dt><dd><q>Starlark was released in 2015 as part of Bazel under the name Skylark.</q> Renamed Starlark in 2018.</dd><dt>Paradigm imperative</dt><dd><q>Paradigm | scripting, procedural (imperative)</q> </dd></dl></li>
@@ -57,6 +58,8 @@
         <dl><dt>Memory management, Memory safe</dt><dd><q>automatic memory management or _garbage collection_</q> </dd><dt>Memory safe</dt><dd><q>any other index results in an error.</q> </dd><dt>No data races</dt><dd><q>without the possibility of a data race, because shared data structures become immutable due to _freezing_.</q> </dd><dt>Integer overflow caught</dt><dd><q>a signed integer of arbitrary magnitude</q> Integers have arbitrary size, so they cannot overflow</dd><dt>Termination checked</dt><dd><q>Execution is finite. The language does not allow recursion or unbounded loops.</q> An implementation may let its host turn this rule off</dd></dl></li>
         <li><a href="https://raw.githubusercontent.com/bazelbuild/starlark/master/README.md">Starlark README</a>, read 2026-12-27
         <dl><dt>Sandboxed</dt><dd><q>Execution cannot access the file system, network, system clock. It is safe to execute untrusted code.</q> </dd><dt>Maturity today</dt><dd><q>developed for the Bazel build tool. Bazel uses Starlark</q> The language of a widely used build system; no independent source for wide use beyond that, so the lower level.</dd></dl></li>
+        <li><a href="https://github.com/bazelbuild/starlark">Commit history of bazelbuild/starlark</a>, read 2026-12-29
+        <dl><dt>Use of AI</dt><dd>Our own count: 0 of 137 commits name an AI tool as author or co-author.</dd></dl></li>
         </ol>
         </main>
         <footer>

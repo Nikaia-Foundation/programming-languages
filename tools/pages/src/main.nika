@@ -189,12 +189,13 @@ fn facts(
 	let mut state = [maturity_label(l.maturity)]
 	for s in l.status { state.push(status_label(s)) }
 	out.push_str(fact("Maturity today", state.join(", ")))
-	let share = match l.ai_share {
+	let ai = if l.ai == "" && l.ai_share == null { "uncounted" } else { l.ai.clone() }
+	let share = if l.ai == "" { "" } else { match l.ai_share {
 		null => "",
 		0 => " (under 1 % of commits)",
 		n => f" ({n} % of commits)",
-	}
-	out.push_str(fact("Use of AI", f"{ai_label(l.ai)}{share}"))
+	} }
+	out.push_str(fact("Use of AI", f"{ai_label(ai)}{share}"))
 	let mut kinds: Vec[String] = []
 	for c in l.categories { kinds.push(category_label(c)) }
 	out.push_str(fact("Used for", kinds.join(", ")))
@@ -267,6 +268,7 @@ fn page(l: Language, facts: html::Raw, sources: Vec[Source]) -> String {
 	let summary = f"{l.about} {l.year}{by}. Facts with quoted sources."
 	let guarantees = guarantee_list(l)
 	let correct = html::Raw(f"<a href=\"https://github.com/Nikaia-Foundation/programming-languages/issues/new?template=correction.yml&amp;language={html::escape(l.id)}\">Correct this entry</a>")
+	let counting = html::Raw(if l.ai_share == null { "" } else { "<p>A commit counts as AI if it names an AI tool as author or co-author, or carries a note such as “Generated with Claude Code”. The percentage is the share of all commits on the main branch, without merges and dependency bots.</p>" })
 	return dsl html {
         <!DOCTYPE html>
         <html lang="en">
@@ -301,6 +303,7 @@ fn page(l: Language, facts: html::Raw, sources: Vec[Source]) -> String {
         {guarantees}
         <h2>Sources</h2>
         <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        {counting}
         <ol class="sources">
         <for s in :sources><li>{s.link}, read {s.read}
         <dl><for q in :s.quotes><dt>{q.claims}</dt><dd>{q.text}{q.note}</dd></for></dl></li>

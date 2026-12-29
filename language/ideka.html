@@ -27,7 +27,7 @@
         <main class="wrap text">
         <h1>IDEKA</h1>
         <p>A compiled systems language with exact control over data layout and optional ownership, contracts and effect tags.</p>
-        <dl class="facts"><dt>Official site</dt><dd><a href="https://idekaspl.org/">https://idekaspl.org/</a></dd><dt>Year</dt><dd>2025, first implementation</dd><dt>Created by</dt><dd>Karac Von Thweatt</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Assembly &amp; IR</dd><dt>Paradigms</dt><dd>imperative, object-oriented</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Zero, like C</dd><dt>Memory management</dt><dd>Manual</dd><dt>Implementation described</dt><dd>Compiler written in IDEKA with its own backend, assembler and linkers</dd><dt>File extensions</dt><dd>.idk</dd><dt>Also called</dt><dd>Flux</dd><dt>Influenced by</dt><dd><a href="cpp">C++</a></dd></dl>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://idekaspl.org/">https://idekaspl.org/</a></dd><dt>Year</dt><dd>2025, first implementation</dd><dt>Created by</dt><dd>Karac Von Thweatt</dd><dt>Maturity today</dt><dd>Early, not yet production-ready</dd><dt>Use of AI</dt><dd>No AI found in its commits</dd><dt>Used for</dt><dd>Assembly &amp; IR</dd><dt>Paradigms</dt><dd>imperative, object-oriented</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Zero, like C</dd><dt>Memory management</dt><dd>Manual</dd><dt>Implementation described</dt><dd>Compiler written in IDEKA with its own backend, assembler and linkers</dd><dt>File extensions</dt><dd>.idk</dd><dt>Also called</dt><dd>Flux</dd><dt>Influenced by</dt><dd><a href="cpp">C++</a></dd></dl>
         <h2>Guarantees</h2>
         <ul>
         <li><b>Memory safe (partly)</b>: No access out of bounds or after free</li>
@@ -38,6 +38,7 @@
         </ul>
         <h2>Sources</h2>
         <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <p>A commit counts as AI if it names an AI tool as author or co-author, or carries a note such as “Generated with Claude Code”. The percentage is the share of all commits on the main branch, without merges and dependency bots.</p>
         <ol class="sources">
         <li><a href="https://raw.githubusercontent.com/kvthweatt/IDEKA/HEAD/readme.md">IDEKA readme</a>, read 2026-12-27
         <dl><dt>Year</dt><dd><q>Copyright (C) 2024 Karac Von Thweatt</q> Copyright from 2024; the public repository starts in February 2025</dd><dt>Creator</dt><dd><q>Karac Von Thweatt</q> </dd><dt>Website, Description</dt><dd><q>IDEKA is a systems language where you tell the compiler what your code can do and what your data looks like</q> </dd><dt>Also Flux</dt><dd><q>It used to be called Flux</q> </dd><dt>Memory management, Runtime overhead</dt><dd><q>There&#39;s no runtime and no garbage collector</q> Compiles to machine code; ownership checks are optional</dd><dt>Effects in types</dt><dd><q>and it can&#39;t do I/O.</q> Only for functions that carry an effect tag</dd><dt>Maturity today</dt><dd><q>The syntax and grammar are stable</q> Version 3 of a young one-person project, no documented wide use</dd></dl></li>
@@ -47,6 +48,8 @@
         <dl><dt>Influenced by C++</dt><dd><q>I set out to make a less complicated C++</q> </dd></dl></li>
         <li><a href="https://raw.githubusercontent.com/kvthweatt/IDEKA/HEAD/docs/borrow_checker.md">IDEKA borrow checker reference</a>, read 2026-12-27
         <dl><dt>Memory safe</dt><dd><q>The checker is a tool you opt into, not a gatekeeper every line of the program has to satisfy.</q> With --borrowcheck: use after free, double free and escaping pointers are errors; bounds only when size and index are literals</dd><dt>No data races</dt><dd><q>A pointer used after its site was passed to a thread is a `thread_race`.</q> Only with the optional borrow checker, and only for pointers</dd></dl></li>
+        <li><a href="https://github.com/kvthweatt/IDEKA">Commit history of kvthweatt/IDEKA</a>, read 2026-12-29
+        <dl><dt>Use of AI</dt><dd>Our own count: 0 of 1,060 commits name an AI tool as author or co-author.</dd></dl></li>
         </ol>
         </main>
         <footer>

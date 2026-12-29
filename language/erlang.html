@@ -27,7 +27,7 @@
         <main class="wrap text">
         <h1>Erlang</h1>
         <p>Language from Ericsson for massively scalable soft real-time systems with high availability requirements.</p>
-        <dl class="facts"><dt>Official site</dt><dd><a href="https://www.erlang.org">https://www.erlang.org</a></dd><dt>Year</dt><dd>1986, design</dd><dt>Created by</dt><dd>Joe Armstrong, Robert Virding and Mike Williams, Ericsson</dd><dt>Maturity today</dt><dd>Established, Research language</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>functional, concurrent</dd><dt>Typing</dt><dd>dynamic</dd><dt>Runtime overhead</dt><dd>Bytecode VM, like Java</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>Erlang/OTP (BEAM)</dd><dt>File extensions</dt><dd>.erl</dd><dt>Influenced by</dt><dd><a href="prolog">Prolog</a></dd><dt>Influence on</dt><dd><a href="clojure">Clojure</a>, <a href="elixir">Elixir</a>, <a href="gleam">Gleam</a>, <a href="unison">Unison</a>, <a href="aether">Aether</a>, <a href="civet">Civet</a>, <a href="fantom">Fantom</a>, <a href="inko">Inko</a>, <a href="lfe">LFE</a>, <a href="links">Links</a>, <a href="opa">Opa</a>, <a href="oz">Oz</a>, <a href="turn">Turn</a>, <a href="wren">Wren</a></dd></dl>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://www.erlang.org">https://www.erlang.org</a></dd><dt>Year</dt><dd>1986, design</dd><dt>Created by</dt><dd>Joe Armstrong, Robert Virding and Mike Williams, Ericsson</dd><dt>Maturity today</dt><dd>Established, Research language</dd><dt>Use of AI</dt><dd>Small part made with AI (under 1 % of commits)</dd><dt>Used for</dt><dd>General purpose</dd><dt>Paradigms</dt><dd>functional, concurrent</dd><dt>Typing</dt><dd>dynamic</dd><dt>Runtime overhead</dt><dd>Bytecode VM, like Java</dd><dt>Memory management</dt><dd>Garbage collection</dd><dt>Implementation described</dt><dd>Erlang/OTP (BEAM)</dd><dt>File extensions</dt><dd>.erl</dd><dt>Influenced by</dt><dd><a href="prolog">Prolog</a></dd><dt>Influence on</dt><dd><a href="clojure">Clojure</a>, <a href="elixir">Elixir</a>, <a href="gleam">Gleam</a>, <a href="unison">Unison</a>, <a href="aether">Aether</a>, <a href="civet">Civet</a>, <a href="fantom">Fantom</a>, <a href="inko">Inko</a>, <a href="lfe">LFE</a>, <a href="links">Links</a>, <a href="opa">Opa</a>, <a href="oz">Oz</a>, <a href="turn">Turn</a>, <a href="wren">Wren</a></dd></dl>
         <h2>Guarantees</h2>
         <ul>
         <li><b>Memory safe</b>: No access out of bounds or after free</li>
@@ -38,6 +38,7 @@
         </ul>
         <h2>Sources</h2>
         <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <p>A commit counts as AI if it names an AI tool as author or co-author, or carries a note such as “Generated with Claude Code”. The percentage is the share of all commits on the main branch, without merges and dependency bots.</p>
         <ol class="sources">
         <li><a href="https://www.erlang.org/download/armstrong_thesis_2003.pdf">Making reliable distributed systems in the presence of software errors (Armstrong, PhD thesis, KTH, 2003)</a>, read 2026-12-27
         <dl><dt>Year</dt><dd><q>1986 — I start work on the language that was to become Erlang</q> The name dates from 1987; users outside the lab got it from 1988, and it was presented at ISS&#39;90.</dd><dt>Typing, Paradigm functional</dt><dd><q>This sequential subset can be characterised as a dynamically typed, strict ... functional programming language</q> </dd><dt>Paradigm concurrent</dt><dd><q>it is a concurrent process-based language</q> </dd><dt>Crash isolation</dt><dd><q>it is a concurrent process-based language having strong isolation between concurrent processes</q> linking processes so that they fail together is opt-in</dd><dt>Integer overflow caught</dt><dd><q>exact and of unlimited precision</q> integers are arbitrary precision</dd><dt>Research language</dt><dd><q>the result of a research program ... started in 1981 to find better ways of programming Telecom applications</q> Origin only.</dd></dl></li>
@@ -63,6 +64,8 @@
         <dl><dt>Memory safe</dt><dd><q>Erlang manages dynamic memory with a tracing garbage collector.</q> Checked access and automatic memory management</dd></dl></li>
         <li><a href="https://www.erlang.org/doc/apps/erts/erlang.html">Erlang: erlang module</a>, read 2026-12-27
         <dl><dt>Memory safe</dt><dd><q>*** argument 2: out of range</q> A read outside a tuple or binary raises an error</dd></dl></li>
+        <li><a href="https://github.com/erlang/otp">Commit history of erlang/otp</a>, read 2026-12-29
+        <dl><dt>Use of AI</dt><dd>Our own count: 3 of 40,762 commits (last 12 months: 3 of 2,648) name an AI tool as author or co-author.</dd></dl></li>
         </ol>
         </main>
         <footer>

@@ -27,7 +27,7 @@
         <main class="wrap text">
         <h1>Austral</h1>
         <p>Systems language that uses linear types for memory safety and for capability-secure access to resources.</p>
-        <dl class="facts"><dt>Official site</dt><dd><a href="https://austral-lang.org/">https://austral-lang.org/</a></dd><dt>Year</dt><dd>2022, announcement</dd><dt>Created by</dt><dd>Fernando Borretti</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Assembly &amp; IR</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>compiles to C</dd><dt>Influenced by</dt><dd><a href="rust">Rust</a>, <a href="ada">Ada</a>, <a href="haskell">Haskell</a>, <a href="ml">ML</a>, <a href="modula-2">Modula-2</a></dd></dl>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://austral-lang.org/">https://austral-lang.org/</a></dd><dt>Year</dt><dd>2022, announcement</dd><dt>Created by</dt><dd>Fernando Borretti</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained</dd><dt>Use of AI</dt><dd>No AI found in its commits</dd><dt>Used for</dt><dd>Assembly &amp; IR</dd><dt>Paradigms</dt><dd>imperative</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>compiles to C</dd><dt>Influenced by</dt><dd><a href="rust">Rust</a>, <a href="ada">Ada</a>, <a href="haskell">Haskell</a>, <a href="ml">ML</a>, <a href="modula-2">Modula-2</a></dd></dl>
         <h2>Guarantees</h2>
         <ul>
         <li><b>Memory safe</b>: No access out of bounds or after free</li>
@@ -39,6 +39,7 @@
         </ul>
         <h2>Sources</h2>
         <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <p>A commit counts as AI if it names an AI tool as author or co-author, or carries a note such as “Generated with Claude Code”. The percentage is the share of all commits on the main branch, without merges and dependency bots.</p>
         <ol class="sources">
         <li><a href="https://borretti.me/article/introducing-austral">Introducing Austral (Fernando Borretti, 2022)</a>, read 2026-12-27
         <dl><dt>Year, Creator</dt><dd><q>28 December, 2022</q> </dd><dt>Null safe</dt><dd><q>There are no pervasive NULLs, and therefore no null pointer dereference errors. You have to use an explicit Option type.</q> </dd><dt>Influenced by Rust</dt><dd><q>Borrowing is stolen lock, stock, and barrel from Rust.</q> </dd></dl></li>
@@ -50,6 +51,8 @@
         <dl><dt>Memory management</dt><dd><q>Memory can be managed safely and without runtime overhead, avoiding double free(), use-after-free errors</q> </dd><dt>Integer overflow caught, Runtime overhead, Influenced by Ada</dt><dd><q>There are distinct operations for trap-on-overflow arithmetic and modular arithmetic, as in Ada.</q> </dd><dt>Sandboxed</dt><dd><q>Third-party dependencies can be constrained in what types of resources they can access.</q> </dd><dt>Exhaustive matching, Influenced by ML, Influenced by Haskell</dt><dd><q>algebraic data types, as in ML or Haskell, with exhaustiveness checking.</q> </dd></dl></li>
         <li><a href="https://raw.githubusercontent.com/austral/austral/HEAD/README.md">Austral: README</a>, read 2026-12-27
         <dl><dt>Runtime overhead</dt><dd><q>a C compiler for building the resulting output</q> </dd><dt>Maturity today</dt><dd><q>there&#39;s not enough Austral code for this to matter</q> No longer maintained: last commit July 2025</dd></dl></li>
+        <li><a href="https://github.com/austral/austral">Commit history of austral/austral</a>, read 2026-12-29
+        <dl><dt>Use of AI</dt><dd>Our own count: 0 of 8,699 commits name an AI tool as author or co-author.</dd></dl></li>
         </ol>
         </main>
         <footer>

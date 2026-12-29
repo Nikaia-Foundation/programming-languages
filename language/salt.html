@@ -27,7 +27,7 @@
         <main class="wrap text">
         <h1>Salt</h1>
         <p>A systems language that checks contracts with the Z3 prover while compiling and allocates memory in arenas.</p>
-        <dl class="facts"><dt>Official site</dt><dd><a href="https://salt-lang.dev">https://salt-lang.dev</a></dd><dt>Year</dt><dd>2026, announcement</dd><dt>Created by</dt><dd>bneb (GitHub account)</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>Assembly &amp; IR, Proof &amp; verification</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Implementation described</dt><dd>saltc</dd><dt>File extensions</dt><dd>.salt</dd></dl>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://salt-lang.dev">https://salt-lang.dev</a></dd><dt>Year</dt><dd>2026, announcement</dd><dt>Created by</dt><dd>bneb (GitHub account)</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained</dd><dt>Use of AI</dt><dd>No AI found in its commits</dd><dt>Used for</dt><dd>Assembly &amp; IR, Proof &amp; verification</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Implementation described</dt><dd>saltc</dd><dt>File extensions</dt><dd>.salt</dd></dl>
         <h2>Guarantees</h2>
         <ul>
         <li><b>Integer overflow caught</b>: Checked, or impossible with big integers</li>
@@ -37,6 +37,7 @@
         </ul>
         <h2>Sources</h2>
         <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <p>A commit counts as AI if it names an AI tool as author or co-author, or carries a note such as “Generated with Claude Code”. The percentage is the share of all commits on the main branch, without merges and dependency bots.</p>
         <ol class="sources">
         <li><a href="https://salt-lang.dev">Salt website</a>, read 2026-12-27
         <dl><dt>Year</dt><dd><q>June 22, 2026</q> Date of the first blog posts</dd><dt>Description, Website</dt><dd><q>Salt is a systems language with an embedded Z3 theorem prover that checks preconditions and postconditions at compile time. Arena memory</q> </dd><dt>Runtime overhead</dt><dd><q>No GC. No borrow checker.</q> </dd></dl></li>
@@ -46,6 +47,8 @@
         <dl><dt>Typing</dt><dd><q>Contracts implied by the type system are proven automatically.</q> Types are declared and checked while compiling</dd><dt>File extension .salt</dt><dd><q>demo.salt</q> </dd><dt>Runtime overhead</dt><dd><q>compiles through MLIR to LLVM IR and links to native binaries</q> </dd><dt>Contracts, Compile-time proofs</dt><dd><q>Proven checks are elided from the binary. Unproven checks become runtime assertions.</q> Unproven contracts become run-time checks</dd></dl></li>
         <li><a href="https://raw.githubusercontent.com/bneb/salt/HEAD/docs/SPEC.md">Salt specification</a>, read 2026-12-27
         <dl><dt>Integer overflow caught, Runtime overhead</dt><dd><q>Division by zero and signed overflow are runtime errors unless the compiler proves them impossible at compile time.</q> </dd><dt>Exhaustive matching</dt><dd><q>The compiler verifies exhaustiveness: every possible value of the scrutinee type must be covered by at least one arm.</q> </dd></dl></li>
+        <li><a href="https://github.com/bneb/salt">Commit history of bneb/salt</a>, read 2026-12-29
+        <dl><dt>Use of AI</dt><dd>Our own count: 0 of 109 commits name an AI tool as author or co-author.</dd></dl></li>
         </ol>
         </main>
         <footer>

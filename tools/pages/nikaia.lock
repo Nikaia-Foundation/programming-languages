@@ -20,7 +20,7 @@ subdir = "packages/json"
 hash = "sha256:nkpkg1:32458f995cb9f2b3d7dd9f448ea83c208450e26b57b092012a0422d52b4e88f6"
 
 [units."src/main.nika"]
-source = "028c2bde36282ecac7b8f52269d9c6346d59bcf97386ecfebfc45730160ee4ed"
+source = "2dcab0164021d5be3ceae47007bd1aed1076f691b2aa10715473d31887cf2b64"
 
 [[dependencies]]
 name = "ahash"

@@ -27,7 +27,7 @@
         <main class="wrap text">
         <h1>Sweat</h1>
         <p>Native systems language without libc, described as AI-first, with contracts, effects and reference counting.</p>
-        <dl class="facts"><dt>Official site</dt><dd><a href="https://sweat.sh">https://sweat.sh</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Tase Technologies</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose, For AI agents, Assembly &amp; IR</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Small, like Koka</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>Native compiler</dd><dt>File extensions</dt><dd>.swt</dd></dl>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://sweat.sh">https://sweat.sh</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Tase Technologies</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>No AI found in its commits</dd><dt>Used for</dt><dd>General purpose, For AI agents, Assembly &amp; IR</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Small, like Koka</dd><dt>Memory management</dt><dd>Reference counting</dd><dt>Implementation described</dt><dd>Native compiler</dd><dt>File extensions</dt><dd>.swt</dd></dl>
         <h2>Guarantees</h2>
         <ul>
         <li><b>Memory safe</b>: No access out of bounds or after free</li>
@@ -44,6 +44,7 @@
         </ul>
         <h2>Sources</h2>
         <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <p>A commit counts as AI if it names an AI tool as author or co-author, or carries a note such as “Generated with Claude Code”. The percentage is the share of all commits on the main branch, without merges and dependency bots.</p>
         <ol class="sources">
         <li><a href="https://raw.githubusercontent.com/taserob/sweat-lang/HEAD/CHANGELOG.md">Sweat changelog</a>, read 2026-12-27
         <dl><dt>Year</dt><dd><q>Alpha 1.0 · 1.0.0 (2026-12-16)</q> </dd></dl></li>
@@ -53,6 +54,8 @@
         <dl><dt>Description</dt><dd><q>**An AI-first, human-readable, zero-libc native systems language.**</q> </dd><dt>Website</dt><dd><q>sweat.sh</q> </dd><dt>File extension .swt</dt><dd><q>reports/src/main.swt</q> </dd><dt>Description, Contracts, Effects in types</dt><dd><q>executable `requires`/`ensures`/`old(...)` contracts, user-defined algebraic `effect`s</q> </dd><dt>In development</dt><dd><q>**Alpha 1.2 · 1.2.7.**</q> </dd><dt>Maturity today</dt><dd><q>Alpha 1.2 · 1.2.7.</q> </dd></dl></li>
         <li><a href="https://raw.githubusercontent.com/taserob/sweat-lang/HEAD/SPEC.md">Sweat specification</a>, read 2026-12-27
         <dl><dt>Typing</dt><dd><q>Adding or removing that failure result is a type error</q> </dd><dt>Description, Memory management</dt><dd><q>The implementation is reference counting with reuse, not a deep copy and not a tracing collector.</q> </dd><dt>Runtime overhead</dt><dd><q>Reference counts are deleted by the optimizer when they are redundant.</q> </dd><dt>Memory safe, No data races, Null safe, Exhaustive matching</dt><dd><q>Safe code meets Rust&#39;s safety bar without a lifetime surface: no null, no use-after-free, no data race, sum types, exhaustive `match`.</q> </dd><dt>Errors must be handled</dt><dd><q>Adding or removing that failure result is a type error</q> Failure is part of the type; forced handling not quoted.</dd><dt>Integer overflow caught</dt><dd><q>Integer overflow, division by zero, and a shift whose count is not in `0 .. bitwidth` trap in debug and in release.</q> </dd><dt>Immutable by default</dt><dd><q>`let` is immutable. `var` is mutable.</q> </dd><dt>Structured concurrency</dt><dd><q>`scope` on the way out of a successful body waits for its children. ... The guarantees are no leaked tasks, no data races, and cancellation that is structured.</q> </dd></dl></li>
+        <li><a href="https://github.com/taserob/sweat-lang">Commit history of taserob/sweat-lang</a>, read 2026-12-29
+        <dl><dt>Use of AI</dt><dd>Our own count: 0 of 13 commits name an AI tool as author or co-author.</dd></dl></li>
         </ol>
         </main>
         <footer>

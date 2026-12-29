@@ -46,8 +46,8 @@ h1 { margin: 28px 0 8px; font-size: clamp(32px, 5.5vw, 52px); line-height: 1.05;
 kbd { position: absolute; right: 18px; top: 17px; width: 26px; line-height: 24px; text-align: center; border: 1px solid #d8dde5; border-radius: 4px; color: #5d6878; font: 14px/24px ui-monospace, Menlo, Consolas, monospace; }
 #q:focus + kbd, #q:not(:placeholder-shown) + kbd { display: none; }
 
-/* One mark per language, stacked by year: size = maturity, colour = use of AI, grey = not in the results. */
-.top { --human: #c98f22; --little: #eed7a4; --assisted: #8fb4f7; --made: #3568de; }
+/* One mark per language, stacked by year: size = maturity, colour = use of AI, dark = not in the results. */
+.top { --human: #c98f22; --little: #eed7a4; --assisted: #8fb4f7; --made: #3568de; --uncounted: #7d8796; }
 #timeline { position: relative; height: 270px; margin-top: 20px; }
 #timeline svg { display: block; }
 #timeline a { fill: #35435a; transition: fill .15s; }
@@ -55,6 +55,7 @@ kbd { position: absolute; right: 18px; top: 17px; width: 26px; line-height: 24px
 #timeline a.hit.little { fill: var(--little); }
 #timeline a.hit.assisted { fill: var(--assisted); }
 #timeline a.hit.made { fill: var(--made); }
+#timeline a.hit.uncounted { fill: var(--uncounted); }
 #timeline a:hover { fill: #fff; }
 .legend { padding-block: 4px 20px; font-size: 14px; color: var(--night-muted); }
 .legend p { margin: 0 0 4px; }
@@ -65,6 +66,9 @@ kbd { position: absolute; right: 18px; top: 17px; width: 26px; line-height: 24px
 .legend i.little { background: var(--little); }
 .legend i.assisted { background: var(--assisted); }
 .legend i.made { background: var(--made); }
+.legend i.uncounted { background: var(--uncounted); }
+.legend details { color: inherit; }
+.legend details p { max-width: 75ch; margin: 4px 0; }
 #timeline span { position: absolute; bottom: 8px; transform: translateX(-50%); font-size: 13px; line-height: 18px; white-space: nowrap; text-align: center; font-variant-numeric: tabular-nums; color: var(--night-muted); }
 #timeline b { display: block; font-weight: 600; color: var(--night-fg); }
 

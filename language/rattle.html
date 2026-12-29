@@ -27,7 +27,7 @@
         <main class="wrap text">
         <h1>Rattle</h1>
         <p>Rust-like, dependently typed language whose functions carry contracts that are proved when a crate is built.</p>
-        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/anthropics/rattle">https://github.com/anthropics/rattle</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Anthropic</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained, Research language, Inactive</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose, Assembly &amp; IR, Proof &amp; verification</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Zero, like C</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>Compiler to x86 Linux executables</dd><dt>File extensions</dt><dd>.rt</dd><dt>Influenced by</dt><dd><a href="rust">Rust</a></dd><dt>Influence on</dt><dd><a href="ruchy">Ruchy</a></dd></dl>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://github.com/anthropics/rattle">https://github.com/anthropics/rattle</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Anthropic</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained, Research language, Inactive</dd><dt>Use of AI</dt><dd>No AI found in its commits</dd><dt>Used for</dt><dd>General purpose, Assembly &amp; IR, Proof &amp; verification</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Zero, like C</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>Compiler to x86 Linux executables</dd><dt>File extensions</dt><dd>.rt</dd><dt>Influenced by</dt><dd><a href="rust">Rust</a></dd><dt>Influence on</dt><dd><a href="ruchy">Ruchy</a></dd></dl>
         <h2>Guarantees</h2>
         <ul>
         <li><b>Memory safe</b>: No access out of bounds or after free</li>
@@ -41,6 +41,7 @@
         </ul>
         <h2>Sources</h2>
         <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <p>A commit counts as AI if it names an AI tool as author or co-author, or carries a note such as “Generated with Claude Code”. The percentage is the share of all commits on the main branch, without merges and dependency bots.</p>
         <ol class="sources">
         <li><a href="https://agentlanguages.dev/languages/rattle.md">agentlanguages.dev: Rattle</a>, read 2026-12-27
         <dl><dt>Year</dt><dd><q>First seen:** December 2026</q> Year stated by a third-party catalogue.</dd></dl></li>
@@ -48,6 +49,8 @@
         <dl><dt>Creator</dt><dd><q>Copyright 2026 Anthropic PBC</q> </dd><dt>Description, Website, Typing, Influenced by Rust</dt><dd><q>Rattle is a Rust-like, dependently-typed language with the following goals:</q> </dd><dt>Runtime overhead</dt><dd><q>The compiler then lowers MIR into an x86 Linux executable</q> </dd><dt>Memory safe</dt><dd><q>It includes memory safety by default but scales up to functional correctness proofs</q> </dd><dt>Description, Contracts</dt><dd><q>Rattle functions are annotated with `requires` and `ensures` contracts</q> </dd><dt>Research language, Inactive</dt><dd><q>Research preview. Not maintained and not accepting contributions.</q> </dd><dt>Maturity today</dt><dd><q>Not maintained and not accepting contributions.</q> No longer maintained.</dd></dl></li>
         <li><a href="https://raw.githubusercontent.com/anthropics/rattle/HEAD/rattle/docs/GUIDE.md">Rattle guide</a>, read 2026-12-27
         <dl><dt>File extension .rt</dt><dd><q>The code and its contracts, in `.rt` files.</q> </dd><dt>Memory management</dt><dd><q>Each value has a single owner, who can lend it to many readers with `&amp;` or to one writer with `&amp;mut`</q> </dd><dt>Runtime overhead, Integer overflow caught</dt><dd><q>Rattle doesn&#39;t check for overflows or out of bounds indices at run time. Instead, each of these operators creates a proof obligation.</q> </dd><dt>Description, Compile-time proofs</dt><dd><q>Building a crate also verifies it ... and the build fails unless every proof checks</q> </dd><dt>Termination checked</dt><dd><q>The function doesn&#39;t panic, and it terminates if no thread is starved.</q> Only for functions marked #[total].</dd><dt>Effects in types</dt><dd><q>The function may exit and do any IO, such as `println!`.</q> IO needs the #[unconfined] attribute.</dd><dt>No deadlocks</dt><dd><q>Rattle only proves a program free of deadlocks if its `main` is `#[total]`</q> Only when main is #[total]; plain Mutex may deadlock.</dd></dl></li>
+        <li><a href="https://github.com/anthropics/rattle">Commit history of anthropics/rattle</a>, read 2026-12-29
+        <dl><dt>Use of AI</dt><dd>Our own count: 0 of 1 commits name an AI tool as author or co-author.</dd></dl></li>
         </ol>
         </main>
         <footer>

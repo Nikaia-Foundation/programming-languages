@@ -27,7 +27,7 @@
         <main class="wrap text">
         <h1>Pyfun</h1>
         <p>A functional language in the style of F# that checks types, effects and matches before it is translated into readable Python.</p>
-        <dl class="facts"><dt>Official site</dt><dd><a href="https://pypi.org/project/pyfun-lang/">https://pypi.org/project/pyfun-lang/</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Simon Treanor</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>General purpose, Teaching</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Implementation described</dt><dd>pyfun compiler (Rust, emits Python)</dd><dt>File extensions</dt><dd>.pyfun</dd><dt>Influenced by</dt><dd><a href="fsharp">F#</a>, <a href="koka">Koka</a></dd></dl>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://pypi.org/project/pyfun-lang/">https://pypi.org/project/pyfun-lang/</a></dd><dt>Year</dt><dd>2026, first release</dd><dt>Created by</dt><dd>Simon Treanor</dd><dt>Maturity today</dt><dd>Early, not yet production-ready, In development</dd><dt>Use of AI</dt><dd>Small part made with AI (1 % of commits)</dd><dt>Used for</dt><dd>General purpose, Teaching</dd><dt>Paradigms</dt><dd>functional</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very high, like Python</dd><dt>Implementation described</dt><dd>pyfun compiler (Rust, emits Python)</dd><dt>File extensions</dt><dd>.pyfun</dd><dt>Influenced by</dt><dd><a href="fsharp">F#</a>, <a href="koka">Koka</a></dd></dl>
         <h2>Guarantees</h2>
         <ul>
         <li><b>Null safe</b>: A missing value is a case the compiler makes you handle</li>
@@ -37,11 +37,14 @@
         </ul>
         <h2>Sources</h2>
         <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <p>A commit counts as AI if it names an AI tool as author or co-author, or carries a note such as “Generated with Claude Code”. The percentage is the share of all commits on the main branch, without merges and dependency bots.</p>
         <ol class="sources">
         <li><a href="https://pypi.org/pypi/pyfun-lang/json">pyfun-lang, PyPI</a>, read 2026-12-27
         <dl><dt>Year</dt><dd><q>&quot;upload_time&quot;:&quot;2026-07-05</q> </dd><dt>Creator</dt><dd><q>Simon Treanor</q> </dd><dt>In development</dt><dd><q>Development Status :: 3 - Alpha</q> </dd><dt>Maturity today</dt><dd><q>Development Status :: 3 - Alpha</q> Below 1.0, commits up to November 2026</dd></dl></li>
         <li><a href="https://raw.githubusercontent.com/simontreanor/Pyfun/HEAD/README.md">Pyfun README</a>, read 2026-12-27
         <dl><dt>Description, Paradigm functional, Influenced by F#, Website</dt><dd><q>Pyfun is an F#-inspired, functional-first language that compiles to readable Python.</q> </dd><dt>Description, Typing</dt><dd><q>Pyfun&#39;s Rust compiler checks types, effects, &gt; units, and match exhaustiveness **before a single line of Python is emitted**</q> </dd><dt>Influenced by Koka</dt><dd><q>borrowing inferred effects from Koka</q> </dd><dt>File extension .pyfun</dt><dd><q>pyfun check shapes.pyfun</q> </dd><dt>Runtime overhead</dt><dd><q>Pyfun *is* Python once compiled</q> Runs on CPython, which interprets bytecode</dd><dt>Null safe</dt><dd><q>`Option a` with exhaustive `match`; the compiler makes you handle `None`</q> </dd><dt>Exhaustive matching</dt><dd><q>**exhaustiveness error** with a concrete missing-case witness</q> </dd><dt>Immutable by default</dt><dd><q>immutable by default; `let mut` + `&lt;-` is opt-in and tracked</q> </dd><dt>Effects in types</dt><dd><q>**inferred and tracked**; `let pure` is a compile-checked promise</q> </dd></dl></li>
+        <li><a href="https://github.com/simontreanor/Pyfun">Commit history of simontreanor/Pyfun</a>, read 2026-12-29
+        <dl><dt>Use of AI</dt><dd>Our own count: 5 of 471 commits name an AI tool as author or co-author.</dd></dl></li>
         </ol>
         </main>
         <footer>

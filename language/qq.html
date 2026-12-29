@@ -27,7 +27,7 @@
         <main class="wrap text">
         <h1>qq</h1>
         <p>General-purpose compiled language for coding agents, with ownership and effects checked by the compiler.</p>
-        <dl class="facts"><dt>Official site</dt><dd><a href="https://qq-lang.com">https://qq-lang.com</a></dd><dt>Year</dt><dd>2026, first publication</dd><dt>Created by</dt><dd>The qq contributors</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained, In development</dd><dt>Use of AI</dt><dd>No AI use known</dd><dt>Used for</dt><dd>For AI agents, General purpose, Assembly &amp; IR</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>qq (native, Clang)</dd><dt>File extensions</dt><dd>.qq</dd></dl>
+        <dl class="facts"><dt>Official site</dt><dd><a href="https://qq-lang.com">https://qq-lang.com</a></dd><dt>Year</dt><dd>2026, first publication</dd><dt>Created by</dt><dd>The qq contributors</dd><dt>Maturity today</dt><dd>Experiment or no longer maintained, In development</dd><dt>Use of AI</dt><dd>No AI found in its commits</dd><dt>Used for</dt><dd>For AI agents, General purpose, Assembly &amp; IR</dd><dt>Typing</dt><dd>static</dd><dt>Runtime overhead</dt><dd>Very small, like Rust</dd><dt>Memory management</dt><dd>Decided by the compiler</dd><dt>Implementation described</dt><dd>qq (native, Clang)</dd><dt>File extensions</dt><dd>.qq</dd></dl>
         <h2>Guarantees</h2>
         <ul>
         <li><b>Memory safe</b>: No access out of bounds or after free</li>
@@ -40,6 +40,7 @@
         </ul>
         <h2>Sources</h2>
         <p>The sentence behind each value, as it stood on the page on the day it was read.</p>
+        <p>A commit counts as AI if it names an AI tool as author or co-author, or carries a note such as “Generated with Claude Code”. The percentage is the share of all commits on the main branch, without merges and dependency bots.</p>
         <ol class="sources">
         <li><a href="https://raw.githubusercontent.com/qq-core/qq/HEAD/README.md">qq README</a>, read 2026-12-27
         <dl><dt>Year, Creator</dt><dd><q>Copyright 2026 The qq contributors.</q> </dd><dt>Website, Description</dt><dd><q>qq is a general-purpose programming language for coding agents.</q> </dd><dt>Description, Memory management</dt><dd><q>The compiler checks ownership, borrows and effects. No garbage collector or lifetime annotations.</q> </dd><dt>Runtime overhead</dt><dd><q>No garbage collector or lifetime annotations. ... target uses Clang `-O3` with runtime checks enabled.</q> </dd><dt>In development</dt><dd><q>qq is experimental.</q> </dd><dt>Maturity today</dt><dd><q>qq is experimental.</q> Public history of about one week, so the lower level.</dd></dl></li>
@@ -49,6 +50,8 @@
         <dl><dt>Memory safe</dt><dd><q>Memory and type safety without a GC or lifetime annotations:</q> </dd><dt>No data races</dt><dd><q>are structurally checked for recursive `Send` and `Sync` (`E134`)</q> checked for the std/par and std/sync primitives</dd><dt>Contracts</dt><dd><q>keeps unproved preconditions (`req`, trap `0x02`) and postconditions (`ens`, trap `0x03`) on qq functions.</q> </dd></dl></li>
         <li><a href="https://raw.githubusercontent.com/qq-core/qq/HEAD/MANIFESTO.md">qq manifesto</a>, read 2026-12-27
         <dl><dt>Effects in types</dt><dd><q>Explicit effects (`uses io`, `uses alloc`, `uses mem`, `uses state`, `uses sync`)</q> </dd></dl></li>
+        <li><a href="https://github.com/qq-core/qq">Commit history of qq-core/qq</a>, read 2026-12-29
+        <dl><dt>Use of AI</dt><dd>Our own count: 0 of 3,174 commits name an AI tool as author or co-author.</dd></dl></li>
         </ol>
         </main>
         <footer>

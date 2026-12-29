@@ -112,7 +112,8 @@ fn ai_label(id: String) -> String throws {
 		"made" => "Mostly made with AI",
 		"assisted" => "Partly made with AI",
 		"little" => "Small part made with AI",
-		"" => "No AI use known",
+		"" => "No AI found in its commits",
+		"uncounted" => "Not countable, no public commits",
 		else => throw UnknownId { kind: "ai", id: id.clone() },
 	}
 }
